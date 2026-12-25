@@ -1,0 +1,4718 @@
+{
+  "subjects": {
+    "primary-34": {
+      "subjectId": "primary-34",
+      "subjectName": "小学数学（三~四年级）",
+      "gradeGroups": [
+        {
+          "grade": "三~四年级",
+          "points": [
+            {
+              "id": "xx34-1",
+              "name": "万以内数的认识",
+              "keyPoints": "数的读写、大小比较、近似数",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx34-2",
+              "name": "四则运算",
+              "keyPoints": "加减乘除竖式计算、混合运算",
+              "questionType": "计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx34-3",
+              "name": "长度单位",
+              "keyPoints": "毫米、厘米、分米、米、千米",
+              "questionType": "填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx34-4",
+              "name": "质量单位",
+              "keyPoints": "克、千克、吨",
+              "questionType": "填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx34-5",
+              "name": "长方形和正方形",
+              "keyPoints": "周长计算",
+              "questionType": "计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx34-6",
+              "name": "分数初步认识",
+              "keyPoints": "几分之一、几分之几",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx34-7",
+              "name": "时间",
+              "keyPoints": "时、分、秒",
+              "questionType": "填空题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "三年级上册",
+          "points": [
+            {
+              "id": "primary-34-add-1",
+              "name": "万以内数的加减法",
+              "keyPoints": "连续进位加法（如356+487）；退位减法验算（如1000-678=？）；多步骤应用题（如商场进货与销售差额计算）",
+              "questionType": "计算题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-2",
+              "name": "测量",
+              "keyPoints": "单位换算（千米→米，吨→千克）；实际测量应用题（如计算跑道长度）；复合单位转换（如1小时15分钟=____分钟）",
+              "questionType": "填空题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-3",
+              "name": "四边形的认识",
+              "keyPoints": "周长计算（长方形、正方形）；图形拼组（两个长方形拼成正方形）；不规则图形周长估算（如L型图形）",
+              "questionType": "操作题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-4",
+              "name": "分数的初步认识",
+              "keyPoints": "同分母分数比较大小；分披萨应用题；分数与整数的关系（如1/4 + 1/4 = 1/2）",
+              "questionType": "填空题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-5",
+              "name": "数学广角（集合）",
+              "keyPoints": "重叠问题（如兴趣小组人数计算）；三集合容斥问题（拓展到三个兴趣小组）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "三年级下册",
+          "points": [
+            {
+              "id": "primary-34-add-1_2",
+              "name": "位置与方向",
+              "keyPoints": "坐标描述位置（东偏南30°）；路线图绘制与方向判断；比例尺结合方向",
+              "questionType": "操作题、应用题",
+              "difficulty": "★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-2_2",
+              "name": "除数是一位数的除法",
+              "keyPoints": "商中间有0的除法（612÷3）；估算与实际结果对比；余数实际应用（如50人乘车，每车限7人，需几辆车？）",
+              "questionType": "计算题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-3_2",
+              "name": "复式统计表",
+              "keyPoints": "数据补全（补充缺失的条形统计图）；根据数据提出合理建议；多维度数据分析（如比较两个班级成绩分布）",
+              "questionType": "应用题、操作题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-4_2",
+              "name": "年月日",
+              "keyPoints": "闰年判断；时间跨度计算；跨月时间线问题（如从2月28日到3月5日共几天？）",
+              "questionType": "填空题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-5_2",
+              "name": "数学广角（搭配问题）",
+              "keyPoints": "简单排列组合（如3件上衣和2条裤子有多少种穿法）；数字组合（如用1、3、5组成不重复的三位数）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "四年级上册",
+          "points": [
+            {
+              "id": "primary-34-add-1_3",
+              "name": "大数的认识",
+              "keyPoints": "读写亿级数；四舍五入求近似数；大数比较与排序（如3.05亿 vs 3050万）",
+              "questionType": "填空题、判断题",
+              "difficulty": "★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-2_3",
+              "name": "公顷和平方千米",
+              "keyPoints": "单位换算；实际面积计算；复合单位应用题（如1.5公顷+3000平方米=？）",
+              "questionType": "应用题、填空题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-3_3",
+              "name": "三位数乘两位数",
+              "keyPoints": "末尾有0的乘法；乘法估算；多位数连乘（如25×40×3）",
+              "questionType": "计算题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-4_3",
+              "name": "平行四边形和梯形",
+              "keyPoints": "画指定底边的高；判断梯形类别；图形特性应用题（如用梯形特性计算篱笆长度）",
+              "questionType": "作图题、判断题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-5_3",
+              "name": "数学广角（优化）",
+              "keyPoints": "时间统筹问题；资源分配优化（如最少车辆安排问题）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "四年级下册",
+          "points": [
+            {
+              "id": "primary-34-add-1_4",
+              "name": "小数的意义和性质",
+              "keyPoints": "小数与分数互化（如0.75=3/4）；小数点移动引起数值变化（如0.25×1000后，再缩小到1/100）；小数性质应用题（如超市标签错误修正）",
+              "questionType": "填空题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-2_4",
+              "name": "三角形",
+              "keyPoints": "三角形分类（按角、边）；多边形内角和推导（如五边形内角和=？）；稳定性应用（解释自行车三角架原理）",
+              "questionType": "判断题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-3_4",
+              "name": "小数加减法",
+              "keyPoints": "竖式计算（如3.25+1.78-0.6）；实际应用（超市购物找零问题）",
+              "questionType": "计算题、应用题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-34-add-4_4",
+              "name": "数学广角（鸡兔同笼）",
+              "keyPoints": "假设法经典问题（头35，脚94，求鸡兔各几只）；变式问题（如三轮车与汽车轮数差）；方程法解复杂情境（如螃蟹和虾的腿数问题）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "primary-56": {
+      "subjectId": "primary-56",
+      "subjectName": "小学数学（五~六年级）",
+      "gradeGroups": [
+        {
+          "grade": "五~六年级",
+          "points": [
+            {
+              "id": "xx56-1",
+              "name": "小数乘法和除法",
+              "keyPoints": "小数四则运算",
+              "questionType": "计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "xx56-2",
+              "name": "多边形面积",
+              "keyPoints": "平行四边形、三角形、梯形、组合图形",
+              "questionType": "计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx56-3",
+              "name": "简易方程",
+              "keyPoints": "用字母表示数、解方程",
+              "questionType": "计算题、应用题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx56-4",
+              "name": "分数的意义和性质",
+              "keyPoints": "分数意义、真分数假分数、分数基本性质",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx56-5",
+              "name": "分数加法和减法",
+              "keyPoints": "同分母、异分母分数加减",
+              "questionType": "计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx56-6",
+              "name": "圆",
+              "keyPoints": "圆的认识、周长、面积",
+              "questionType": "计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "xx56-7",
+              "name": "百分数",
+              "keyPoints": "百分数意义、百分数与分数小数互化",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "xx56-8",
+              "name": "比例",
+              "keyPoints": "比例的意义和基本性质、正比例反比例",
+              "questionType": "选择题、应用题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "xx56-9",
+              "name": "圆柱与圆锥",
+              "keyPoints": "圆柱表面积、圆柱体积、圆锥体积",
+              "questionType": "计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "xx56-10",
+              "name": "统计与概率",
+              "keyPoints": "统计图、平均数、可能性",
+              "questionType": "解答题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "五年级上册",
+          "points": [
+            {
+              "id": "primary-56-add-1",
+              "name": "可能性",
+              "keyPoints": "概率计算（如掷两枚骰子和为7的概率）；游戏公平性改进（如修改转盘颜色区域占比）；独立事件分析（如连续两次抽奖中奖概率）",
+              "questionType": "选择题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-2",
+              "name": "数学广角（植树问题）",
+              "keyPoints": "两端不栽树（如100米路每5米一盏灯，共几盏？）；环形植树（如圆形广场种树，间隔与棵数关系）；三维扩展（如楼层间楼梯步数计算）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "五年级下册",
+          "points": [
+            {
+              "id": "primary-56-add-1_2",
+              "name": "长方体和正方体",
+              "keyPoints": "表面积计算（无盖鱼缸）；体积单位换算；组合立体体积（如长方体与半圆柱组合）",
+              "questionType": "应用题、计算题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-2_2",
+              "name": "折线统计图",
+              "keyPoints": "绘制复式折线图；分析数据趋势；预测与决策（如根据销量趋势调整进货量）",
+              "questionType": "操作题、分析题",
+              "difficulty": "★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-3",
+              "name": "数学广角（找次品）",
+              "keyPoints": "最少次数找次品策略；扩展问题（如27个零件中找1个次品需几次？）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "六年级上册",
+          "points": [
+            {
+              "id": "primary-56-add-1_3",
+              "name": "分数乘法",
+              "keyPoints": "分数连乘（如 2/3×4/5×15/32×5/4×15）；应用题（如“甲有60元，乙的钱是甲的 3/4，求乙的钱”）；逆运算（如已知积为12，一个因数是3/4，求另一个因数）",
+              "questionType": "计算题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-2_3",
+              "name": "数学广角（鸽巢问题）",
+              "keyPoints": "经典问题（如“至少几人同月出生？”）；扩展问题（如“至少摸几颗棋子保证有3颗同色？”）；实际场景如班级兴趣小组人数分配",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "六年级下册",
+          "points": [
+            {
+              "id": "primary-56-add-1_4",
+              "name": "负数",
+              "keyPoints": "负数读写；数轴表示与比较；正负混合运算（如-15 + 20 - (-5)）",
+              "questionType": "填空题、判断题",
+              "difficulty": "★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-2_4",
+              "name": "数学广角逻辑推理",
+              "keyPoints": "排除法：通过矛盾条件排除错误选项。如真假话问题：三人中只有一人说真话，根据对话判断事实。；假设验证：分情况讨论并验证合理性。数字谜题：填数使等式成立（如□+△=10，□-△=2）。",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "primary-56-add-3_2",
+              "name": "数学思想方法",
+              "keyPoints": "数形结合：用图形辅助解决代数问题。面积法解方程，用几何图形表示方程关系。；优化策略：寻找最短路径或最优方案。最短路线，网格图中从A到B的最短路径数。",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "olympiad": {
+      "subjectId": "olympiad",
+      "subjectName": "小学奥数",
+      "gradeGroups": [
+        {
+          "grade": "小学奥数",
+          "points": [
+            {
+              "id": "as-1",
+              "name": "找规律",
+              "keyPoints": "数列规律、图形规律",
+              "questionType": "填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "as-2",
+              "name": "简便运算",
+              "keyPoints": "加法交换律结合律、乘法分配律",
+              "questionType": "计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "as-3",
+              "name": "鸡兔同笼",
+              "keyPoints": "假设法、方程法",
+              "questionType": "应用题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "as-4",
+              "name": "年龄问题",
+              "keyPoints": "年龄差不变",
+              "questionType": "应用题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "as-5",
+              "name": "植树问题",
+              "keyPoints": "两端栽、一端栽、两端不栽",
+              "questionType": "应用题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "as-6",
+              "name": "盈亏问题",
+              "keyPoints": "盈盈型、盈亏型、亏亏型",
+              "questionType": "应用题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "as-7",
+              "name": "行程问题",
+              "keyPoints": "相遇问题、追及问题",
+              "questionType": "应用题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "as-8",
+              "name": "数论初步",
+              "keyPoints": "奇偶性、整除、余数",
+              "questionType": "选择题、填空题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "olympiad-add-1",
+              "name": "应用题模型",
+              "keyPoints": "①鸡兔同笼、工程问题②相遇追及（含环形跑道）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-1",
+              "name": "几何模型",
+              "keyPoints": "①等积变形（蝴蝶模型、燕尾模型）②立体展开图与三视图",
+              "questionType": "图形题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-2",
+              "name": "数论基础",
+              "keyPoints": "①整除特征（3/9/11法则）②质数合数分解（短除法应用）",
+              "questionType": "判断题、填空题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-3",
+              "name": "计数问题",
+              "keyPoints": "①排列组合（限制条件计数）②容斥原理（三集合问题）",
+              "questionType": "应用题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-4",
+              "name": "组合数学",
+              "keyPoints": "①逻辑推理（真话假话问题）②最优化策略（田忌赛马模型）",
+              "questionType": "压轴题、创新题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-5",
+              "name": "数列与递推",
+              "keyPoints": "①斐波那契数列应用②递推公式构造（如爬楼梯、传球问题）",
+              "questionType": "填空题、压轴题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-6",
+              "name": "数形结合",
+              "keyPoints": "①代数与几何转换（如用面积法解方程）②坐标系应用（数轴上的动点问题）",
+              "questionType": "创新题、压轴题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-7",
+              "name": "数字谜题",
+              "keyPoints": "①数独与幻方（九宫格规则）②数字推理（横纵算式补全）",
+              "questionType": "填空题、创新题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-8",
+              "name": "概率初步",
+              "keyPoints": "①古典概型（骰子、抽球问题）②游戏公平性判断",
+              "questionType": "判断题、应用题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "olympiad-add-1-9",
+              "name": "策略问题",
+              "keyPoints": "①必胜策略（拿棋子游戏）②操作问题（最少步骤达成目标）",
+              "questionType": "创新题、压轴题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-chinese": {
+      "subjectId": "junior-chinese",
+      "subjectName": "初中语文",
+      "gradeGroups": [
+        {
+          "grade": "基础知识",
+          "points": [
+            {
+              "id": "yw-jc-1",
+              "name": "字音字形",
+              "keyPoints": "多音字辨析、形近字区分、易错字音、易错字形、常见别字",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yw-jc-2",
+              "name": "词语运用",
+              "keyPoints": "近义词辨析、关联词搭配、感情色彩判断、语境选词",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yw-jc-3",
+              "name": "成语辨析",
+              "keyPoints": "望文生义、对象误用、褒贬不当、成语使用正误判断",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yw-jc-4",
+              "name": "病句辨析",
+              "keyPoints": "语序不当、搭配不当、成分残缺、结构混乱、表意不明、不合逻辑",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yw-jc-5",
+              "name": "标点符号",
+              "keyPoints": "引号与句号位置、顿号逗号分号层级、问号使用、冒号用法、省略号",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yw-jc-6",
+              "name": "语句连贯",
+              "keyPoints": "句子排序、补写句子、逻辑关联词、代词指代定位",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yw-jc-7",
+              "name": "仿句造句",
+              "keyPoints": "句式结构模仿、修辞手法仿写、句式一致+修辞一致+内容相关",
+              "questionType": "表达题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yw-jc-8",
+              "name": "修辞手法",
+              "keyPoints": "比喻、拟人、夸张、排比、对偶、反复、设问、反问",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yw-jc-9",
+              "name": "文学常识与名著阅读",
+              "keyPoints": "重要作家作品、文学体裁常识、课标名著（《西游记》《水浒传》《骆驼祥子》《海底两万里》等）情节与人物",
+              "questionType": "选择题、简答题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-chinese-add-1",
+              "name": "语文综合运用",
+              "keyPoints": "材料探究、口语交际、新闻标题拟写、颁奖词设计等；关注生活热点，掌握各类题型答题模板",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "古诗文阅读",
+          "points": [
+            {
+              "id": "yw-jc-10",
+              "name": "文言文阅读 · 实词虚词",
+              "keyPoints": "文言实词（通假字、古今异义、一词多义、词类活用）、文言虚词（之而以其于为等）、文言句式（判断句、被动句、倒装句、省略句）",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yw-jc-11",
+              "name": "文言文阅读 · 翻译 理解",
+              "keyPoints": "文言断句、文言翻译（关键词落实、特殊句式还原、语意通顺）、文意理解与概括",
+              "questionType": "翻译题、主观题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yw-jc-12",
+              "name": "古代诗歌鉴赏",
+              "keyPoints": "诗歌形象分析、意象与意境、炼字赏析、修辞手法辨识、表现手法（借景抒情、托物言志、对比衬托）、情感主旨概括",
+              "questionType": "主观题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yw-jc-13",
+              "name": "古诗文默写",
+              "keyPoints": "课标背诵篇目（初中64篇）、上下句填空、理解性默写、易错字形",
+              "questionType": "填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-chinese-add-1-1",
+              "name": "文言实词",
+              "keyPoints": "通假字、一词多义、古今异义、词类活用；归纳整理常用实词，结合语境理解含义",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-2",
+              "name": "文言虚词",
+              "keyPoints": "之、其、而、以、于等虚词的用法；总结虚词常见用法，通过对比例句强化记忆",
+              "questionType": "选择题（比较虚词意义和用法）",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-3",
+              "name": "文言句式",
+              "keyPoints": "判断句、被动句、倒装句、省略句；掌握句式标志词，翻译时注意语序调整",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-4",
+              "name": "文言文翻译",
+              "keyPoints": "直译为主，意译为辅，落实关键词和句式",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-5",
+              "name": "文言文内容理解",
+              "keyPoints": "内容概括、人物形象分析、主旨把握；结合注释疏通文意，抓住关键语句分析",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "现代文阅读",
+          "points": [
+            {
+              "id": "yw-jc-14",
+              "name": "记叙文阅读",
+              "keyPoints": "记叙线索与顺序、人物形象分析、环境描写作用、标题含义与作用、语言赏析、写作手法与主旨理解",
+              "questionType": "主观题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yw-jc-15",
+              "name": "说明文阅读",
+              "keyPoints": "说明对象与特征、说明方法辨识与作用、说明顺序、语言准确性、信息筛选与概括",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yw-jc-16",
+              "name": "议论文阅读",
+              "keyPoints": "论点提炼、论据类型与作用、论证方法辨识与作用、论证思路梳理、补充论据、语言特点分析",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "junior-chinese-add-1-6",
+              "name": "词句含义理解",
+              "keyPoints": "结合上下文分析，注意表层义与深层义",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-7",
+              "name": "表现手法与关键词分析",
+              "keyPoints": "修辞手法（比喻、拟人等）、表现手法、关键词分析",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-8",
+              "name": "段落作用分析",
+              "keyPoints": "开头（引出下文）、中间（过渡）、结尾（总结/呼应）；从结构和内容两方面分析，熟记常见作用术语",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-9",
+              "name": "人物形象分析",
+              "keyPoints": "性格特点、心理活动、描写手法（语言/动作/心理等）；抓住人物言行细节，结合事件概括特点",
+              "questionType": "概括人物形象或分析描写作用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-10",
+              "name": "环境描写作用",
+              "keyPoints": "自然环境（烘托气氛）、社会环境（交代背景）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chinese-add-1-11",
+              "name": "写作手法分析",
+              "keyPoints": "象征、对比、托物言志、欲扬先抑等；分类整理常见手法，结合文本分析表达效果",
+              "questionType": "分析文中运用的写作手法及作用",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "写作",
+          "points": [
+            {
+              "id": "yw-jc-17",
+              "name": "作文审题立意",
+              "keyPoints": "命题作文、半命题作文、材料作文审题、立意角度选择、立意深刻与新颖",
+              "questionType": "作文题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yw-jc-18",
+              "name": "作文结构表达",
+              "keyPoints": "开头结尾技巧、过渡照应、详略安排、选材剪裁、语言文采、书写卷面",
+              "questionType": "作文题",
+              "difficulty": "较难"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-math": {
+      "subjectId": "junior-math",
+      "subjectName": "初中数学",
+      "gradeGroups": [
+        {
+          "grade": "初一上册",
+          "points": [
+            {
+              "id": "jm-7a-1",
+              "name": "有理数运算",
+              "keyPoints": "正负数理解、绝对值性质、乘方运算符号规律、科学记数法",
+              "questionType": "选择题、计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-7a-2",
+              "name": "整式加减",
+              "keyPoints": "同类项合并、去括号法则、代入求值",
+              "questionType": "选择题、计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-7a-3",
+              "name": "一元一次方程",
+              "keyPoints": "去分母、去括号、移项变号、系数化1",
+              "questionType": "计算题、应用题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-7a-4",
+              "name": "几何初步",
+              "keyPoints": "线段中点、角平分线、余角补角、对顶角",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-7a-5",
+              "name": "数据的收集与整理",
+              "keyPoints": "扇形/条形统计图绘制与解读",
+              "questionType": "解答题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-math-add-1",
+              "name": "线段与角的计算",
+              "keyPoints": "线段与角的计算、立体图形展开图",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初一下册",
+          "points": [
+            {
+              "id": "jm-7b-1",
+              "name": "相交线与平行线",
+              "keyPoints": "对顶角、邻补角、垂线、同位角内错角同旁内角、平行线的判定与性质",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-7b-2",
+              "name": "平面直角坐标系",
+              "keyPoints": "坐标的表示、象限、点的对称",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-7b-3",
+              "name": "二元一次方程组",
+              "keyPoints": "代入消元法、加减消元法",
+              "questionType": "计算题、应用题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-7b-4",
+              "name": "不等式与不等式组",
+              "keyPoints": "不等式性质、解集表示、不等式组解法",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-7b-5",
+              "name": "实数",
+              "keyPoints": "平方根、立方根、无理数",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-math-add-1-1",
+              "name": "一元一次不等式",
+              "keyPoints": "解集表示、整数解问题、不等式应用题",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初二上册",
+          "points": [
+            {
+              "id": "jm-8a-1",
+              "name": "三角形",
+              "keyPoints": "三边关系、内角和、外角、多边形内角和",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-8a-2",
+              "name": "全等三角形",
+              "keyPoints": "SSS、SAS、ASA、AAS、HL",
+              "questionType": "证明题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-8a-3",
+              "name": "轴对称",
+              "keyPoints": "轴对称性质、垂直平分线、等腰三角形、等边三角形",
+              "questionType": "选择题、证明题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-8a-4",
+              "name": "整式乘除与因式分解",
+              "keyPoints": "幂的运算、乘法公式、因式分解",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-8a-5",
+              "name": "分式",
+              "keyPoints": "分式基本性质、分式运算、分式方程",
+              "questionType": "计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "junior-math-add-1-2",
+              "name": "整式乘法与因式分解",
+              "keyPoints": "公式应用（平方差/完全平方）、因式分解方法（提公因式/公式法）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初二下册",
+          "points": [
+            {
+              "id": "jm-8b-1",
+              "name": "二次根式",
+              "keyPoints": "二次根式的性质与运算",
+              "questionType": "选择题、计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-8b-2",
+              "name": "勾股定理",
+              "keyPoints": "勾股定理及其逆定理",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-8b-3",
+              "name": "平行四边形",
+              "keyPoints": "平行四边形、矩形、菱形、正方形的性质与判定",
+              "questionType": "选择题、证明题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-8b-4",
+              "name": "一次函数",
+              "keyPoints": "函数概念、一次函数图像与性质、实际应用",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jm-8b-5",
+              "name": "数据的分析",
+              "keyPoints": "平均数、中位数、众数、方差",
+              "questionType": "解答题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "初三全册",
+          "points": [
+            {
+              "id": "jm-9-1",
+              "name": "一元二次方程",
+              "keyPoints": "直接开平方法、配方法、公式法、因式分解法、根的判别式、韦达定理",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-9-2",
+              "name": "二次函数",
+              "keyPoints": "二次函数的图像与性质、解析式、实际应用",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jm-9-3",
+              "name": "旋转",
+              "keyPoints": "旋转的性质、中心对称",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "jm-9-4",
+              "name": "圆",
+              "keyPoints": "圆的有关性质、与圆有关的位置关系、正多边形和圆、弧长扇形面积",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jm-9-5",
+              "name": "概率初步",
+              "keyPoints": "随机事件、概率的计算、列表法与树状图法",
+              "questionType": "解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-9-6",
+              "name": "反比例函数",
+              "keyPoints": "反比例函数的图像与性质、k的几何意义",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-9-7",
+              "name": "相似",
+              "keyPoints": "相似三角形的判定与性质",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jm-9-8",
+              "name": "锐角三角函数",
+              "keyPoints": "正弦、余弦、正切、解直角三角形",
+              "questionType": "选择题、解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "jm-9-9",
+              "name": "投影与视图",
+              "keyPoints": "三视图的识别",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-english": {
+      "subjectId": "junior-english",
+      "subjectName": "初中英语",
+      "gradeGroups": [
+        {
+          "grade": "词汇知识",
+          "points": [
+            {
+              "id": "yy-cx-1",
+              "name": "词汇拼写与词形变化",
+              "keyPoints": "核心词汇拼写、名词变复数、动词变形（三单/过去式/过去分词/现在分词）、形容词变副词、词根词缀",
+              "questionType": "语法填空、写作",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-cx-2",
+              "name": "词汇辨析与固定搭配",
+              "keyPoints": "近义词辨析、动词短语、固定搭配、习惯表达与句型、一词多义与熟词生义",
+              "questionType": "完形填空、语法填空",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "语法知识",
+          "points": [
+            {
+              "id": "yy-yf-1",
+              "name": "名词",
+              "keyPoints": "可数/不可数、复数变化规则、名词所有格、名词作定语",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-yf-2",
+              "name": "代词",
+              "keyPoints": "人称代词主宾格、物主代词、反身代词、不定代词（some/any/no/every及复合不定代词）、it的用法",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-yf-3",
+              "name": "冠词",
+              "keyPoints": "不定冠词a/an、定冠词the、零冠词的语境、冠词固定搭配",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-yf-4",
+              "name": "形容词与副词",
+              "keyPoints": "比较级/最高级、as+原级+as、enough位置、形容词副词用法区别、副词修饰整个句子",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-5",
+              "name": "介词与连词",
+              "keyPoints": "时间介词at/in/on、地点介词、介词固定搭配、并列连词and/but/or/so、从属连词",
+              "questionType": "语法填空、完形填空",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-6",
+              "name": "动词时态",
+              "keyPoints": "一般现在时、一般过去时、现在进行时、过去进行时、一般将来时、现在完成时、时态综合运用",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-7",
+              "name": "被动语态",
+              "keyPoints": "一般现在时被动、一般过去时被动、含情态动词的被动、主动表被动",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-8",
+              "name": "非谓语动词",
+              "keyPoints": "动词不定式（作宾语/目的/补语）、动名词（作主语/宾语）、使役动词与感官动词后接形式（do/doing/done区别）",
+              "questionType": "语法填空、完形填空",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yy-yf-9",
+              "name": "情态动词",
+              "keyPoints": "can/could/must/should/may/might用法、情态动词表推测、have to与must区别",
+              "questionType": "语法填空、短文改错",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-yf-10",
+              "name": "句子成分与基本句型",
+              "keyPoints": "五种基本句型、主谓一致、简单句/并列句/复合句区分",
+              "questionType": "语法填空、写作",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-11",
+              "name": "宾语从句",
+              "keyPoints": "that/if/whether引导、疑问词引导、时态呼应、语序（陈述语序）",
+              "questionType": "语法填空、完形填空",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-12",
+              "name": "定语从句",
+              "keyPoints": "关系代词who/whom/which/that、关系副词where/when/why、限制性与非限制性",
+              "questionType": "语法填空",
+              "difficulty": "较难"
+            },
+            {
+              "id": "yy-yf-13",
+              "name": "状语从句",
+              "keyPoints": "时间状语从句（when/while/before/after/until/since）、条件状语从句（if/unless）、原因状语从句（because/since/as）、目的/结果/让步状语从句",
+              "questionType": "语法填空、完形填空",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-yf-14",
+              "name": "特殊句式",
+              "keyPoints": "There be句型、倒装句、感叹句、祈使句、反意疑问句",
+              "questionType": "选择题、语法填空",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-english-add-1",
+              "name": "疑问词选择与语序",
+              "keyPoints": "why/how的选择与语序；通过例句对比不同疑问词用法，掌握基本句式结构",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-1",
+              "name": "一般现在时与频率副词",
+              "keyPoints": "主语为第三人称单数时动词加-s/es，频率副词位置（often/always）；通过时间状语（every day/usually）判断时态，强化动词三单变化规则",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-2",
+              "name": "There be句型",
+              "keyPoints": "主谓一致（就近原则）、时态变化（There was/will be）；练习不同时态的There be句型转换，注意主语单复数影响",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-3",
+              "name": "形容词原级用法",
+              "keyPoints": "原级用法、位置（修饰名词/放在系动词后）；结构强化形容词位置，区分ed/ing结尾形容词（如interested）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-4",
+              "name": "一般将来时",
+              "keyPoints": "will/shall + 动词原形，be going to结构的区别与应用；对比两种结构的使用场景（计划/预测），熟记时间状语（tomorrow/next week）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-5",
+              "name": "现在进行时",
+              "keyPoints": "be + 动词ing形式，时间状语（now/listen/look）；注意重读闭音节动词双写规则（如run-running），结合语境判断时态",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-6",
+              "name": "祈使句",
+              "keyPoints": "肯定/否定形式（Don't do sth.），反意疑问句（will you?）；熟记祈使句结构，注意与陈述句的区别",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-7",
+              "name": "感叹句",
+              "keyPoints": "What/How引导的感叹句结构（What a beautiful girl! / How beautiful the girl is!）；通过主谓前的关键词判断用What/How（名词用What，形容词/副词用How）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-8",
+              "name": "形容词比较级与最高级",
+              "keyPoints": "规则变化（-er/-est）与不规则变化（good-better-best），比较结构（than/the + 最高级）；分类记忆变化规则，通过例句对比原级/比较级/最高级用法",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-9",
+              "name": "现在完成时",
+              "keyPoints": "have/has + 过去分词，时间状语（already/yet/since/for）；区分现在完成时与一般过去时（强调对现在的影响），掌握短暂性动词转换（buy）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-10",
+              "name": "动词不定式",
+              "keyPoints": "作宾语（want to do）、宾补（ask sb. to do）、目的状语（to do sth.）；积累后跟不定式的动词（如hope/decide/plan），区分不定式与动名词（如stop to do/stop doing）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-11",
+              "name": "副词比较级与最高级",
+              "keyPoints": "规则变化（fast-faster-fastest）与不规则变化（well-better-best），修饰动词的用法；对比形容词与副词比较级的异同，注意多音节副词前加more/most",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-english-add-1-12",
+              "name": "过去进行时",
+              "keyPoints": "was/were + 动词ing，时间状语（at that time/while引导的从句）；结合时间轴理解过去某一时刻正在进行的动作，区分与一般过去时的差异",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "题型专项",
+          "points": [
+            {
+              "id": "yy-tx-1",
+              "name": "听力理解",
+              "keyPoints": "主旨大意、细节信息、推理判断、数字时间、听填信息（单词拼写、大小写、单复数）",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "yy-tx-2",
+              "name": "完形填空",
+              "keyPoints": "词汇辨析、上下文逻辑、固定搭配、词义理解",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-tx-3",
+              "name": "阅读理解",
+              "keyPoints": "细节理解、推理判断、主旨大意、词义猜测、信息匹配",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-tx-4",
+              "name": "语法填空",
+              "keyPoints": "纯空格题（冠词/介词/连词/代词）、给词填空题（动词变形/形容词副词级/名词复数）",
+              "questionType": "填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-tx-5",
+              "name": "短文改错",
+              "keyPoints": "名词单复数、动词时态语态、代词格、冠词、形容词副词、介词搭配",
+              "questionType": "改错题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "yy-tx-6",
+              "name": "书面表达",
+              "keyPoints": "应用文（书信/通知/日记）、话题写作、语法正确性、词汇丰富度、衔接连贯、书写规范",
+              "questionType": "写作题",
+              "difficulty": "较难"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-physics": {
+      "subjectId": "junior-physics",
+      "subjectName": "初中物理",
+      "gradeGroups": [
+        {
+          "grade": "初二上册",
+          "points": [
+            {
+              "id": "wl-8a-1",
+              "name": "机械运动",
+              "keyPoints": "长度测量、参照物选择、速度计算",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-8a-2",
+              "name": "声现象",
+              "keyPoints": "声音产生传播、音调响度音色、声的利用",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-8a-3",
+              "name": "物态变化",
+              "keyPoints": "熔化凝固、汽化液化、升华凝华",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-8a-4",
+              "name": "光现象",
+              "keyPoints": "光的直线传播、反射定律、平面镜成像特点",
+              "questionType": "选择题、作图题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-8a-5",
+              "name": "透镜及其应用",
+              "keyPoints": "凸透镜成像规律",
+              "questionType": "选择题、实验题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "wl-8a-6",
+              "name": "质量与密度",
+              "keyPoints": "天平使用、密度公式、测量固体液体密度",
+              "questionType": "实验题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "junior-physics-add-7",
+              "name": "质量和密度",
+              "keyPoints": "密度计算（ρ=m/V）、测量固体/液体密度的实验步骤",
+              "questionType": "实验题、计算题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初二下册",
+          "points": [
+            {
+              "id": "wl-8b-1",
+              "name": "力",
+              "keyPoints": "力的概念、弹力、重力",
+              "questionType": "选择题、作图题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-8b-2",
+              "name": "运动和力",
+              "keyPoints": "牛顿第一定律、二力平衡、摩擦力",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-8b-3",
+              "name": "压强",
+              "keyPoints": "固体压强、液体压强、大气压强",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-8b-4",
+              "name": "浮力",
+              "keyPoints": "阿基米德原理、物体的浮沉条件、浮力的计算",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "wl-8b-5",
+              "name": "功和机械能",
+              "keyPoints": "功、功率、动能和势能、机械能守恒",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-8b-6",
+              "name": "简单机械",
+              "keyPoints": "杠杆平衡条件、滑轮、机械效率",
+              "questionType": "选择题、计算题、实验题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "初三全册",
+          "points": [
+            {
+              "id": "wl-9-1",
+              "name": "内能",
+              "keyPoints": "分子热运动、内能、比热容、热量计算",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-9-2",
+              "name": "内能的利用",
+              "keyPoints": "热机、能量的转化和守恒",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-9-3",
+              "name": "电流和电路",
+              "keyPoints": "电荷、电流、电路组成、串联和并联",
+              "questionType": "选择题、实验题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-9-4",
+              "name": "电压 电阻",
+              "keyPoints": "电压的测量、串并联电路电压规律、电阻、变阻器",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-9-5",
+              "name": "欧姆定律",
+              "keyPoints": "欧姆定律、伏安法测电阻、串并联电路计算",
+              "questionType": "选择题、计算题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-9-6",
+              "name": "电功率",
+              "keyPoints": "电功、电功率、焦耳定律、测量小灯泡电功率",
+              "questionType": "选择题、计算题、实验题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "wl-9-7",
+              "name": "生活用电",
+              "keyPoints": "家庭电路、安全用电",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-9-8",
+              "name": "电与磁",
+              "keyPoints": "磁现象、电流的磁效应、电磁铁、电动机、发电机",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "wl-9-9",
+              "name": "信息的传递",
+              "keyPoints": "电磁波、现代通信",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "wl-9-10",
+              "name": "能源与可持续发展",
+              "keyPoints": "能源分类、核能、太阳能",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "初三上册",
+          "points": [
+            {
+              "id": "junior-physics-add-1",
+              "name": "电路故障",
+              "keyPoints": "短路/断路故障判断（如灯泡不亮的原因分析）",
+              "questionType": "选择题、实验题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初三下册",
+          "points": [
+            {
+              "id": "junior-physics-add-1_2",
+              "name": "信息传递",
+              "keyPoints": "电磁波的应用（如WiFi信号传播）、不同电磁波的频率范围",
+              "questionType": "选择题、填空题",
+              "difficulty": "★★",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-chemistry": {
+      "subjectId": "junior-chemistry",
+      "subjectName": "初中化学",
+      "gradeGroups": [
+        {
+          "grade": "初三上册",
+          "points": [
+            {
+              "id": "hx-9a-1",
+              "name": "物质的变化和性质",
+              "keyPoints": "物理变化与化学变化、物理性质与化学性质",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "hx-9a-2",
+              "name": "化学实验基本操作",
+              "keyPoints": "药品取用、酒精灯使用、量筒与托盘天平读数、过滤与蒸发",
+              "questionType": "选择题、实验题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "hx-9a-3",
+              "name": "空气和氧气",
+              "keyPoints": "空气中氧气含量测定、氧气的实验室制取",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9a-4",
+              "name": "物质构成的奥秘",
+              "keyPoints": "分子、原子、离子、原子结构、元素周期表",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "hx-9a-5",
+              "name": "化学式和化合价",
+              "keyPoints": "化合价规律、化学式书写",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9a-6",
+              "name": "化学方程式",
+              "keyPoints": "质量守恒定律、配平技巧、方程式的书写与计算",
+              "questionType": "填空题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9a-7",
+              "name": "碳和碳的氧化物",
+              "keyPoints": "碳的化学性质、CO2制取、CO毒性",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "junior-chemistry-add-1",
+              "name": "离子符号与化合价",
+              "keyPoints": "常见离子符号书写（如NH₄⁺）、化合价计算（如Fe元素价态）；熟记常见元素化合价口诀（如钾钠氢银+1价），结合离子化合物结构理解",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-1",
+              "name": "气体制备方程式",
+              "keyPoints": "实验室制氧气/二氧化碳方程式书写、反应类型判断（如置换反应）；分类记忆反应原理（如分解反应、化合反应），注意配平与条件标注",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-2",
+              "name": "物质颜色与气味",
+              "keyPoints": "常见物质颜色（如CuSO₄溶液蓝色）、气体气味（如SO₂）；对比记忆，结合实验现象加深理解",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-3",
+              "name": "实验装置与误差分析",
+              "keyPoints": "的固固加热型 vs 固液常温型）、误差分析（如天平使用错误）；对比不同实验装置优缺点，掌握",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "初三下册",
+          "points": [
+            {
+              "id": "hx-9b-1",
+              "name": "金属和金属材料",
+              "keyPoints": "金属化学性质、金属活动性顺序、铁的冶炼、金属锈蚀与防护",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9b-2",
+              "name": "溶液",
+              "keyPoints": "溶液的概念、溶解度、饱和溶液、溶质质量分数计算",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9b-3",
+              "name": "酸和碱",
+              "keyPoints": "酸的通性、碱的通性、中和反应、pH",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "hx-9b-4",
+              "name": "盐 化肥",
+              "keyPoints": "常见的盐、化学肥料",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "hx-9b-5",
+              "name": "化学与生活",
+              "keyPoints": "六大营养素、化学元素与健康、有机合成材料",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-chemistry-add-1-4",
+              "name": "置换反应与金属腐蚀",
+              "keyPoints": "置换反应发生条件判断（如Fe与CuSO₄反应）、金属腐蚀与防护（铝抗腐蚀原理）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-5",
+              "name": "复分解反应与物质鉴别",
+              "keyPoints": "复分解反应条件（沉淀/气体/水生成）、物质鉴别（如NaOH与Na₂CO₃），通过溶解性表判断沉淀生成（如BaSO₄）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-6",
+              "name": "物质转化与除杂",
+              "keyPoints": "C的转化关系）、除杂试剂选择（如除去NaCl中的Na₂CO₃）；为突破口（如红色固体Fe₂O₃）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-chemistry-add-1-7",
+              "name": "安全常识与材料分类",
+              "keyPoints": "安全常识（如CO中毒原理）、材料分类（如合成材料 vs 金属材料）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-history": {
+      "subjectId": "junior-history",
+      "subjectName": "初中历史",
+      "gradeGroups": [
+        {
+          "grade": "中国古代史",
+          "points": [
+            {
+              "id": "ls-gd-1",
+              "name": "史前时期",
+              "keyPoints": "北京人、山顶洞人、河姆渡/半坡原始农耕、早期人类与文明起源",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "ls-gd-2",
+              "name": "夏商周时期",
+              "keyPoints": "禅让制与世袭制、分封制、甲骨文、青铜器、商鞅变法、百家争鸣",
+              "questionType": "选择题、材料题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "ls-gd-3",
+              "name": "秦汉时期",
+              "keyPoints": "秦统一与郡县制、秦始皇措施、汉武帝大一统（推恩令/罢黜百家）、丝绸之路、东汉兴亡",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-gd-4",
+              "name": "三国两晋南北朝",
+              "keyPoints": "官渡与赤壁之战、三国鼎立、西晋短暂统一、北魏孝文帝改革、江南开发、民族交融",
+              "questionType": "选择题、材料题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "ls-gd-5",
+              "name": "隋唐时期",
+              "keyPoints": "隋朝统一与大运河、科举制创立与完善、贞观之治与开元盛世、安史之乱与唐末衰亡、中外文化交流（遣唐使/玄奘/鉴真）",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-gd-6",
+              "name": "宋元时期",
+              "keyPoints": "北宋建立与重文轻武、辽宋夏金并立、经济重心南移、宋代经济发展、元朝统一与行省制、四大发明、宋词元曲",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-gd-7",
+              "name": "明清时期",
+              "keyPoints": "明朝建立与君主专制强化（废丞相/设内阁）、郑和下西洋、戚继光抗倭、清朝军机处与文字狱、统一多民族国家巩固、闭关锁国",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "中国近代史",
+          "points": [
+            {
+              "id": "ls-jd-1",
+              "name": "列强侵略与中国人民抗争",
+              "keyPoints": "鸦片战争与《南京条约》、第二次鸦片战争、甲午中日战争与《马关条约》、八国联军侵华与《辛丑条约》、太平天国运动",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-jd-2",
+              "name": "近代化探索",
+              "keyPoints": "洋务运动、戊戌变法、辛亥革命、新文化运动",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "ls-jd-3",
+              "name": "新民主主义革命",
+              "keyPoints": "五四运动、中共成立、国民革命、井冈山道路、长征、抗日战争（九一八/七七/南京大屠杀）、解放战争",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "junior-history-add-1",
+              "name": "五四运动与中国共产党成立",
+              "keyPoints": "五四运动、中国共产党成立、长征、抗日战争",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-1",
+              "name": "近代中国社会变迁",
+              "keyPoints": "民族资本主义发展、近代社会习俗变迁",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-2",
+              "name": "近代中国民族英雄",
+              "keyPoints": "林则徐虎门销烟、孙中山革命活动、黄埔军校",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "中国现代史",
+          "points": [
+            {
+              "id": "ls-xd-1",
+              "name": "中华人民共和国成立与巩固",
+              "keyPoints": "开国大典、西藏和平解放、抗美援朝、土地改革",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-xd-2",
+              "name": "社会主义建设道路的探索",
+              "keyPoints": "一五计划、三大改造、大跃进与人民公社化、文化大革命",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-xd-3",
+              "name": "改革开放与现代化建设",
+              "keyPoints": "十一届三中全会、家庭联产承包责任制、经济特区、社会主义市场经济体制、一国两制与港澳回归",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-xd-4",
+              "name": "民族团结与祖国统一",
+              "keyPoints": "民族区域自治、一国两制、港澳回归、两岸关系发展",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "junior-history-add-1-3",
+              "name": "新中国成立与社会主义建设",
+              "keyPoints": "开国大典、一五计划、三大改造、改革开放",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-4",
+              "name": "新中国外交",
+              "keyPoints": "和平共处五项原则、中美建交、一带一路倡议",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-5",
+              "name": "新中国科技与文化",
+              "keyPoints": "两弹一星、杂交水稻、改革开放后的文化发展",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-6",
+              "name": "改革开放前沿",
+              "keyPoints": "深圳经济特区、粤港澳大湾区建设、改革开放前沿",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-7",
+              "name": "粤港澳大湾区发展",
+              "keyPoints": "结合《粤港澳大湾区发展规划纲要》分析区域发展",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "世界历史",
+          "points": [
+            {
+              "id": "ls-sj-1",
+              "name": "古代世界",
+              "keyPoints": "古埃及/古巴比伦/古印度文明、古希腊民主政治、古罗马法律、世界三大宗教",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "ls-sj-2",
+              "name": "资本主义兴起与确立",
+              "keyPoints": "新航路开辟、文艺复兴、英国资产阶级革命、美国独立战争、法国大革命",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-sj-3",
+              "name": "两次工业革命",
+              "keyPoints": "第一次工业革命（蒸汽时代）、第二次工业革命（电气时代）",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "ls-sj-4",
+              "name": "两次世界大战",
+              "keyPoints": "一战原因与进程、巴黎和会与凡尔赛体系、二战原因与进程、反法西斯联盟、雅尔塔体系",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "ls-sj-5",
+              "name": "冷战与当代世界",
+              "keyPoints": "美苏冷战、多极化趋势、经济全球化、联合国与世界贸易组织",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "junior-history-add-1-8",
+              "name": "中古世界文明",
+              "keyPoints": "欧洲庄园经济、日本大化改新、阿拉伯帝国",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-9",
+              "name": "世界三大宗教",
+              "keyPoints": "佛教、基督教、伊斯兰教的起源与传播",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-10",
+              "name": "海上丝绸之路与中外文化交流",
+              "keyPoints": "海上丝绸之路与中外文化交流（如广州十三行）",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-11",
+              "name": "文艺复兴与新航路开辟",
+              "keyPoints": "文艺复兴、新航路开辟、早期殖民扩张",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-12",
+              "name": "欧美资产阶级革命",
+              "keyPoints": "英国革命、美国独立战争、法国大革命",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-13",
+              "name": "马克思主义与国际工人运动",
+              "keyPoints": "马克思主义诞生、巴黎公社、十月革命",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-14",
+              "name": "全球反殖民浪潮",
+              "keyPoints": "印度民族大起义、拉美独立运动、中国抗日战争",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-15",
+              "name": "冷战与全球化",
+              "keyPoints": "美苏冷战、欧盟、世界贸易组织、一带一路",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-16",
+              "name": "第三次科技革命",
+              "keyPoints": "第三次科技革命、互联网时代、人工智能发展",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-history-add-1-17",
+              "name": "国际组织与全球治理",
+              "keyPoints": "联合国、世界卫生组织、国际货币基金组织",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "历史技能",
+          "points": [
+            {
+              "id": "ls-jn-1",
+              "name": "史料分析与材料解读",
+              "keyPoints": "文言文史料解读、图表数据分析、漫画史料解读、多则材料综合分析",
+              "questionType": "材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "ls-jn-2",
+              "name": "历史观点论证",
+              "keyPoints": "观点提炼、论据选择与组织、史论结合、小论文写作",
+              "questionType": "论述题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "junior-history-add-1-18",
+              "name": "基础史实与概念辨析",
+              "keyPoints": "基础史实（时间、人物、事件）、概念辨析",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "junior-politics": {
+      "subjectId": "junior-politics",
+      "subjectName": "初中道德与法治",
+      "gradeGroups": [
+        {
+          "grade": "全学段",
+          "points": [
+            {
+              "id": "zz-7-1",
+              "name": "成长的节拍",
+              "keyPoints": "中学时代新起点、正确认识自己、学习观",
+              "questionType": "选择题、简答题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "zz-7-2",
+              "name": "友谊的天空",
+              "keyPoints": "友谊的特质、网上交友注意事项",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "zz-7-3",
+              "name": "师长情谊",
+              "keyPoints": "师生交往、孝亲敬长",
+              "questionType": "选择题、简答题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "zz-7-4",
+              "name": "生命的思考",
+              "keyPoints": "生命至上、敬畏生命、挫折与成长",
+              "questionType": "简答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zz-8-1",
+              "name": "青春时光",
+              "keyPoints": "青春期变化、独立思考与批判思维、异性交往",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "zz-8-2",
+              "name": "做情绪情感的主人",
+              "keyPoints": "情绪分类（喜/怒/哀/惧）、调节情绪方法（转移/宣泄/放松）、美好情感体验",
+              "questionType": "选择题、简答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zz-8-3",
+              "name": "在集体中成长",
+              "keyPoints": "集体力量、个人与集体关系、责任担当",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "八年上册",
+          "points": [
+            {
+              "id": "junior-politics-add-1",
+              "name": "走进社会生活",
+              "keyPoints": "个人与社会的关系，亲社会行为的表现及意义",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-2",
+              "name": "网络生活",
+              "keyPoints": "网络的利与弊，合理利用网络的要求",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-3",
+              "name": "社会规则",
+              "keyPoints": "社会规则的含义、作用及遵守规则的要求",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-4",
+              "name": "社会道德",
+              "keyPoints": "尊重他人、以礼待人、诚实守信的内涵及要求",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "八年下册",
+          "points": [
+            {
+              "id": "junior-politics-add-1_2",
+              "name": "坚持宪法至上",
+              "keyPoints": "宪法的地位、作用，宪法是根本大法的原因",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-2_2",
+              "name": "公民权利与义务",
+              "keyPoints": "公民的基本权利和义务的内容及关系",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-3_2",
+              "name": "国家机构",
+              "keyPoints": "国家机构的组成、职权及运行原则",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-4_2",
+              "name": "基本经济制度",
+              "keyPoints": "我国的基本经济制度和分配制度的内容及意义",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "九年上册",
+          "points": [
+            {
+              "id": "junior-politics-add-1_3",
+              "name": "富强与创新",
+              "keyPoints": "改革开放的成就、意义及未来趋势",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-2_3",
+              "name": "创新驱动发展",
+              "keyPoints": "创新的重要性，我国的创新驱动发展战略",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-3_3",
+              "name": "共同富裕",
+              "keyPoints": "共同富裕的内涵、实现途径及意义",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "junior-politics-add-4_3",
+              "name": "基本政治制度",
+              "keyPoints": "我国的基本政治制度的内容及优势",
+              "questionType": "选择题、材料分析题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "九年下册",
+          "points": [
+            {
+              "id": "junior-politics-add-1_4",
+              "name": "走向未来的少年",
+              "keyPoints": "正确对待学习压力和考试焦虑的方法",
+              "questionType": "选择题、简答题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-physics": {
+      "subjectId": "senior-physics",
+      "subjectName": "高中物理",
+      "gradeGroups": [
+        {
+          "grade": "必修第一册",
+          "points": [
+            {
+              "id": "g1-wl-1",
+              "name": "运动的描述",
+              "keyPoints": "质点、参考系、位移与路程、速度与速率、加速度、x-t图像与v-t图像",
+              "questionType": "选择题、计算题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-wl-2",
+              "name": "匀变速直线运动",
+              "keyPoints": "运动公式、自由落体、竖直上抛、推论应用、实验：打点计时器测速度",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-wl-3",
+              "name": "相互作用",
+              "keyPoints": "重力、弹力、摩擦力、力的合成与分解、正交分解、共点力平衡",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-wl-4",
+              "name": "牛顿运动定律",
+              "keyPoints": "牛顿三定律、超重失重、连接体问题、整体法与隔离法",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "必修第二册",
+          "points": [
+            {
+              "id": "g2-wl-1",
+              "name": "曲线运动",
+              "keyPoints": "运动合成与分解、平抛运动、圆周运动（向心力、向心加速度）",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-wl-2",
+              "name": "万有引力与航天",
+              "keyPoints": "开普勒定律、万有引力定律、天体运动、宇宙速度、卫星变轨",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-wl-3",
+              "name": "机械能守恒定律",
+              "keyPoints": "功与功率、动能定理、机械能守恒、能量守恒",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第一册",
+          "points": [
+            {
+              "id": "g3-wl-1",
+              "name": "动量守恒定律",
+              "keyPoints": "动量与冲量、动量定理、动量守恒定律、碰撞与爆炸",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g3-wl-2",
+              "name": "机械振动与机械波",
+              "keyPoints": "简谐运动、单摆、机械波、波的干涉与衍射、振动图像与波动图像",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-wl-3",
+              "name": "光学",
+              "keyPoints": "光的折射、全反射、光的干涉、衍射、偏振",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第二册",
+          "points": [
+            {
+              "id": "g4-wl-1",
+              "name": "静电场",
+              "keyPoints": "电荷守恒、库仑定律、电场强度、电势、电势能、电容器、带电粒子在电场中运动",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g4-wl-2",
+              "name": "恒定电流",
+              "keyPoints": "欧姆定律、串并联电路、电功与电功率、闭合电路欧姆定律、实验：测电动势和内阻、伏安法测电阻、多用电表、描绘伏安特性曲线",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-wl-3",
+              "name": "磁场",
+              "keyPoints": "磁感应强度、安培力、洛伦兹力、带电粒子在磁场中运动、质谱仪、回旋加速器",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g4-wl-4",
+              "name": "电磁感应",
+              "keyPoints": "磁通量、法拉第电磁感应定律、楞次定律、自感与互感、导轨问题",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g4-wl-5",
+              "name": "交变电流",
+              "keyPoints": "交变电流的产生与描述、有效值、变压器、远距离输电",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第三册 · 热学 与原子物理",
+          "points": [
+            {
+              "id": "g5-wl-1",
+              "name": "热学",
+              "keyPoints": "分子动理论、油膜法测分子大小、理想气体状态方程、气体实验定律、热力学第一定律",
+              "questionType": "选择题、计算题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-wl-2",
+              "name": "原子物理 与波粒二象性",
+              "keyPoints": "光电效应方程、能级跃迁、原子核式结构、衰变、半衰期、核反应方程",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "高一下学期·必修2",
+          "points": [
+            {
+              "id": "senior-physics-add-1",
+              "name": "抛体运动",
+              "keyPoints": "曲线运动的条件和性质；平抛运动的基本规律（水平和竖直方向运动分析）；小船过河、关联速度问题的分析；斜面等限制条件下平抛运动和斜抛、类平抛运动的特点及计算；实验：探究平抛运动",
+              "questionType": "计算题、选择题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-2",
+              "name": "圆周运动",
+              "keyPoints": "匀速圆周运动的线速度、角速度、周期、向心加速度、向心力的概念及计算；生活中圆周运动的实例分析（如汽车过拱桥、圆锥摆等）；实验：探究向心力的大小与哪些因素有关",
+              "questionType": "选择题、计算题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-3",
+              "name": "万有引力定律及其应用",
+              "keyPoints": "开普勒三大定律的理解；万有引力定律的应用，如计算中心天体质量、密度；卫星的运动规律（轨道、速度、周期等）；多星系统和拉格朗日点问题的分析",
+              "questionType": "计算题、选择题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-4",
+              "name": "机械能和能源",
+              "keyPoints": "功的计算（恒力做功、变力做功）；功率的概念及计算（平均功率、瞬时功率）；动能、重力势能概念及计算；机械能守恒定律的判断和应用；动能定理的应用；功能关系的理解；实验：探究外力做功与动能变化的关系、验证机械能守恒定律",
+              "questionType": "计算题、选择题",
+              "difficulty": "★★★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "高二上学期·必修3",
+          "points": [
+            {
+              "id": "senior-physics-add-1_2",
+              "name": "电磁现象和电磁波",
+              "keyPoints": "磁场的基本性质和描述；电磁感应现象的产生条件；电磁波的形成和特点；量子化的初步理解",
+              "questionType": "选择题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修1",
+          "points": [
+            {
+              "id": "senior-physics-add-1_3",
+              "name": "光现象及其应用",
+              "keyPoints": "光的折射定律和折射率的计算；全反射现象及临界角的计算；光的干涉、衍射现象及应用；实验：用双缝干涉实验测定光的波长",
+              "questionType": "选择题、计算题、实验题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修2",
+          "points": [
+            {
+              "id": "senior-physics-add-1_4",
+              "name": "电磁振荡 电磁波",
+              "keyPoints": "电磁振荡的过程和规律；电磁波的发射和接收原理；麦克斯韦电磁场理论的基本内容",
+              "questionType": "选择题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-2_2",
+              "name": "传感器",
+              "keyPoints": "传感器的工作原理和常见类型（如热敏、光敏、力敏传感器）；传感器在实际生活中的应用",
+              "questionType": "选择题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "高二下·必修3",
+          "points": [
+            {
+              "id": "senior-physics-add-1_5",
+              "name": "分子动理论",
+              "keyPoints": "分子大小的估算（油膜法原理及计算）；分子热运动的现象及解释（扩散、布朗运动）；分子间作用力与分子势能随分子间距的变化规律；气体分子运动的统计规律（速率分布等）",
+              "questionType": "选择题、填空题、计算题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-2_3",
+              "name": "气体液体固态",
+              "keyPoints": "理想气体状态方程的推导及应用（多过程问题分析）；气体实验定律（玻意耳定律、查理定律、盖 - 吕萨克定律）的内容及条件；液体的表面张力、浸润与不浸润现象及解释；液晶的物理性质及应用；固体的晶体和非晶体特性（微观结构、物理性质差异）",
+              "questionType": "选择题、计算题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-3_2",
+              "name": "热力学定律",
+              "keyPoints": "热力学第一定律（功、热量与内能变化的关系及计算）；热力学第二定律的两种表述及微观意义；能量耗散现象及对能源利用的影响；能源的开发、利用与可持续发展",
+              "questionType": "选择题、简答题",
+              "difficulty": "★★★",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-physics-add-4_2",
+              "name": "原子和原子核",
+              "keyPoints": "原子的核式结构模型（α粒子散射实验及结论）；氢原子光谱和能级结构（能级跃迁规律及光子发射、吸收计算）；原子核的衰变（α衰变、β衰变规律及方程书写）；半衰期的概念及应用；裂变、聚变反应方程书写及能量计算；人工核反应的原理和典型例子",
+              "questionType": "选择题、计算题",
+              "difficulty": "★★★★",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-chemistry": {
+      "subjectId": "senior-chemistry",
+      "subjectName": "高中化学",
+      "gradeGroups": [
+        {
+          "grade": "必修第一册",
+          "points": [
+            {
+              "id": "g1-hx-1",
+              "name": "物质的分类及转化",
+              "keyPoints": "物质分类标准、离子反应与离子方程式、氧化还原反应、胶体性质",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-hx-2",
+              "name": "物质的量",
+              "keyPoints": "物质的量与阿伏加德罗常数、摩尔质量与气体摩尔体积、物质的量浓度与溶液配制",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-hx-3",
+              "name": "铁及其化合物与金属材料",
+              "keyPoints": "铁及其化合物转化、钠及其化合物、氯及其化合物、铝的两性",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-hx-4",
+              "name": "物质结构 元素周期律",
+              "keyPoints": "原子结构与核素、元素周期表与周期律、化学键与电子式",
+              "questionType": "选择题、填空题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "必修第二册",
+          "points": [
+            {
+              "id": "g2-hx-1",
+              "name": "化学反应与能量",
+              "keyPoints": "反应热与热化学方程式、盖斯定律、原电池原理、化学反应速率",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-hx-2",
+              "name": "有机化合物",
+              "keyPoints": "甲烷与烷烃、乙烯与苯、乙醇与乙酸、基本营养物质",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-hx-3",
+              "name": "化工生产中的重要非金属元素",
+              "keyPoints": "硫及其化合物、氮及其化合物、硫酸与硝酸的制备",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-hx-4",
+              "name": "化学与可持续发展",
+              "keyPoints": "金属矿物开发与利用、海水资源利用、化石燃料与环境保护",
+              "questionType": "选择题、简答题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第一册 · 化学反应原理",
+          "points": [
+            {
+              "id": "g3-hx-1",
+              "name": "化学反应的热效应",
+              "keyPoints": "焓变计算、热化学方程式、盖斯定律、燃烧热与中和热",
+              "questionType": "选择题、填空题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g3-hx-2",
+              "name": "化学反应速率与化学平衡",
+              "keyPoints": "速率计算与影响因素、化学平衡的建立与移动、平衡常数与转化率",
+              "questionType": "选择题、原理题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g3-hx-3",
+              "name": "水溶液中的离子反应与平衡",
+              "keyPoints": "弱电解质电离平衡、水的电离与pH、盐类水解、沉淀溶解平衡",
+              "questionType": "选择题、原理题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g3-hx-4",
+              "name": "化学反应与电能",
+              "keyPoints": "原电池与电解池、电极反应式书写、金属腐蚀与防护",
+              "questionType": "选择题、原理题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第二册 · 物质结构与性质",
+          "points": [
+            {
+              "id": "g4-hx-1",
+              "name": "原子结构与性质",
+              "keyPoints": "核外电子排布、电离能与电负性",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-hx-2",
+              "name": "分子结构与性质",
+              "keyPoints": "共价键参数、杂化轨道与VSEPR模型、分子极性与氢键",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-hx-3",
+              "name": "晶体结构与性质",
+              "keyPoints": "四种晶体类型、晶胞计算、配合物结构",
+              "questionType": "选择题、计算题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第三册 · 有机化学基础",
+          "points": [
+            {
+              "id": "g5-hx-1",
+              "name": "有机化合物的结构特点与研究方法",
+              "keyPoints": "有机物分类与命名、同分异构体、分子结构测定",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-hx-2",
+              "name": "烃",
+              "keyPoints": "烷烃与取代反应、烯烃与加成反应、苯与芳香烃、卤代烃",
+              "questionType": "选择题、推断题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-hx-3",
+              "name": "烃的衍生物",
+              "keyPoints": "醇酚醛酮羧酸酯的结构与性质、官能团转化、有机合成与逆合成分析",
+              "questionType": "推断题、合成题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-hx-4",
+              "name": "生物大分子与合成高分子",
+              "keyPoints": "糖类油脂蛋白质、高分子化合物与聚合反应",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "高一上·必修一",
+          "points": [
+            {
+              "id": "senior-chemistry-add-1",
+              "name": "铁金属材料",
+              "keyPoints": "铁及其化合物（FeO、Fe₂O₃、Fe₃O₄、Fe(OH)₂、Fe(OH)₃、Fe²⁺、Fe³⁺）的性质、相互转化；铁合金的性能和用途",
+              "questionType": "选择题判断铁及其化合物性质和转化关系；推断题根据现象推断铁元素相关物质；实验题考查铁化合物的制备和检验",
+              "difficulty": "★★★",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-math": {
+      "subjectId": "senior-math",
+      "subjectName": "高中数学",
+      "gradeGroups": [
+        {
+          "grade": "必修第一册",
+          "points": [
+            {
+              "id": "g1-sx-1",
+              "name": "集合与常用逻辑用语",
+              "keyPoints": "集合的概念与运算、充分必要条件、全称量词与存在量词",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-sx-2",
+              "name": "一元二次函数、方程与不等式",
+              "keyPoints": "不等式性质、基本不等式、一元二次不等式、恒成立问题",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sx-3",
+              "name": "函数的概念与性质",
+              "keyPoints": "函数定义域与值域、单调性、奇偶性、对称性、周期性、函数零点与存在性定理、二分法",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sx-4",
+              "name": "指数函数与对数函数",
+              "keyPoints": "指对运算、幂指对函数图像与性质、复合函数",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sx-5",
+              "name": "三角函数 · 图像 与性质",
+              "keyPoints": "任意角的三角函数、同角基本关系、诱导公式、三角函数图像与性质",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sx-6",
+              "name": "三角函数 · 恒等变换",
+              "keyPoints": "两角和差公式、二倍角公式、辅助角公式、三角恒等变换综合",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "必修第二册",
+          "points": [
+            {
+              "id": "g2-sx-1",
+              "name": "解三角形",
+              "keyPoints": "正弦定理、余弦定理、面积公式、边角互化、实际应用（测量/航海）",
+              "questionType": "选择题、解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-sx-2",
+              "name": "平面向量",
+              "keyPoints": "向量概念、线性运算、数量积、坐标运算、向量应用",
+              "questionType": "选择题、填空题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g2-sx-3",
+              "name": "复数",
+              "keyPoints": "复数概念、四则运算、几何意义",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g2-sx-4",
+              "name": "立体几何初步",
+              "keyPoints": "空间几何体、表面积与体积、空间点线面位置关系、平行与垂直",
+              "questionType": "选择题、解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-sx-5",
+              "name": "统计",
+              "keyPoints": "抽样方法、用样本估计总体、统计图表、变量相关性",
+              "questionType": "解答题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g2-sx-6",
+              "name": "概率",
+              "keyPoints": "随机事件的概率、古典概型、几何概型、条件概率、独立重复试验",
+              "questionType": "选择题、解答题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第一册",
+          "points": [
+            {
+              "id": "g3-sx-1",
+              "name": "空间向量与立体几何",
+              "keyPoints": "空间直角坐标系、空间向量运算、用向量法证明平行与垂直、求空间角",
+              "questionType": "解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-sx-2",
+              "name": "直线与圆的方程",
+              "keyPoints": "直线方程、圆的方程、直线与圆的位置关系、圆与圆的位置关系",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g3-sx-3",
+              "name": "圆锥曲线的方程",
+              "keyPoints": "椭圆、双曲线、抛物线的定义与性质、直线与圆锥曲线的位置关系",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第二册",
+          "points": [
+            {
+              "id": "g4-sx-1",
+              "name": "数列",
+              "keyPoints": "等差数列、等比数列、数列通项公式、数列求和、数列综合应用",
+              "questionType": "选择题、解答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-sx-2",
+              "name": "一元函数的导数及其应用",
+              "keyPoints": "导数概念与几何意义、导数运算、导数判断单调性、极值与最值、导数压轴题",
+              "questionType": "选择题、解答题",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第三册",
+          "points": [
+            {
+              "id": "g5-sx-1",
+              "name": "计数原理",
+              "keyPoints": "分类加法与分步乘法、排列与组合、二项式定理",
+              "questionType": "选择题、填空题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-sx-2",
+              "name": "随机变量及其分布",
+              "keyPoints": "离散型随机变量、分布列、期望与方差、二项分布、正态分布",
+              "questionType": "解答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-sx-3",
+              "name": "成对数据的统计分析",
+              "keyPoints": "一元线性回归模型、独立性检验、相关性分析",
+              "questionType": "解答题",
+              "difficulty": "中等"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-chinese": {
+      "subjectId": "senior-chinese",
+      "subjectName": "高中语文",
+      "gradeGroups": [
+        {
+          "grade": "现代文阅读",
+          "points": [
+            {
+              "id": "sc-yw-10",
+              "name": "信息类文本阅读 · 论述类",
+              "keyPoints": "筛选并整合文中信息、分析论点论据论证、归纳内容要点、概括中心意思、分析作者观点态度；仔细阅读文本，标注关键信息，对比选项与原文",
+              "questionType": "选择题（判断选项内容与原文是否一致）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-21",
+              "name": "信息类文本阅读 · 实用类",
+              "keyPoints": "筛选整合信息、归纳内容要点、分析文本的文体特征和主要表现手法、评价文本的主要观点和基本倾向、探究文本中的某些问题",
+              "questionType": "主观题（概括信息、分析特点、探究问题等）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-12",
+              "name": "文学类文本阅读",
+              "keyPoints": "分析作品结构、概括作品主题、分析人物形象、赏析作品内涵、品味语言表达艺术、对作品进行个性化阅读和有创意的解读",
+              "questionType": "主观题（分析人物形象特点、赏析语句、探究主题等）",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "古代诗文阅读",
+          "points": [
+            {
+              "id": "sc-yw-5",
+              "name": "文言实词",
+              "keyPoints": "通假字、古今异义、一词多义、词类活用等（如“沛公军霸上”中“军”是名词作动词，驻军）",
+              "questionType": "选择题（判断实词解释正误）、翻译题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-17",
+              "name": "文言虚词",
+              "keyPoints": "常见文言虚词（如“之”“而”“以”“其”等）的意义和用法",
+              "questionType": "选择题（比较虚词意义和用法的异同）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-18",
+              "name": "文言句式",
+              "keyPoints": "判断句、被动句、倒装句（宾语前置、状语后置等）、省略句等特殊句式",
+              "questionType": "翻译题（考查句式的识别和翻译）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-6",
+              "name": "文言文翻译",
+              "keyPoints": "将文言文句子准确翻译成现代汉语，要求字词落实、句式正确；逐字翻译，注意词类活用、特殊句式，并检查通顺",
+              "questionType": "主观题（翻译文中指定句子）",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-19",
+              "name": "文意理解与概括",
+              "keyPoints": "对文章内容的理解、人物形象的分析、事件的概括等；仔细阅读文本，抓住关键语句，提炼要点",
+              "questionType": "主观题（概括主要内容、分析人物特点等）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-7",
+              "name": "诗歌意象与意境",
+              "keyPoints": "常见意象的含义（如“月”代表思念）、意境的分析与把握",
+              "questionType": "主观题（分析意象的作用、概括意境特点）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-8",
+              "name": "诗歌表现手法",
+              "keyPoints": "修辞手法（比喻、拟人等）、抒情手法（直抒胸臆、借景抒情等）、表现手法（衬托、对比等）",
+              "questionType": "主观题（分析诗歌运用的表现手法及其效果）",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-20",
+              "name": "诗歌情感主旨",
+              "keyPoints": "诗人的情感表达、诗歌的主题思想",
+              "questionType": "主观题（概括诗歌情感、分析主题）",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-9",
+              "name": "名句默写",
+              "keyPoints": "新课标要求背诵的 60 篇（课标推荐 72 篇，其中 12 篇选修不作硬性要求）",
+              "questionType": "填空题（根据提示填写诗句）",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "语言文字运用",
+          "points": [
+            {
+              "id": "sc-yw-1",
+              "name": "字音字形",
+              "keyPoints": "多音字、形近字、易错字的读音和字形（如“狡黠（xiá）”“脍炙人口”）",
+              "questionType": "选择题（判断读音或字形正误）",
+              "difficulty": "基础"
+            },
+            {
+              "id": "sc-yw-2",
+              "name": "词语运用",
+              "keyPoints": "近义词辨析（如“必须”与“必需”）、成语辨析（如“不孚众望”与“不负众望”）、词语在语境中的正确使用",
+              "questionType": "选择题（选择恰当词语填空或判断词语使用正误）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-3",
+              "name": "病句辨析",
+              "keyPoints": "语序不当、搭配不当、成分残缺或赘余、结构混乱、表意不明、不合逻辑等病句类型",
+              "questionType": "选择题（选择没有语病的一项或修改病句）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-4",
+              "name": "标点符号",
+              "keyPoints": "常见标点符号（如逗号、句号、分号、引号、问号等）的正确使用",
+              "questionType": "选择题（判断标点使用是否正确）或在写作中间接考查",
+              "difficulty": "基础"
+            },
+            {
+              "id": "sc-yw-14",
+              "name": "语句连贯",
+              "keyPoints": "语句排序、语句复位、补写语句等，考查语言的连贯性和逻辑性",
+              "questionType": "选择题（语句排序题）、主观题（补写语句）",
+              "difficulty": "中等"
+            },
+            {
+              "id": "sc-yw-22",
+              "name": "仿用句式",
+              "keyPoints": "按照给定句式、修辞等要求进行仿写，考查语言运用和创新能力",
+              "questionType": "主观题（仿写句子）",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-23",
+              "name": "语言综合运用",
+              "keyPoints": "信息提取与概括、图文转换、语言表达得体、逻辑推理等",
+              "questionType": "主观题（根据材料提取信息、拟写宣传语等）",
+              "difficulty": "较难"
+            }
+          ]
+        },
+        {
+          "grade": "写作",
+          "points": [
+            {
+              "id": "sc-yw-15",
+              "name": "审题立意",
+              "keyPoints": "准确理解材料内涵，确定文章的立意方向；认真分析材料，多角度思考，确定最佳立意",
+              "questionType": "作文题（材料作文、命题作文、任务驱动型作文）",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-24",
+              "name": "思辨性表达",
+              "keyPoints": "辩证分析、多角度思考、批判性思维；观点与反观点的交锋；立意的深度与层次；避免单向度、非黑即白",
+              "questionType": "作文题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-16",
+              "name": "论述逻辑",
+              "keyPoints": "论点明确、论据典型（事实/理论论据）、论证严密；分论点递进、结构清晰",
+              "questionType": "作文题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "sc-yw-25",
+              "name": "情境任务写作",
+              "keyPoints": "任务驱动型作文的任务指令落实；身份意识、对象意识、场景意识；书信、演讲稿、倡议书、发言稿等文体的格式规范",
+              "questionType": "作文题",
+              "difficulty": "较难"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-english": {
+      "subjectId": "senior-english",
+      "subjectName": "高中英语",
+      "gradeGroups": [
+        {
+          "grade": "词汇知识",
+          "points": [
+            {
+              "id": "g-yy-1",
+              "name": "词汇拼写与词形变化",
+              "keyPoints": "高考688高频词拼写、词形变化规则（名词复数/动词三单过去式过去分词/形容词变副词名词）、词根词缀派生规律、易混拼写词辨析",
+              "questionType": "语法填空+写作",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g-yy-2",
+              "name": "词汇辨析与固定搭配",
+              "keyPoints": "近义词辨析、动词短语、固定搭配、习惯表达与句型、一词多义与熟词生义",
+              "questionType": "完形填空+语法填空",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "语法知识·词法",
+          "points": [
+            {
+              "id": "g-yy-3",
+              "name": "冠词与数词",
+              "keyPoints": "不定冠词a/an用法、定冠词the用法、零冠词用法、基数词与序数词",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g-yy-4",
+              "name": "名词",
+              "keyPoints": "可数与不可数名词、单复数变化规则、抽象名词具体化、名词所有格",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-5",
+              "name": "代词",
+              "keyPoints": "人称代词与物主代词、反身代词、不定代词（some/any/many/much/few/little等）、指示代词、疑问代词、关系代词、it的用法",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-6",
+              "name": "形容词与副词",
+              "keyPoints": "形容词与副词的句法功能、位置区别、比较级和最高级、倍数表达法",
+              "questionType": "语法填空+短文改错+写作",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-7",
+              "name": "介词与连词",
+              "keyPoints": "常用介词用法、介词短语与固定搭配、并列连词、从属连词",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-8",
+              "name": "动词时态 · 基础时态",
+              "keyPoints": "一般现在时、一般过去时、一般将来时、现在进行时、过去进行时",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-9",
+              "name": "动词时态 · 完成时态 与综合运用",
+              "keyPoints": "现在完成时、现在完成进行时、过去完成时、过去将来时、时态综合运用与判断",
+              "questionType": "语法填空+短文改错+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-10",
+              "name": "动词被动语态",
+              "keyPoints": "被动语态构成、各时态的被动语态、双宾语动词被动、主动表被动、get型被动",
+              "questionType": "语法填空+短文改错+写作",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-11",
+              "name": "非谓语动词 · 不定式 与动名词",
+              "keyPoints": "不定式用法、动名词用法、不定式与动名词作宾语的区别",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-12",
+              "name": "非谓语动词 · 分词 与独立主格",
+              "keyPoints": "现在分词与过去分词的用法、非谓语的时态与语态变化、独立主格结构",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-13",
+              "name": "情态动词",
+              "keyPoints": "基本用法（can/must/should等）、表示推测、表示态度、虚拟语气中的运用",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "senior-english-add-1",
+              "name": "形容词和副词",
+              "keyPoints": "形容词和副词原级、比较级、最高级的用法；形容词和副词在句中的区别和位置",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-1",
+              "name": "时态运用",
+              "keyPoints": "一般现在时、一般过去时、进行时、完成时等几种时态的运用",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "语法知识·句法",
+          "points": [
+            {
+              "id": "g-yy-14",
+              "name": "句子成分与基本句型",
+              "keyPoints": "五种基本句型、句子成分识别、简单句并列句复合句区分、长难句分析",
+              "questionType": "长难句理解的基础",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-15",
+              "name": "主谓一致",
+              "keyPoints": "语法一致、意义一致、就近原则、特殊结构的主谓一致",
+              "questionType": "语法填空+短文改错",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-16",
+              "name": "名词性从句",
+              "keyPoints": "主语从句、宾语从句、表语从句、同位语从句、与定语从句的区别",
+              "questionType": "语法填空+写作",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g-yy-17",
+              "name": "定语从句 · 关系代词副词 与限制性",
+              "keyPoints": "关系代词（who/whom/whose/which/that/as）用法、关系副词（when/where/why）用法、限制性与非限制性定语从句",
+              "questionType": "语法填空+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-18",
+              "name": "定语从句 · 介词关系代词 与易混辨析",
+              "keyPoints": "介词+关系代词结构、that与which的区别、as与which引导非限制性定语从句的区别、定语从句中的主谓一致",
+              "questionType": "语法填空+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-19",
+              "name": "状语从句 · 时间 地点 原因 目的 结果",
+              "keyPoints": "时间状语从句、地点状语从句、原因状语从句、目的状语从句、结果状语从句",
+              "questionType": "语法填空+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-20",
+              "name": "状语从句 · 条件 让步 方式 比较 与省略",
+              "keyPoints": "条件状语从句、让步状语从句、方式状语从句、比较状语从句、状语从句的省略现象",
+              "questionType": "语法填空+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-21",
+              "name": "特殊句式 · 倒装 强调 省略",
+              "keyPoints": "倒装句（完全倒装与部分倒装）、强调句（It is/was...that/who...）、省略句",
+              "questionType": "语法填空+短文改错+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-22",
+              "name": "特殊句式 · 虚拟语气 感叹句 插入语",
+              "keyPoints": "虚拟语气（与现在/过去/将来事实相反的条件句、名词性从句中的虚拟、含蓄条件句）、感叹句与祈使句、插入语",
+              "questionType": "语法填空+短文改错+写作",
+              "difficulty": "较难"
+            },
+            {
+              "id": "senior-english-add-1-2",
+              "name": "动词时态与语态",
+              "keyPoints": "动词常用的八种时态的构成及用法；动词被动语态的构成及用法；非谓语动词的构成及用法",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-3",
+              "name": "强调句、It的用法、省略和插入语",
+              "keyPoints": "强调句、It的用法、省略和插入语",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "语篇与语用知识",
+          "points": [
+            {
+              "id": "g-yy-23",
+              "name": "语篇衔接与连贯",
+              "keyPoints": "篇章逻辑结构、衔接手段（指代/替代/省略/连接词/词汇复现）、主题句与支撑细节、语篇标记词",
+              "questionType": "贯穿全卷的能力",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g-yy-24",
+              "name": "情景交际与语用",
+              "keyPoints": "常见交际表达（问候/邀请/道歉/感谢/建议等）、语言得体性、英汉差异对比",
+              "questionType": "听力+写作",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "题型专项",
+          "points": [
+            {
+              "id": "senior-english-add-1-4",
+              "name": "阅读理解",
+              "keyPoints": "掌握主旨大意，辨别主旨句与细节关系的能力；归纳全文信息，理解全篇信息间的逻辑关系并进行推理、判断的能力；深层理解，挖掘文章没有明确表达的意义的能力；数据推理，图形辨认，结合常识，理解主题的能力；既能根据所提供的信息去理解，也能结合中学生应有的常识去理解和判断推理；较复杂的长难句的处理能力",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-5",
+              "name": "完形填空",
+              "keyPoints": "强调篇章阅读，考查分析推理能力；从多角度考查词汇辨析；长难句的处理和分析能力",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-6",
+              "name": "语法填空",
+              "keyPoints": "从词法上，主要考查：词的时态、语态、非谓语动词及情态动词的用法等；形容词、副词的比较等级；主谓语一致及其他的一致关系；连词、关系词的使用等；从句法上看，涉及到简单句否定、疑问、倒装、省略、替代等变化；从行文逻辑上看，人物的性别及与之相对应的物主代词、句义的并列与转折、时间的顺序、数量的增减以及因果的倒置等",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "听说考试",
+          "points": [
+            {
+              "id": "senior-english-add-1-7",
+              "name": "模仿朗读",
+              "keyPoints": "音标发音、语音语调、停顿、速度的掌握；考生对照片断的字幕朗读，要求考生的语音、语调和语速尽可能与片断保持一致",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-8",
+              "name": "角色扮演",
+              "keyPoints": "准确获取有效信息，用速记技巧记下对话中的关键信息；将汉语句子译成符合英语语法规范的句子。在，中英转化",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-english-add-1-9",
+              "name": "故事复述",
+              "keyPoints": "准确把握信息、逻辑合理、行文规范、符合英语语法规范",
+              "questionType": "",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-biology": {
+      "subjectId": "senior-biology",
+      "subjectName": "高中生物",
+      "gradeGroups": [
+        {
+          "grade": "必修第一册 · 分子与细胞",
+          "points": [
+            {
+              "id": "g1-sw-1",
+              "name": "走近细胞",
+              "keyPoints": "细胞是生命活动的基本单位、细胞的多样性和统一性、显微镜使用",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-sw-2",
+              "name": "组成细胞的分子",
+              "keyPoints": "蛋白质与核酸、糖类与脂质、水和无机盐",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-sw-3",
+              "name": "细胞的基本结构",
+              "keyPoints": "细胞膜、细胞器、细胞核、生物膜系统",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sw-4",
+              "name": "细胞的物质输入和输出",
+              "keyPoints": "物质跨膜运输方式、渗透作用、质壁分离实验",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-sw-5",
+              "name": "细胞的能量供应和利用",
+              "keyPoints": "酶与ATP、细胞呼吸、光合作用",
+              "questionType": "选择题、简答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g1-sw-6",
+              "name": "细胞的生命历程",
+              "keyPoints": "有丝分裂、细胞分化、衰老与凋亡、癌变",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "必修第二册 · 遗传与进化",
+          "points": [
+            {
+              "id": "g2-sw-1",
+              "name": "遗传因子的发现",
+              "keyPoints": "分离定律、自由组合定律",
+              "questionType": "选择题、遗传题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g2-sw-2",
+              "name": "基因和染色体的关系",
+              "keyPoints": "减数分裂与受精作用、伴性遗传",
+              "questionType": "选择题、遗传题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g2-sw-3",
+              "name": "基因的本质",
+              "keyPoints": "DNA是主要遗传物质、DNA的结构与复制",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-sw-4",
+              "name": "基因的表达",
+              "keyPoints": "转录与翻译、中心法则",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-sw-5",
+              "name": "基因突变及其他变异",
+              "keyPoints": "基因突变、基因重组、染色体变异、人类遗传病",
+              "questionType": "选择题、遗传题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-sw-6",
+              "name": "生物的进化",
+              "keyPoints": "自然选择学说、现代生物进化理论、物种形成",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第一册 · 稳态与调节",
+          "points": [
+            {
+              "id": "g3-sw-1",
+              "name": "人体的内环境与稳态",
+              "keyPoints": "内环境的组成与理化性质、稳态的调节机制",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g3-sw-2",
+              "name": "神经调节",
+              "keyPoints": "反射弧、兴奋的传导与传递、神经系统的分级调节",
+              "questionType": "选择题、简答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-sw-3",
+              "name": "体液调节",
+              "keyPoints": "激素调节、甲状腺激素与血糖调节、神经与体液的协调",
+              "questionType": "选择题、简答题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-sw-4",
+              "name": "免疫调节",
+              "keyPoints": "特异性免疫、免疫失调、免疫学应用",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-sw-5",
+              "name": "植物生命活动的调节",
+              "keyPoints": "生长素的发现与作用、其他植物激素、植物激素间的相互作用",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第二册 · 生物与环境",
+          "points": [
+            {
+              "id": "g4-sw-1",
+              "name": "种群及其动态",
+              "keyPoints": "种群特征、种群数量变化与数学模型、K值与K/2值应用",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-sw-2",
+              "name": "群落及其演替",
+              "keyPoints": "群落结构、种间关系、群落演替",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-sw-3",
+              "name": "生态系统及其稳定性",
+              "keyPoints": "生态系统的结构、能量流动、物质循环、信息传递、稳定性",
+              "questionType": "选择题、简答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g4-sw-4",
+              "name": "人与环境",
+              "keyPoints": "人口增长对生态环境的影响、生物多样性及其保护",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第三册 · 生物技术与工程",
+          "points": [
+            {
+              "id": "g5-sw-1",
+              "name": "发酵工程",
+              "keyPoints": "微生物的培养与分离、发酵条件控制、发酵工程应用",
+              "questionType": "选择题、实验题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-sw-2",
+              "name": "细胞工程",
+              "keyPoints": "植物组织培养与体细胞杂交、动物细胞培养与体细胞克隆、单克隆抗体",
+              "questionType": "选择题、简答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-sw-3",
+              "name": "基因工程",
+              "keyPoints": "基因工程的基本工具、操作程序与应用",
+              "questionType": "选择题、简答题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g5-sw-4",
+              "name": "生物技术的安全性与伦理问题",
+              "keyPoints": "转基因生物的安全性、生物技术伦理、生物武器",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-history": {
+      "subjectId": "senior-history",
+      "subjectName": "高中历史",
+      "gradeGroups": [
+        {
+          "grade": "中外历史纲要（上）",
+          "points": [
+            {
+              "id": "g1-ls-1",
+              "name": "从中华文明起源到秦汉统一",
+              "keyPoints": "早期国家与社会变革、秦中央集权制度、汉武帝大一统",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-ls-2",
+              "name": "三国两晋南北朝至隋唐",
+              "keyPoints": "制度变迁与民族交融、科举制与三省六部制、盛唐气象",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-ls-3",
+              "name": "辽宋夏金元",
+              "keyPoints": "制度创新、经济重心南移、多元文化交融",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-ls-4",
+              "name": "明清中国版图的奠定与挑战",
+              "keyPoints": "君主专制的强化、社会经济与思想文化的新变化",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g1-ls-5",
+              "name": "晚清时期的内忧外患与救亡图存",
+              "keyPoints": "两次鸦片战争、太平天国、洋务运动、甲午战争与戊戌变法",
+              "questionType": "材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g1-ls-6",
+              "name": "辛亥革命与北洋军阀统治",
+              "keyPoints": "辛亥革命与民国建立、北洋军阀的统治、新文化运动",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-ls-7",
+              "name": "新民主主义革命",
+              "keyPoints": "五四运动与马克思主义传播、国共合作与国民革命、土地革命、抗日战争、解放战争",
+              "questionType": "材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g1-ls-8",
+              "name": "中华人民共和国的成立与发展",
+              "keyPoints": "新中国成立与社会主义建设、改革开放与中国特色社会主义",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "senior-history-add-1",
+              "name": "中华民族的抗日战争和人民解放战争",
+              "keyPoints": "抗日战争的背景、全面爆发的标志；抗日民族统一战线的建立；正面战场和敌后战场的抗战；抗日战争的胜利原因及意义；人民解放战争的背景、过程（战略防御、战略反攻、战略决战等阶段）；新民主主义革命的胜利及意义",
+              "questionType": "选择题考查重要战役、政策和事件的时间、地点等细节；主观题分析抗日战争胜利的原因和人民解放战争胜利的必然性",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-1-1",
+              "name": "中华人民共和国成立和社会主义革命与建设",
+              "keyPoints": "中华人民共和国成立的背景、标志及意义；新中国初期的政治建设（政协制度、人民代表大会制度、民族区域自治制度）；土地改革、抗美援朝；社会主义改造的内容、过程及意义；社会主义建设在探索中曲折发展（中共八大、大跃进、人民公社化运动、八字方针、文革等）",
+              "questionType": "选择题考查重要政策、事件的内容和时间；主观题分析社会主义革命与建设时期的成就、失误及经验教训",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-1-2",
+              "name": "改革开放与社会主义现代化建设新时期",
+              "keyPoints": "改革开放的背景、决策；经济体制改革（农村家庭联产承包责任制、城市国有企业改革）；对外开放格局的形成；社会主义市场经济体制的建立；中国特色社会主义理论体系的形成与发展（邓小平理论、重要思想、科学发展观、习近平新时代中国特色社会主义思想）；改革开放以来的巨大成就（经济、科技、外交等方面）",
+              "questionType": "选择题考查改革开放的重大举措和理论成果；主观题分析改革开放的意义和中国特色社会主义道路的探索历程",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "中外历史纲要（下）",
+          "points": [
+            {
+              "id": "g2-ls-1",
+              "name": "古代文明的产生与发展",
+              "keyPoints": "古代希腊罗马、中古时期的欧洲与亚洲",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g2-ls-2",
+              "name": "走向整体的世界",
+              "keyPoints": "新航路开辟、全球联系的建立",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-ls-3",
+              "name": "资本主义制度的确立与扩展",
+              "keyPoints": "英法美资产阶级革命与制度确立、工业革命",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g2-ls-4",
+              "name": "世界大战与十月革命",
+              "keyPoints": "第一次世界大战、俄国十月革命、亚非拉民族民主运动",
+              "questionType": "材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-ls-5",
+              "name": "第二次世界大战与战后国际秩序",
+              "keyPoints": "二战与反法西斯战争、冷战与两极格局、多极化趋势",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g2-ls-6",
+              "name": "20世纪下半叶以来的世界",
+              "keyPoints": "冷战后的世界格局、资本主义新变化、社会主义国家发展",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第一册 · 国家制度与社会治理",
+          "points": [
+            {
+              "id": "g3-ls-1",
+              "name": "政治制度",
+              "keyPoints": "中国古代政治制度、西方政治制度、中国近现代政治制度",
+              "questionType": "选择题、材料题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g3-ls-2",
+              "name": "官员的选拔与管理",
+              "keyPoints": "科举制与文官制度、近现代公务员制度",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-ls-3",
+              "name": "法律与教化",
+              "keyPoints": "中国古代法律与教化、近代法治精神、现代法律体系",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-ls-4",
+              "name": "民族关系与国家关系",
+              "keyPoints": "中国古代民族关系、近代外交制度、当代中国的外交",
+              "questionType": "材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-ls-5",
+              "name": "货币与赋税制度",
+              "keyPoints": "中国古代货币与赋税、近现代财政制度",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-ls-6",
+              "name": "基层治理与社会保障",
+              "keyPoints": "中国古代基层治理、现代社会保障制度",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第二册 · 经济与社会生活",
+          "points": [
+            {
+              "id": "g4-ls-1",
+              "name": "食物生产与社会生活",
+              "keyPoints": "农业起源与食物生产、物种交流",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g4-ls-2",
+              "name": "生产工具与劳作方式",
+              "keyPoints": "古代工具革新、工业革命与工厂制度、现代信息技术",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-ls-3",
+              "name": "商业贸易与日常生活",
+              "keyPoints": "古代商业发展、世界市场的形成、现代商业贸易",
+              "questionType": "材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-ls-4",
+              "name": "村落城镇与居住环境",
+              "keyPoints": "城市化进程、居住环境变迁",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g4-ls-5",
+              "name": "交通与社会变迁",
+              "keyPoints": "古代交通、工业革命与交通运输、现代交通",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-ls-6",
+              "name": "医疗与公共卫生",
+              "keyPoints": "传统医学、近代医学发展、公共卫生体系",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修第三册 · 文化交流与传播",
+          "points": [
+            {
+              "id": "g5-ls-1",
+              "name": "源远流长的中华文化",
+              "keyPoints": "中华优秀传统文化的内涵与特点、中华文化的传承",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-ls-2",
+              "name": "丰富多样的世界文化",
+              "keyPoints": "世界主要文明的特征、文化的多样性与交融",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g5-ls-3",
+              "name": "人口迁徙与文化交融",
+              "keyPoints": "古代人口迁徙、近代殖民与移民、现代移民社会",
+              "questionType": "材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-ls-4",
+              "name": "商路贸易与文化交流",
+              "keyPoints": "丝绸之路、新航路开辟后的文化交流",
+              "questionType": "选择题、材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-ls-5",
+              "name": "战争与文化交锋",
+              "keyPoints": "战争对文化的破坏与重塑、二战后的文化格局",
+              "questionType": "材料题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-ls-6",
+              "name": "文化遗产：全人类共同的财富",
+              "keyPoints": "文化遗产的保护与传承、世界文化遗产",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "高二中外历史纲要下",
+          "points": [
+            {
+              "id": "senior-history-add-1-3",
+              "name": "中古时期的世界",
+              "keyPoints": "西欧封建社会的特征（封君封臣制度、庄园与农奴制、城市的兴起）；拜占庭帝国、俄罗斯帝国的发展历程与特点；阿拉伯帝国、奥斯曼帝国的兴衰；中古时期亚洲和非洲的文明发展（日本大化改新、伊斯兰教的传播等）",
+              "questionType": "选择题考查政治制度、文化特点；主观题分析中古时期不同地区文明发展的差异和原因，以及各帝国对世界历史发展的影响",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-2",
+              "name": "工业革命与马克思主义的诞生",
+              "keyPoints": "第一次工业革命和第二次工业革命的条件、进程、成就、影响；工业革命对社会结构、阶级关系、国际关系的影响；马克思主义诞生的背景、标志、内容、意义；国际工人运动的发展",
+              "questionType": "选择题考查工业革命的发明创造、马克思主义的基本原理；主观题分析工业革命对社会发展的深远影响，以及马克思主义诞生的必然性和对国际工人运动的指导作用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-3",
+              "name": "世界殖民体系与亚非拉民族独立运动",
+              "keyPoints": "资本主义世界殖民体系的形成（背景、过程、影响）；亚非拉民族独立运动（拉丁美洲独立运动、亚洲觉醒、非洲抗争等）的背景、过程、特点及意义",
+              "questionType": "选择题考查殖民扩张的史实和民族独立运动的重要人物、事件；主观题分析殖民体系形成的影响和民族独立运动的作用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-4",
+              "name": "两次世界大战、十月革命与国际秩序的演变",
+              "keyPoints": "第一次世界大战的背景、原因、过程、结果及战后国际秩序（凡尔赛-华盛顿体系）的形成、特点；十月革命的背景、过程、意义及苏联的社会主义实践（战时共产主义政策、新经济政策、斯大林模式）；亚非拉民族民主运动的高涨（背景、表现、影响）；第二次世界大战的背景、原因、过程、结果及战后国际秩序（雅尔塔体系）的形成、特点",
+              "questionType": "选择题考查战争的重要战役、条约内容和民族民主运动的具体事件；主观题分析两次世界大战对国际秩序的影响、十月革命的世界意义以及苏联社会主义实践的经验教训",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-5",
+              "name": "20世纪下半叶世界的新变化",
+              "keyPoints": "冷战与国际格局的演变（冷战的背景、表现、影响，多极化趋势的出现和发展）；资本主义国家的新变化（经济政策调整、福利国家的发展、第三产业的兴起等）；社会主义国家的发展与变化（苏联的改革与解体、中国的改革开放等）；世界殖民体系的瓦解与新兴国家的发展（亚非拉国家的独立、发展与挑战）",
+              "questionType": "选择题考查重要事件和政策的内容；主观题分析冷战对世界格局的影响、不同国家发展变化的原因和影响",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-history-add-6",
+              "name": "当代世界发展的特点与主要趋势",
+              "keyPoints": "世界多极化与经济全球化（多极化趋势的加强、经济全球化的表现、影响及挑战）；和平发展合作共赢的历史潮流（和平与发展的时代主题、人类命运共同体理念等）",
+              "questionType": "选择题考查多极化和全球化的具体表现；主观题分析世界多极化和经济全球化的发展趋势以及中国在其中的作用和贡献",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-geography": {
+      "subjectId": "senior-geography",
+      "subjectName": "高中地理",
+      "gradeGroups": [
+        {
+          "grade": "自然地理",
+          "points": [
+            {
+              "id": "zr-dl-1",
+              "name": "地球运动的地理意义",
+              "keyPoints": "太阳直射点移动轨迹与昼夜长短变化规律、正午太阳高度角的计算与应用（楼间距、太阳能集热板倾角、日影朝向）、时间计算（地方时、区时、国际日期变更线）、晨昏线判读与昼夜交替、黄赤交角变化的影响",
+              "questionType": "选择题为主",
+              "difficulty": "较难"
+            },
+            {
+              "id": "zr-dl-2",
+              "name": "大气受热过程与气温",
+              "keyPoints": "太阳辐射到地面辐射到大气逆辐射的能量传递过程、温室效应原理与保温作用、逆温现象及其影响、气温日较差与年较差的成因分析",
+              "questionType": "选择题为主",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zr-dl-3",
+              "name": "热力环流与风",
+              "keyPoints": "热力环流原理（海陆风、山谷风、城市热岛）、近地面风向判定（气压梯度力+地转偏向力+摩擦力）、三圈环流与气压带风带的分布与季节移动、季风环流（东亚与南亚季风的成因与风向）",
+              "questionType": "选择题必考",
+              "difficulty": "较难"
+            },
+            {
+              "id": "zr-dl-4",
+              "name": "天气系统",
+              "keyPoints": "锋面系统（冷锋、暖锋、准静止锋的天气特征与过境过程）、气旋与反气旋（气压分布、气流方向、天气状况）、锋面气旋的判读、我国主要天气现象的成因（梅雨、寒潮、台风、沙尘暴）",
+              "questionType": "选择题+综合题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "zr-dl-5",
+              "name": "气候类型的成因、特征与分布",
+              "keyPoints": "气候类型的判读方法（以温定带、以水定型）、全球主要气候类型的成因特征与分布规律、影响气候的因素（纬度、海陆、地形、洋流、大气环流）、非地带性气候的成因分析",
+              "questionType": "选择题+综合题均高频",
+              "difficulty": "较难"
+            },
+            {
+              "id": "zr-dl-6",
+              "name": "水循环与河流",
+              "keyPoints": "水循环类型（海陆间、陆地内、海上内）与环节、河流补给类型（降水、冰雪融水、地下水、湖泊水）及水文特征、河流的水系特征与水文特征（流量、含沙量、汛期、结冰期）、湖泊对河流的调蓄作用",
+              "questionType": "选择题+综合题高频",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zr-dl-7",
+              "name": "洋流",
+              "keyPoints": "世界洋流分布规律（副热带与副极地环流）、洋流对地理环境的影响（气候、渔场、航海、污染物扩散）、厄尔尼诺与拉尼娜现象",
+              "questionType": "选择题为主",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zr-dl-8",
+              "name": "地壳物质循环与内力作用",
+              "keyPoints": "岩石类型（岩浆岩、沉积岩、变质岩）及其相互转化、板块构造学说与地震带火山带分布、地质构造（褶皱、断层）及其对工程选址找矿的意义、构造地貌（背斜谷、向斜山、断块山、地堑、地垒）",
+              "questionType": "选择题+综合题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zr-dl-9",
+              "name": "外力作用与地貌",
+              "keyPoints": "风化侵蚀搬运沉积四种外力作用、流水地貌（V形谷、冲积扇、三角洲、河漫滩、河流阶地）、风成地貌（风蚀蘑菇、沙丘、雅丹地貌）、海岸地貌（海蚀崖、海蚀柱、沙滩）与喀斯特地貌、冰川地貌（U形谷、冰碛湖）",
+              "questionType": "选择题+综合题均高频",
+              "difficulty": "中等"
+            },
+            {
+              "id": "zr-dl-10",
+              "name": "自然地理环境的整体性与差异性",
+              "keyPoints": "地理环境各要素（气候、地形、水文、土壤、生物）的相互关系、整体性原理的应用（牵一发而动全身）、陆地自然带的分布规律（纬度地带性、经度地带性、垂直地带性）、垂直地域分异规律（基带、垂直带谱、雪线高度影响因素）、非地带性现象及其成因",
+              "questionType": "综合题高频",
+              "difficulty": "较难"
+            },
+            {
+              "id": "zr-dl-11",
+              "name": "自然灾害",
+              "keyPoints": "气象灾害（台风、干旱、洪涝、寒潮）的成因分布与防御、地质灾害（地震、滑坡、泥石流）的成因诱发因素与防御、防灾减灾措施",
+              "questionType": "选择题为主",
+              "difficulty": "基础"
+            },
+            {
+              "id": "senior-geography-add-12",
+              "name": "自然环境中的物质运动和能量交换",
+              "keyPoints": "岩石圈的物质循环；地表形态的塑造（内力作用和外力作用）；大气环流和气候类型；水循环和洋流的深入分析",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-geography-add-13",
+              "name": "自然环境的整体性和差异性",
+              "keyPoints": "自然环境整体性的表现和应用；地域分异规律（水平地域分异和垂直地域分异）",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "人文地理",
+          "points": [
+            {
+              "id": "rw-dl-1",
+              "name": "人口",
+              "keyPoints": "人口增长模式（原始型、传统型、现代型）及其转变、人口金字塔图的判读、人口迁移的影响因素与影响（迁入地与迁出地）、环境人口容量与人口合理容量",
+              "questionType": "选择题为主",
+              "difficulty": "基础"
+            },
+            {
+              "id": "rw-dl-2",
+              "name": "城市与城镇化",
+              "keyPoints": "城市功能分区（商业区、住宅区、工业区的区位与特征）、地租水平与付租能力（地租等值线图的判读）、中心地理论（不同等级城市的服务范围与数量关系）、城镇化进程的阶段特征（初期、中期、后期）、城镇化问题与解决措施（城市内涝、热岛效应、交通拥堵）",
+              "questionType": "选择题+综合题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "rw-dl-3",
+              "name": "农业区位与农业地域类型",
+              "keyPoints": "农业区位因素（自然：光热水土地形；社会经济：市场交通政策科技）、区位因素的变化（市场变化、技术发展、交通改善对农业的影响）、主要农业地域类型（季风水田农业、商品谷物农业、大牧场放牧业、混合农业、乳畜业、热带种植园农业）的特征与区位、我国主要农业区的区位条件分析",
+              "questionType": "选择题+综合题均高频",
+              "difficulty": "中等"
+            },
+            {
+              "id": "rw-dl-4",
+              "name": "工业区位与工业地域",
+              "keyPoints": "工业区位因素（原料、动力、劳动力、市场、交通、政策、环境、科技）、工业导向类型（原料导向、市场导向、技术导向、劳动力导向、动力导向）、工业集聚与工业分散的利弊、产业转移的规律（从发达地区向欠发达地区转移的产业类型与驱动因素）、新质生产力与高新技术产业的区位要求",
+              "questionType": "选择题+综合题均高频",
+              "difficulty": "中等"
+            },
+            {
+              "id": "rw-dl-5",
+              "name": "交通运输与区域发展",
+              "keyPoints": "主要运输方式的特点与选择、交通运输线的区位因素（自然、社会经济、技术）、交通枢纽与交通网络、交通运输对聚落形态商业网点布局的影响",
+              "questionType": "选择题为主",
+              "difficulty": "基础"
+            },
+            {
+              "id": "rw-dl-6",
+              "name": "人地关系与可持续发展",
+              "keyPoints": "环境问题的类型（资源短缺、生态破坏、环境污染）与成因、可持续发展的内涵与基本原则、循环经济（清洁生产、生态农业）、中国重大发展战略（主体功能区、一带一路、海洋强国、乡村振兴）",
+              "questionType": "选择题+综合题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "rw-dl-7",
+              "name": "服务业区位",
+              "keyPoints": "服务业的分类（生产性、生活性、公共性）、服务业区位因素的变化（网络科技、市场需求的影响）、现代服务业（电子商务、现代物流、数字经济）的区位特征",
+              "questionType": "选择题为主",
+              "difficulty": "基础"
+            },
+            {
+              "id": "senior-geography-add-1",
+              "name": "城镇与乡村",
+              "keyPoints": "乡村的土地利用；城镇内部空间结构；不同等级城镇的服务功能；城镇化的过程和特点；城镇化对地理环境的影响",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-geography-add-1-1",
+              "name": "产业区位因素",
+              "keyPoints": "农业区位因素及其变化；工业区位因素及其变化；服务业区位因素及其变化",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-geography-add-1-2",
+              "name": "交通运输布局与区域发展",
+              "keyPoints": "交通运输方式和布局的变化；交通运输布局对区域发展的影响",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-geography-add-1-3",
+              "name": "环境与发展",
+              "keyPoints": "人类面临的主要环境问题；可持续发展的内涵和原则；中国的可持续发展实践",
+              "questionType": "选择题、综合题",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "区域地理",
+          "points": [
+            {
+              "id": "qy-dl-1",
+              "name": "区域空间定位与地理特征描述",
+              "keyPoints": "经纬网定位（重要经纬线穿过的地区）、区域地理特征描述框架（自然：地理位置到地形到气候到水文到植被到土壤；人文：人口到农业到工业到城市到交通）、不同尺度区域（世界大洲、主要国家；中国四大地理分区、主要地形区、河流）",
+              "questionType": "综合题第一问常考",
+              "difficulty": "较难"
+            },
+            {
+              "id": "qy-dl-2",
+              "name": "区域生态与环境治理",
+              "keyPoints": "荒漠化的成因与治理（西北地区）、水土流失的成因与治理（黄土高原、南方红壤区）、森林破坏与湿地保护、流域综合治理（长江流域、黄河流域的生态问题与开发整治）、石漠化的成因与治理（西南喀斯特地区）",
+              "questionType": "综合题高频",
+              "difficulty": "中等"
+            },
+            {
+              "id": "qy-dl-3",
+              "name": "区域资源调配与产业转移",
+              "keyPoints": "资源跨区域调配工程（南水北调、西气东输、西电东送）的线路原因与影响、产业转移的一般规律与影响因素、产业转移对转入区与转出区的不同影响",
+              "questionType": "选择题+综合题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "qy-dl-4",
+              "name": "资源、环境与国家安全",
+              "keyPoints": "战略性矿产资源（稀土、锂矿等）的分布与安全、能源安全（能源结构、新能源开发、碳达峰碳中和）、海洋权益（专属经济区、海洋资源开发）、耕地保护与粮食安全",
+              "questionType": "选择题为主",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "地理技能与方法",
+          "points": [
+            {
+              "id": "jn-dl-1",
+              "name": "等值线图判读",
+              "keyPoints": "等高线地形图的判读（地形类型识别、坡度陡缓、通视问题、剖面图绘制）、等温线与等降水量线的判读、等压线图的判读（风力大小、风向判断、天气系统定位）",
+              "questionType": "全卷渗透",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jn-dl-2",
+              "name": "地理综合分析与表述",
+              "keyPoints": "地理成因分析的答题框架（自然原因+人为原因；直接原因+深层原因）、影响类问题的分析思路（有利与不利；经济与社会与生态）、措施类问题的分层回答（工程措施+生物措施+管理措施）、地理术语的规范表达",
+              "questionType": "综合题核心能力",
+              "difficulty": "较难"
+            },
+            {
+              "id": "jn-dl-3",
+              "name": "图表资料信息获取",
+              "keyPoints": "坐标图、饼状图、柱状图的判读、表格数据的处理与分析、区域图的判读方法、地理景观图的解读",
+              "questionType": "全卷渗透",
+              "difficulty": "中等"
+            }
+          ]
+        }
+      ]
+    },
+    "senior-politics": {
+      "subjectId": "senior-politics",
+      "subjectName": "高中政治",
+      "gradeGroups": [
+        {
+          "grade": "必修1 · 中国特色社会主义",
+          "points": [
+            {
+              "id": "g1-zz-1",
+              "name": "人类社会发展的进程与趋势",
+              "keyPoints": "原始社会到奴隶社会到封建社会到资本主义社会的社会形态演进、资本主义的基本矛盾",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-zz-2",
+              "name": "科学社会主义的理论与实践",
+              "keyPoints": "科学社会主义产生的历史条件、马克思主义的诞生、社会主义从理论到实践",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g1-zz-3",
+              "name": "中国特色社会主义的开创与捍卫",
+              "keyPoints": "新民主主义革命、社会主义改造与建设、改革开放、中国特色社会主义道路",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g1-zz-4",
+              "name": "中国特色社会主义进入新时代",
+              "keyPoints": "新时代的社会主要矛盾、习近平新时代中国特色社会主义思想、中国梦与新发展理念",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "必修2 · 经济与社会",
+          "points": [
+            {
+              "id": "g2-zz-1",
+              "name": "我国的基本经济制度",
+              "keyPoints": "公有制为主体多种所有制经济共同发展、按劳分配为主体多种分配方式并存、社会主义市场经济体制",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g2-zz-2",
+              "name": "经济发展与社会进步",
+              "keyPoints": "贯彻新发展理念、建设现代化经济体系、我国的个人收入分配与社会保障",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "senior-politics-add-1",
+              "name": "分配制度与社会保障",
+              "keyPoints": "按劳分配为主体、多种分配方式并存的分配制度；效率与公平的关系；社会保障体系的构成、功能和完善措施",
+              "questionType": "选择题判断分配方式，主观题分析如何实现收入分配公平和完善社会保障体系",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-1-1",
+              "name": "新发展理念与现代化经济体系",
+              "keyPoints": "新发展理念的内涵、要求和实践意义；建设现代化经济体系的主要内容和措施；推动经济高质量发展的途径",
+              "questionType": "选择题考查对新发展理念的理解，主观题结合区域发展案例分析如何贯彻新发展理念和建设现代化经济体系",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "必修3 · 政治与法治",
+          "points": [
+            {
+              "id": "g3-zz-1",
+              "name": "中国共产党的领导",
+              "keyPoints": "党的性质与宗旨、党的执政方式、新时代党的建设、党的领导是中国特色社会主义最本质特征",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-zz-2",
+              "name": "人民当家作主",
+              "keyPoints": "人民民主专政、人民代表大会制度、中国共产党领导的多党合作和政治协商制度、民族区域自治制度、基层群众自治制度",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g3-zz-3",
+              "name": "全面依法治国",
+              "keyPoints": "科学立法、严格执法、公正司法、全民守法、法治国家与法治政府建设",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            }
+          ]
+        },
+        {
+          "grade": "必修4 · 哲学与文化",
+          "points": [
+            {
+              "id": "g4-zz-1",
+              "name": "探索世界与追求真理",
+              "keyPoints": "哲学基本问题、物质与意识、运动与静止、规律与主观能动性、实践与认识、真理",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-zz-2",
+              "name": "思想方法与创新意识",
+              "keyPoints": "联系观、发展观、矛盾观（普遍性与特殊性、主次矛盾）、辩证否定观、创新意识",
+              "questionType": "主观题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g4-zz-3",
+              "name": "认识社会与价值选择",
+              "keyPoints": "社会存在与社会意识、社会基本矛盾运动、社会历史的主体、价值观、价值判断与选择、人生价值的实现",
+              "questionType": "主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g4-zz-4",
+              "name": "文化传承与文化创新",
+              "keyPoints": "文化的内涵与社会功能、正确认识中华传统文化、弘扬中华民族精神、文化交融与文化创新、建设社会主义文化强国",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "senior-politics-add-1-2",
+              "name": "哲学与文化",
+              "keyPoints": "哲学的基本问题及其内容；唯物主义和唯心主义的基本观点和形态；物质与意识的辩证关系；规律的客观性和主观能动性的关系",
+              "questionType": "选择题考查哲学概念和原理的理解，主观题结合材料分析哲学原理的应用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-2",
+              "name": "历史唯物主义",
+              "keyPoints": "社会存在与社会意识的辩证关系；社会基本矛盾运动和社会发展的规律；人民群众是历史的创造者；价值观的导向作用；价值判断和价值选择的标准",
+              "questionType": "选择题考查历史唯物主义的基本概念，主观题结合社会热点分析历史唯物主义原理的应用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-3",
+              "name": "文化传承与创新",
+              "keyPoints": "中华优秀传统文化的特点、内容和当代价值；文化继承与发展的关系；文化创新的源泉、动力和途径；弘扬和培育中华民族精神的意义和措施；发展中国特色社会主义文化的要求和途径",
+              "questionType": "选择题考查文化知识的细节，主观题结合文化现象分析文化传承与创新的重要性和措施",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修1 · 当代国际政治与经济",
+          "points": [
+            {
+              "id": "g5-zz-1",
+              "name": "各具特色的国家与国际组织",
+              "keyPoints": "国家的本质、国体与政体、主要国家的政体比较、国际组织的分类与作用",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g5-zz-2",
+              "name": "世界多极化",
+              "keyPoints": "世界多极化趋势、当代国际竞争与实质、我国的外交政策与人类命运共同体",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-zz-3",
+              "name": "经济全球化",
+              "keyPoints": "经济全球化的表现与影响、开放发展与国际竞争、世贸组织与国际贸易规则",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g5-zz-4",
+              "name": "国际组织",
+              "keyPoints": "联合国、欧盟、亚太经合组织、东盟、世贸组织等主要国际组织的地位与作用",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "senior-politics-add-1-3",
+              "name": "当代国际政治与经济",
+              "keyPoints": "国家的本质、性质和职能；国体与政体的关系；民主与专政的关系；政党和利益集团的作用；不同国家政治制度的特点和差异",
+              "questionType": "选择题考查国家政治制度的基本概念，主观题对比不同国家政治制度的优劣",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-2-1",
+              "name": "婚姻家庭与继承",
+              "keyPoints": "父母与子女之间的权利和义务；结婚的条件和程序；夫妻之间的人身关系和财产关系；离婚的方式和法律后果；继承的种类和顺序",
+              "questionType": "选择题考查法律规定，主观题结合家庭案例分析法律的适用和权益的保护",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-3-1",
+              "name": "科学思维与逻辑思维",
+              "keyPoints": "思维的特征和形态；科学思维的含义、特征和意义；逻辑思维的基本要求（同一律、矛盾律、排中律）；学习科学思维的意义",
+              "questionType": "选择题考查概念理解和逻辑规则应用，主观题分析思维过程中的逻辑错误和科学思维的运用",
+              "difficulty": "",
+              "from": "测评表"
+            },
+            {
+              "id": "senior-politics-add-4",
+              "name": "概念判断与推理",
+              "keyPoints": "概念的内涵和外延；判断的类型和逻辑性质；推理的类型和规则（演绎推理、归纳推理、类比推理）；逻辑思维规则在日常生活和学习中的应用",
+              "questionType": "选择题考查逻辑规则的应用，主观题进行复杂的逻辑推理和论证",
+              "difficulty": "",
+              "from": "测评表"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修2 · 法律与生活",
+          "points": [
+            {
+              "id": "g6-zz-1",
+              "name": "民事权利与义务",
+              "keyPoints": "民法基本原则、民事主体与民事权利、民事责任、民事法律行为与代理、民事诉讼",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g6-zz-2",
+              "name": "家庭与婚姻",
+              "keyPoints": "婚姻家庭关系、结婚与离婚的法律规定、父母子女关系、继承与遗产处理",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g6-zz-3",
+              "name": "就业与创业",
+              "keyPoints": "劳动法与劳动合同、劳动者的权利与义务、劳动争议解决、创业与市场竞争",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g6-zz-4",
+              "name": "社会争议解决",
+              "keyPoints": "诉讼与非诉讼、民事诉讼与行政诉讼、仲裁与调解",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            }
+          ]
+        },
+        {
+          "grade": "选择性必修3 · 逻辑与思维",
+          "points": [
+            {
+              "id": "g7-zz-1",
+              "name": "树立科学思维观念",
+              "keyPoints": "思维的含义与特征、科学思维的特点与意义、学习科学思维的意义",
+              "questionType": "选择题",
+              "difficulty": "基础"
+            },
+            {
+              "id": "g7-zz-2",
+              "name": "遵循逻辑思维规则",
+              "keyPoints": "概念的内涵与外延、判断的种类、演绎推理与归纳推理、类比推理、逻辑基本规律",
+              "questionType": "选择题、主观题",
+              "difficulty": "较难"
+            },
+            {
+              "id": "g7-zz-3",
+              "name": "运用辩证思维方法",
+              "keyPoints": "辩证思维的含义与特征、分析与综合、从抽象到具体、质量互变与辩证否定",
+              "questionType": "选择题、主观题",
+              "difficulty": "中等"
+            },
+            {
+              "id": "g7-zz-4",
+              "name": "创新思维",
+              "keyPoints": "创新思维的含义与特征、联想思维、发散思维与聚合思维、逆向思维、创新思维的培养",
+              "questionType": "选择题",
+              "difficulty": "中等"
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "subjectNames": {},
+  "habits": [
+    {
+      "key": "preview",
+      "label": "课前预习情况",
+      "options": [
+        "从不预习",
+        "偶尔预习",
+        "经常预习",
+        "坚持预习"
+      ]
+    },
+    {
+      "key": "review",
+      "label": "课后复习情况",
+      "options": [
+        "从不复习",
+        "考试前复习",
+        "定期复习",
+        "系统复习"
+      ]
+    },
+    {
+      "key": "homework",
+      "label": "作业完成情况",
+      "options": [
+        "经常不完成",
+        "应付完成",
+        "认真完成",
+        "自主拓展"
+      ]
+    },
+    {
+      "key": "class",
+      "label": "课堂专注度",
+      "options": [
+        "容易走神",
+        "一般专注",
+        "比较专注",
+        "非常专注"
+      ]
+    },
+    {
+      "key": "errorbook",
+      "label": "错题整理习惯",
+      "options": [
+        "从不整理",
+        "偶尔整理",
+        "经常整理",
+        "系统整理并定期回顾"
+      ]
+    },
+    {
+      "key": "summary",
+      "label": "知识总结习惯",
+      "options": [
+        "从不总结",
+        "考前总结",
+        "单元总结",
+        "构建知识网络"
+      ]
+    }
+  ],
+  "mastery": [
+    {
+      "value": "掌握较好",
+      "label": "掌握较好",
+      "color": "bg-green-100 border-green-300 text-green-700"
+    },
+    {
+      "value": "掌握一般",
+      "label": "掌握一般",
+      "color": "bg-yellow-100 border-yellow-300 text-yellow-700"
+    },
+    {
+      "value": "掌握不理想",
+      "label": "掌握不理想",
+      "color": "bg-red-100 border-red-300 text-red-700"
+    },
+    {
+      "value": "未学到",
+      "label": "未学到",
+      "color": "bg-gray-100 border-gray-300 text-gray-500"
+    }
+  ],
+  "personality": [
+    {
+      "id": 1,
+      "title": "写作业时遇到一道超难的拓展题，你会？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "先兴奋地尝试各种脑洞解法，就算错了也觉得好玩",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "立刻定目标：20分钟内必须攻克，翻书查资料也要做出来",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "先分析题目考点、已知条件，一步步推导，不确定的地方标注清楚",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "先放一放，等写完其他作业，再问问同学或老师的思路",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "老师让你制定一份周末学习计划，你会？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "快速列几个想做的任务，想到哪写到哪，灵活调整",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "明确写清\"上午9点刷题、下午2点背书\"，每个任务设完成标准",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "精确到分钟，还备注易错点复盘",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "参考班里学霸的计划框架，结合自己的节奏稍作修改",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "小组合作完成学习报告，你更愿意负责？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "想创意点子、做报告的开头结尾",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "当组长分配任务、定截止时间",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "整理数据、核对细节，检查逻辑漏洞",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "配合安排，帮忙整理文档，补全遗漏",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "考试没考好，你的第一反应是？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "吐槽题目太难，下次再努力",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "立刻分析丢分板块，制定逆袭计划",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "把错题分类整理，写清原因和思路",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "安慰自己\"发挥失常\"，按部就班复习",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "背诵一篇很长的课文，你会用什么方法？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "编成顺口溜或小故事，边唱边记",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "设定背诵目标：10分钟背第一段",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "先分析课文结构，按逻辑梳理关键词",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "多读几遍，慢慢就记住了",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "老师布置了开放性的实践作业（如做手抄报），你会？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "大胆用鲜艳的颜色和独特排版",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "先确定主题和目标，高效完成核心内容",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "先查资料确定框架，设计好每个板块",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "参考优秀作品，跟着做，保证不出错",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "上课时，老师讲的知识点你没听懂，你会？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "立刻举手提问，不怕被笑话",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "先标记下来，下课自己查资料",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "详细记笔记，下课找老师或学霸请教",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "先听同学的理解，再慢慢琢磨",
+          "type": "green"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "你更喜欢哪种学习氛围？",
+      "choices": [
+        {
+          "label": "A",
+          "text": "轻松活泼的，大家一起讨论",
+          "type": "red"
+        },
+        {
+          "label": "B",
+          "text": "有明确目标，比拼谁进步快",
+          "type": "yellow"
+        },
+        {
+          "label": "C",
+          "text": "安静有序，专注学习",
+          "type": "blue"
+        },
+        {
+          "label": "D",
+          "text": "和谐融洽，互相帮助",
+          "type": "green"
+        }
+      ]
+    }
+  ],
+  "AS_COLOR": {
+    "red": {
+      "n": "红",
+      "tip": "点子多、灵活，但计划性和持久性偏弱 —— 适合短周期任务 + 及时反馈驱动"
+    },
+    "yellow": {
+      "n": "黄",
+      "tip": "目标感强、执行到位 —— 适合任务式驱动，但别只求快而忽略基础细节"
+    },
+    "blue": {
+      "n": "蓝",
+      "tip": "严谨细致、逻辑清晰 —— 容易陷在细节里、起手慢，需要练限时做题和取舍"
+    },
+    "green": {
+      "n": "绿",
+      "tip": "配合度高、情绪稳定 —— 主动性和竞争意识偏弱，需要明确指令 + 更频繁的正向反馈"
+    }
+  },
+  "color_rule": {
+    "count": "one vote per valid answer",
+    "tie_break": "first color encountered in question order"
+  }
+}

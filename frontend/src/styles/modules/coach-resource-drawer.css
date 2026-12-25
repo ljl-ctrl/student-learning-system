@@ -1,0 +1,125 @@
+.res-drawer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.res-pane {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.search-row {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.search-input-wrap {
+  position: relative;
+  flex: 1;
+}
+
+.search-icon {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-subtle);
+}
+
+.search-input {
+  padding-left: 34px;
+}
+
+.res-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.res-card {
+  width: 100%;
+  text-align: left;
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.res-card:hover {
+  border-color: var(--color-primary-border);
+  background: var(--color-primary-soft);
+}
+
+.res-card__top {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-muted);
+}
+
+.doc-detail {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.doc-detail__head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.doc-detail h3 {
+  font-size: var(--font-size-section);
+  color: var(--color-text-primary);
+}
+
+.doc-detail__body {
+  width: 100%;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+  font-size: var(--font-size-aux);
+  line-height: var(--line-height-relaxed);
+  color: var(--color-text-primary);
+  padding: var(--space-3);
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-md);
+}
+
+.lesson-sections {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.lesson-sec {
+  padding: 12px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface-subtle);
+  border: 1px solid var(--color-border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lesson-sec ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.empty-tip {
+  text-align: center;
+  padding: 20px 0;
+}

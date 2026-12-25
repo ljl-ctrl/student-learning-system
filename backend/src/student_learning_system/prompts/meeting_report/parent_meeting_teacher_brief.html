@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<style>${base_css}</style>
+</head>
+<body>
+<div class="poster-wrap">
+  <article class="poster">
+    <header class="masthead masthead--internal">
+      <div class="masthead-topline">
+        <span class="brand-pill"><span>◆</span>教师 / 内部控场内参</span>
+        <span class="period-label">会议日期 · ${meeting_date}</span>
+      </div>
+      <div class="masthead-main">
+        <div class="masthead-copy">
+          <div class="masthead-eyebrow">${subject} · ${goal_label}</div>
+          <h1>${internal_title}</h1>
+          <div class="masthead-tags">
+            <span>内部资料</span>
+            <span>${subject}</span>
+            <span>${goal_label}</span>
+          </div>
+        </div>
+      </div>
+      <div class="masthead-glow" aria-hidden="true"></div>
+    </header>
+    <div class="internal-alert">内部控场资料 · 仅限班主任与教研查看，请勿当面展示或转发给家长</div>
+    ${sections}
+  </article>
+</div>
+</body>
+</html>

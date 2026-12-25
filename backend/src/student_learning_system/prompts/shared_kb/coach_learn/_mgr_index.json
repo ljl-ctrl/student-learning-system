@@ -1,0 +1,122 @@
+[
+ {
+  "no": 101,
+  "disp": 1,
+  "batch": 2,
+  "title": "从销售冠军到销售教练",
+  "summary": "自己会成交，不等于会培养别人。中间差的不是经验，是认知体系",
+  "minutes": 8,
+  "price": 200,
+  "file": "mgr_1.json"
+ },
+ {
+  "no": 102,
+  "disp": 2,
+  "batch": 2,
+  "title": "从经验管理到结构化分析",
+  "summary": "经验型主管说感觉，结构化主管说位置",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_2.json"
+ },
+ {
+  "no": 103,
+  "disp": 3,
+  "batch": 2,
+  "title": "结构化思考与销售问题树",
+  "summary": "从\"我觉得\"到\"我发现\"，把一个大问题拆成能动手的小问题",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_3.json"
+ },
+ {
+  "no": 104,
+  "disp": 4,
+  "batch": 2,
+  "title": "六层共识诊断系统",
+  "summary": "客户为什么没买？找缺失的那一层共识",
+  "minutes": 8,
+  "price": 200,
+  "file": "mgr_4.json"
+ },
+ {
+  "no": 105,
+  "disp": 5,
+  "batch": 2,
+  "title": "天龙八步行为诊断",
+  "summary": "客户没形成共识，到底是客户的问题，还是顾问没做到位",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_5.json"
+ },
+ {
+  "no": 106,
+  "disp": 6,
+  "batch": 2,
+  "title": "听单：从听结果到听过程",
+  "summary": "主管听的是客户的变化，不是顾问说了什么",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_6.json"
+ },
+ {
+  "no": 107,
+  "disp": 7,
+  "batch": 2,
+  "title": "陪访：在真实场景里带人",
+  "summary": "陪访最容易犯的错，是主管直接替顾问成交",
+  "minutes": 8,
+  "price": 200,
+  "file": "mgr_7.json"
+ },
+ {
+  "no": 108,
+  "disp": 8,
+  "batch": 2,
+  "title": "教练式反馈：让顾问愿意改变",
+  "summary": "指出问题不等于帮助成长。顾问听完要有\"我知道怎么变好\"的感觉",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_8.json"
+ },
+ {
+  "no": 109,
+  "disp": 9,
+  "batch": 2,
+  "title": "刻意训练：从知道到做到",
+  "summary": "培训完没变化，是因为少了中间那一段拆解和重复",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_9.json"
+ },
+ {
+  "no": 110,
+  "disp": 10,
+  "batch": 2,
+  "title": "案例复盘：把个人经验变成团队资产",
+  "summary": "复盘不是总结经验，是还原客户决策过程",
+  "minutes": 8,
+  "price": 200,
+  "file": "mgr_10.json"
+ },
+ {
+  "no": 111,
+  "disp": 11,
+  "batch": 2,
+  "title": "顾问成长计划与团队训练机制",
+  "summary": "不同顾问问题不一样，不能一套方法带所有人",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_11.json"
+ },
+ {
+  "no": 112,
+  "disp": 12,
+  "batch": 2,
+  "title": "人才梯队与绩效管理",
+  "summary": "主管管理今天，教练培养未来",
+  "minutes": 9,
+  "price": 200,
+  "file": "mgr_12.json"
+ }
+]

@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>试卷分析报告 · 测试·天河学员A · 高三数学三模</title>
+<style>
+  :root {
+    --accent: #FF6600;
+    --accent-dark: #c2410c;
+    --accent-soft: #fff7ed;
+    --accent-border: #fed7aa;
+    --navy: #1B2A41;
+    --text-sub: #475569;
+    --text-muted: #64748b;
+    --border: #E6E2DA;
+    --border-light: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: #f5f3ef;
+    color: var(--navy);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 13.8px;
+    line-height: 1.72;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* 唯一悬浮工具条（去掉原版重复打印按钮） */
+  .rp-tools {
+    position: fixed;
+    right: 18px;
+    top: 16px;
+    display: flex;
+    gap: 8px;
+    z-index: 50;
+  }
+  .rp-tools button {
+    font-family: inherit;
+    font-size: 13px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid var(--accent-dark);
+    background: var(--accent-dark);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(194, 65, 12, 0.22);
+  }
+  .rp-tools button:hover { background: #9a3412; }
+
+  /* A4 白底主画布（与学情诊断报告 v3 完全统一视觉体系） */
+  .doc {
+    max-width: 880px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 36px 42px 50px;
+    box-shadow: 0 4px 24px rgba(27, 42, 65, 0.07);
+  }
+
+  /* 单一清爽顶部标题栏 */
+  .rp-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid var(--accent-dark);
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .rp-head h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    color: var(--navy);
+    font-weight: 800;
+  }
+  .rp-head .sub {
+    color: var(--text-muted);
+    font-size: 12.8px;
+  }
+  .rp-head .stu-pill {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent-dark);
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 12.5px;
+    font-weight: 700;
+  }
+
+  /* 首屏核心数据卡 */
+  .hero-strip {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .stat-card {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 11px;
+    padding: 12px 14px;
+  }
+  .stat-card.warm {
+    background: var(--accent-soft);
+    border-color: var(--accent-border);
+  }
+  .stat-card.danger {
+    background: #fef2f2;
+    border-color: #fecaca;
+  }
+  .stat-k { font-size: 11.5px; color: var(--text-muted); }
+  .stat-v { font-size: 21px; font-weight: 800; color: var(--navy); margin: 2px 0; }
+  .stat-card.warm .stat-v { color: var(--accent-dark); }
+  .stat-card.danger .stat-v { color: #b91c1c; }
+  .stat-s { font-size: 11.5px; color: var(--text-sub); }
+
+  /* 元数据标签带 */
+  .meta-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .meta-tag {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 3px 10px;
+    font-size: 12px;
+    color: var(--text-sub);
+  }
+  .meta-tag strong { color: var(--navy); }
+
+  /* 语义提示条 */
+  .info-box {
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 12.8px;
+    line-height: 1.68;
+    margin: 10px 0 6px;
+  }
+  .ib-amber { background: #fffbeb; border-left: 4px solid #f59e0b; color: #78350f; }
+  .ib-blue  { background: #eff6ff; border-left: 4px solid #2563eb; color: #1e3a8a; }
+  .ib-green { background: #ecfdf5; border-left: 4px solid #10b981; color: #065f46; }
+
+  /* 模块虚线与标题 */
+  hr.mod-sep {
+    border: none;
+    border-top: 1px dashed #cbd5e1;
+    margin: 24px 0;
+  }
+  h2.mod-title {
+    font-size: 16.5px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin: 0 0 14px;
+    padding-left: 11px;
+    border-left: 5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  h2.mod-title .mod-sub {
+    font-size: 11.5px;
+    font-weight: 600;
+    color: #9a3412;
+    background: #ffedd5;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  h3.sec-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 18px 0 10px;
+  }
+
+  /* 双栏可视化面板 */
+  .dash-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 14px;
+    margin-bottom: 16px;
+  }
+  .panel {
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 14px 16px;
+    background: #ffffff;
+  }
+  .panel-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 0 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .legend {
+    display: flex;
+    gap: 10px;
+    font-size: 11px;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+  .dot {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+    border-radius: 2px;
+    margin-right: 4px;
+    vertical-align: middle;
+  }
+
+  /* 右侧题型得分率进度条 */
+  .qtype-row { margin-bottom: 10px; }
+  .qtype-top {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 4px;
+  }
+  .qtype-bar-bg {
+    height: 10px;
+    background: #f1f5f9;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .qtype-bar-fill {
+    height: 100%;
+    border-radius: 999px;
+  }
+
+  /* 难度比例堆叠条 */
+  .diff-bar {
+    display: flex;
+    height: 22px;
+    border-radius: 7px;
+    overflow: hidden;
+    font-size: 11px;
+    font-weight: 700;
+    color: #fff;
+    margin: 8px 0 6px;
+  }
+  .diff-easy { width: 55%; background: #10b981; display:flex; align-items:center; justify-content:center; }
+  .diff-mid  { width: 30%; background: #f59e0b; display:flex; align-items:center; justify-content:center; }
+  .diff-hard { width: 15%; background: #ef4444; display:flex; align-items:center; justify-content:center; }
+
+  /* 知识点分值表格（严格控宽防止折字） */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12.6px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 7px 9px;
+    text-align: left;
+    vertical-align: middle;
+  }
+  th {
+    background: #F6F4EF;
+    color: var(--navy);
+    font-weight: 700;
+  }
+  tr.row-loss { background: #fffaf9; }
+  .nowrap { white-space: nowrap; }
+  .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .loss-chip {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 11.5px;
+    font-weight: 700;
+  }
+  .ok-chip {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 4px;
+    background: #ecfdf5;
+    color: #047857;
+    font-size: 11.5px;
+    font-weight: 600;
+  }
+  tr.total-row td {
+    background: #fff7ed;
+    font-weight: 800;
+    color: var(--accent-dark);
+  }
+
+  /* 模块 3：6 维试卷整体评价卡片 */
+  .eval-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .eval-card {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #ffffff;
+  }
+  .eval-card.hl {
+    background: #fffbf7;
+    border-color: var(--accent-border);
+  }
+  .eval-k {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin-bottom: 5px;
+  }
+  .eval-v {
+    font-size: 12.6px;
+    color: var(--text-sub);
+    margin: 0;
+  }
+
+  /* 模块 4：错题深度聚焦卡片（彻底解决 Markdown 表格错乱） */
+  .err-card {
+    border: 1px solid var(--border);
+    border-left: 4px solid #ef4444;
+    border-radius: 10px;
+    padding: 13px 15px;
+    margin-bottom: 11px;
+    background: #ffffff;
+  }
+  .err-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 9px;
+    border-bottom: 1px dashed var(--border-light);
+  }
+  .err-title-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+  .q-badge {
+    background: var(--navy);
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 2px 9px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .err-topic {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .err-badges { display: flex; gap: 6px; }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 11.5px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-red   { background: #fee2e2; color: #991b1b; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-red-outline { background: #fff; color: #b91c1c; border: 1px solid #fca5a5; }
+
+  .err-body {
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 14px;
+  }
+  .err-label {
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--text-muted);
+    margin-bottom: 4px;
+  }
+  .err-col p {
+    margin: 0;
+    font-size: 12.8px;
+    color: var(--text-sub);
+  }
+  .pre-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  .pre-tag {
+    background: #f8fafc;
+    border: 1px solid #cbd5e1;
+    color: #334155;
+    padding: 2px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+  }
+
+  /* 模块 5：教学建议（TOP5 优先卡 + 下3次课路线图） */
+  .top5-list { display: flex; flex-direction: column; gap: 9px; }
+  .top5-item {
+    display: grid;
+    grid-template-columns: 44px 1fr;
+    gap: 12px;
+    align-items: start;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 11px 14px;
+    background: #ffffff;
+  }
+  .p-num {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    color: var(--accent-dark);
+    font-weight: 800;
+    font-size: 13px;
+    text-align: center;
+    padding: 4px 0;
+    border-radius: 8px;
+  }
+  .top5-title { font-size: 13.5px; font-weight: 700; color: var(--navy); margin-bottom: 3px; }
+  .top5-desc { font-size: 12.6px; color: var(--text-sub); margin: 0; }
+
+  .plan-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 11px;
+    margin-top: 8px;
+  }
+  .plan-card {
+    border: 1px solid var(--accent-border);
+    background: #fffdfb;
+    border-radius: 11px;
+    padding: 13px 14px;
+  }
+  .plan-step {
+    display: inline-block;
+    background: var(--accent);
+    color: #fff;
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 1px 8px;
+    border-radius: 999px;
+    margin-bottom: 6px;
+  }
+  .plan-card h4 { margin: 0 0 6px; font-size: 13.5px; color: var(--navy); }
+  .plan-card p { margin: 0; font-size: 12.6px; color: var(--text-sub); }
+
+  .practice-list {
+    margin: 6px 0 0;
+    padding-left: 18px;
+    font-size: 12.8px;
+  }
+  .practice-list li { margin-bottom: 5px; }
+
+  .doc-footer {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 760px) {
+    .doc { padding: 22px 16px; }
+    .hero-strip, .dash-grid, .eval-grid, .err-body, .plan-grid { grid-template-columns: 1fr; }
+    .rp-tools { position: static; justify-content: flex-end; margin-bottom: 12px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 12.2px; }
+    .rp-tools { display: none !important; }
+    .doc { box-shadow: none; padding: 0; max-width: none; }
+    .stat-card, .panel, .eval-card, .err-card, .top5-item, .plan-card, tr { break-inside: avoid; }
+    @page { margin: 12mm; }
+  }
+</style>
+</head>
+<body>
+
+<div class="rp-tools">
+  <button onclick="window.print()">存为 PDF / 打印</button>
+</div>
+
+<div class="doc">
+  <!-- 单一清爽顶栏 -->
+  <div class="rp-head">
+    <div>
+      <h1>高三数学三模 · 试卷分析报告</h1>
+      <div class="sub">学情分析系统 · 生成于 2026-12-22 · 新高考Ⅰ卷 19 题结构</div>
+    </div>
+    <div class="stu-pill">学员：测试·天河学员A（高二提前实做）</div>
+  </div>
+
+  <!-- 模块 1：试卷全景与实考 KPI -->
+  <div class="hero-strip">
+    <div class="stat-card warm">
+      <div class="stat-k">实考得分（老师标注）</div>
+      <div class="stat-v">110 <span style="font-size:13px;font-weight:600;">/ 150</span></div>
+      <div class="stat-s">得分率 73.3%</div>
+    </div>
+    <div class="stat-card danger">
+      <div class="stat-k">总计失分</div>
+      <div class="stat-v">-40 分</div>
+      <div class="stat-s">集中在 8 处失分点</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-k">试卷难度系数</div>
+      <div class="stat-v">3.6 <span style="font-size:13px;font-weight:600;color:#64748b;">/ 5.0</span></div>
+      <div class="stat-s">中等偏难 · 高三模拟</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-k">区分度与结构</div>
+      <div class="stat-v" style="font-size:18px;padding-top:3px;">中高区分度</div>
+      <div class="stat-s">19 题（8+3+3+5）· 120 分</div>
+    </div>
+  </div>
+
+  <div class="meta-bar">
+    <span class="meta-tag"><strong>学科：</strong>高中数学</span>
+    <span class="meta-tag"><strong>试卷类型：</strong>高三三模</span>
+    <span class="meta-tag"><strong>单选：</strong>8题 40分</span>
+    <span class="meta-tag"><strong>多选：</strong>3题 18分</span>
+    <span class="meta-tag"><strong>填空：</strong>3题 15分</span>
+    <span class="meta-tag"><strong>解答：</strong>5题 77分</span>
+  </div>
+
+  <div class="info-box ib-amber">
+    <strong>口径与年级校正说明：</strong>试卷共 4 页，卷面未逐题印分值，按新高考Ⅰ卷标准结构估算（单选 5×8、多选 6×3、填空 5×3、解答 13+15+15+17+17 = 77）；实考 110/150（失 40 分）依据老师标注。因归档学员为<strong>高二</strong>、所做为<strong>高三三模</strong>，导数综合、椭圆定值与新定义数列属超前接触，诊断时已做年级校正。
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- 模块 2：分值结构与失分可视化 -->
+  <h2 class="mod-title">1. 板块分值与失分分布可视化 <span class="mod-sub">主干知识占比 80%</span></h2>
+
+  <div class="dash-grid">
+    <div class="panel">
+      <div class="panel-title">
+        <span>七大知识板块分值与失分定位</span>
+        <span class="legend">
+          <span><i class="dot" style="background:#fb923c;"></i>实得</span>
+          <span><i class="dot" style="background:#ef4444;"></i>失分</span>
+        </span>
+      </div>
+      <svg viewBox="0 0 475 235" style="width:100%;height:auto;display:block;" xmlns="http://www.w3.org/2000/svg">
+
+      <text x="128" y="39" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">立体几何</text>
+      <rect x="136" y="26" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="26" width="123.0" height="18" rx="4" fill="#fb923c"/>
+      <rect x="259.0" y="26" width="58.6" height="18" rx="3" fill="#ef4444" fill-opacity="0.82"/>
+      <text x="323.6" y="39" font-size="11" font-weight="700" fill="#334155">31分(20.7%) · <tspan fill="#dc2626">失10分</tspan></text>
+
+      <text x="128" y="69" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">函数与导数</text>
+      <rect x="136" y="56" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="56" width="99.6" height="18" rx="4" fill="#fb923c"/>
+      <rect x="235.6" y="56" width="64.4" height="18" rx="3" fill="#ef4444" fill-opacity="0.82"/>
+      <text x="306.0" y="69" font-size="11" font-weight="700" fill="#334155">28分(18.7%) · <tspan fill="#dc2626">失11分</tspan></text>
+
+      <text x="128" y="99" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">解析几何</text>
+      <rect x="136" y="86" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="86" width="46.9" height="18" rx="4" fill="#fb923c"/>
+      <rect x="182.9" y="86" width="82.0" height="18" rx="3" fill="#ef4444" fill-opacity="0.82"/>
+      <text x="270.9" y="99" font-size="11" font-weight="700" fill="#334155">22分(14.7%) · <tspan fill="#dc2626">失14分</tspan></text>
+
+      <text x="128" y="129" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">概率与统计</text>
+      <rect x="136" y="116" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="116" width="111.3" height="18" rx="4" fill="#fb923c"/>
+      <rect x="247.3" y="116" width="11.7" height="18" rx="3" fill="#ef4444" fill-opacity="0.82"/>
+      <text x="265.0" y="129" font-size="11" font-weight="700" fill="#334155">21分(14.0%) · <tspan fill="#d97706">失2分</tspan></text>
+
+      <text x="128" y="159" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">其余基础(集/复/向/计)</text>
+      <rect x="136" y="146" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="146" width="117.1" height="18" rx="4" fill="#fb923c"/>
+
+      <text x="259.1" y="159" font-size="11" font-weight="700" fill="#334155">20分(13.3%) · <tspan fill="#059669">全对</tspan></text>
+
+      <text x="128" y="189" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">三角函数</text>
+      <rect x="136" y="176" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="176" width="105.4" height="18" rx="4" fill="#fb923c"/>
+
+      <text x="247.4" y="189" font-size="11" font-weight="700" fill="#334155">18分(12.0%) · <tspan fill="#059669">全对</tspan></text>
+
+      <text x="128" y="219" text-anchor="end" font-size="11.5" font-weight="600" fill="#1B2A41">数列与新定义</text>
+      <rect x="136" y="206" width="205" height="18" rx="4" fill="#f1f5f9"/>
+      <rect x="136" y="206" width="41.0" height="18" rx="4" fill="#fb923c"/>
+      <rect x="177.0" y="206" width="17.6" height="18" rx="3" fill="#ef4444" fill-opacity="0.82"/>
+      <text x="200.6" y="219" font-size="11" font-weight="700" fill="#334155">10分(6.7%) · <tspan fill="#d97706">失3分</tspan></text>
+
+      </svg>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title"><span>题型得分率拆解（实考 110 / 150）</span></div>
+
+      <div class="qtype-row">
+        <div class="qtype-top"><span><strong>单选题</strong>（8 题）</span><span style="color:#047857;font-weight:700;">35 / 40（87.5%）</span></div>
+        <div class="qtype-bar-bg"><div class="qtype-bar-fill" style="width:87.5%;background:#10b981;"></div></div>
+      </div>
+      <div class="qtype-row">
+        <div class="qtype-top"><span><strong>多选题</strong>（3 题）</span><span style="color:#dc2626;font-weight:700;">9 / 18（50.0%）</span></div>
+        <div class="qtype-bar-bg"><div class="qtype-bar-fill" style="width:50.0%;background:#ef4444;"></div></div>
+      </div>
+      <div class="qtype-row">
+        <div class="qtype-top"><span><strong>填空题</strong>（3 题）</span><span style="color:#d97706;font-weight:700;">12 / 15（80.0%）</span></div>
+        <div class="qtype-bar-bg"><div class="qtype-bar-fill" style="width:80.0%;background:#f59e0b;"></div></div>
+      </div>
+      <div class="qtype-row">
+        <div class="qtype-top"><span><strong>解答题</strong>（5 题）</span><span style="color:#ea580c;font-weight:700;">54 / 77（70.1%）</span></div>
+        <div class="qtype-bar-bg"><div class="qtype-bar-fill" style="width:70.1%;background:#fb923c;"></div></div>
+      </div>
+
+      <div class="panel-title" style="margin-top:14px;margin-bottom:4px;"><span>全卷梯度配比（难度 3.6 / 5）</span></div>
+      <div class="diff-bar">
+        <div class="diff-easy">基础 55%</div>
+        <div class="diff-mid">中档 30%</div>
+        <div class="diff-hard">压轴 15%</div>
+      </div>
+      <div style="font-size:11.5px;color:#64748b;">失分高度集中于「多选（-9）」与「解答压轴（18/19 题共 -17）」</div>
+    </div>
+  </div>
+
+  <h3 class="sec-title">全卷 19 题知识点—分值明细表</h3>
+  <table>
+    <thead>
+      <tr>
+        <th class="nowrap" style="width:13%;">主知识模块</th>
+        <th class="nowrap" style="width:17%;">子知识点</th>
+        <th>具体考点</th>
+        <th class="num nowrap" style="width:7%;">分值</th>
+        <th class="num nowrap" style="width:8%;">占比</th>
+        <th class="nowrap" style="width:13%;text-align:center;">实考状态</th>
+      </tr>
+    </thead>
+    <tbody>
+
+      <tr>
+        <td class="nowrap"><strong>集合与逻辑</strong></td>
+        <td class="nowrap">集合运算</td>
+        <td>集合交集运算与一元二次不等式求解</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>复数</strong></td>
+        <td class="nowrap">复数运算</td>
+        <td>复数除法化简与模的计算</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>平面向量</strong></td>
+        <td class="nowrap">数量积</td>
+        <td>几何图形中向量数量积（基底分解）</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>立体几何</strong></td>
+        <td class="nowrap">空间位置关系</td>
+        <td>空间线线、线面、面面平行与垂直关系命题真假判断</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>立体几何</strong></td>
+        <td class="nowrap">空间几何体</td>
+        <td>正四棱台体积公式的空间计算</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>立体几何</strong></td>
+        <td class="nowrap">球与几何体</td>
+        <td>圆柱轴截面、四面体外接球表面积、线面角、点面距</td>
+        <td class="num nowrap">6</td>
+        <td class="num nowrap">4.0%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第10题 -6</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>立体几何</strong></td>
+        <td class="nowrap">空间向量与立体几何</td>
+        <td>四棱锥体积、线面垂直证明、直线与平面所成角求解</td>
+        <td class="num nowrap">15</td>
+        <td class="num nowrap">10.0%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第17(3) -4</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>三角函数</strong></td>
+        <td class="nowrap">三角恒等变换</td>
+        <td>同角三角函数关系与二倍角齐次式求值</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>三角函数</strong></td>
+        <td class="nowrap">解三角形</td>
+        <td>余弦定理边化角求角、中线长求解</td>
+        <td class="num nowrap">13</td>
+        <td class="num nowrap">8.7%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>函数</strong></td>
+        <td class="nowrap">基本初等函数</td>
+        <td>含绝对值的对数函数单调性与大小比较</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>函数</strong></td>
+        <td class="nowrap">函数性质</td>
+        <td>抽象函数赋值、对称性与奇偶性判断</td>
+        <td class="num nowrap">6</td>
+        <td class="num nowrap">4.0%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第11题 -3</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>导数</strong></td>
+        <td class="nowrap">导数综合</td>
+        <td>零点个数分类讨论、零点存在性、不等式恒成立求整数最值</td>
+        <td class="num nowrap">17</td>
+        <td class="num nowrap">11.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第18题 -8</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>数列</strong></td>
+        <td class="nowrap">等差数列</td>
+        <td>等差基本量、等比中项、前 n 项和的最值问题</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>数列 / 概率</strong></td>
+        <td class="nowrap">新定义数列</td>
+        <td>组合计数求“规范数列”个数与古典概型最小值</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第14题 -3</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>概率与统计</strong></td>
+        <td class="nowrap">统计量与正态分布</td>
+        <td>中位数与平均数、标准差与方差、相关系数、正态分布对称性</td>
+        <td class="num nowrap">6</td>
+        <td class="num nowrap">4.0%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>概率与统计</strong></td>
+        <td class="nowrap">回归分析与分布列</td>
+        <td>最小二乘经验回归方程、残差判别、超几何分布列与期望</td>
+        <td class="num nowrap">15</td>
+        <td class="num nowrap">10.0%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第16(2) -2</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>解析几何</strong></td>
+        <td class="nowrap">双曲线</td>
+        <td>双曲线与过定点两垂直直线交点、距离和最值的几何转化</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第8题 -5</span></td>
+      </tr>
+
+      <tr class="row-loss">
+        <td class="nowrap"><strong>解析几何</strong></td>
+        <td class="nowrap">椭圆</td>
+        <td>椭圆标准方程、直线与椭圆联立斜率定值、面积比定值</td>
+        <td class="num nowrap">17</td>
+        <td class="num nowrap">11.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="loss-chip">第19题 -9</span></td>
+      </tr>
+
+      <tr>
+        <td class="nowrap"><strong>计数原理</strong></td>
+        <td class="nowrap">二项式定理</td>
+        <td>两个二项式乘积展开式中指定项系数</td>
+        <td class="num nowrap">5</td>
+        <td class="num nowrap">3.3%</td>
+        <td class="nowrap" style="text-align:center;"><span class="ok-chip">稳拿</span></td>
+      </tr>
+
+      <tr class="total-row">
+        <td colspan="3">全卷合计（19 题 · 新高考Ⅰ卷结构）</td>
+        <td class="num">150</td>
+        <td class="num">100.0%</td>
+        <td style="text-align:center;">实得 110（-40）</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr class="mod-sep">
+
+  <!-- 模块 3：试卷整体评价（6 维卡片网格） -->
+  <h2 class="mod-title">2. 试卷整体评价 <span class="mod-sub">6 维教研视角</span></h2>
+  <div class="eval-grid">
+    <div class="eval-card">
+      <div class="eval-k">命题质量</div>
+      <p class="eval-v">规范度高，无偏题怪题；情境题（第 16 题机器人销量、第 14 题“规范数列”）取材自然，直指建模与抽象能力。</p>
+    </div>
+    <div class="eval-card">
+      <div class="eval-k">结构平衡性</div>
+      <p class="eval-v">立体几何 31 分、函数导数 28 分、解析几何 22 分、概率统计 21 分、三角 18 分、数列 10 分，主干知识占 80%。</p>
+    </div>
+    <div class="eval-card">
+      <div class="eval-k">课标符合度</div>
+      <p class="eval-v">契合“四基四能”，重通性通法（第 17 题建系、第 19 题韦达），明确考查数学抽象（第 11 题）与数据分析（9/16 题）。</p>
+    </div>
+    <div class="eval-card">
+      <div class="eval-k">区分度表现</div>
+      <p class="eval-v">单选 1–7 保底，第 8 题起拉差；多选错选全扣区分扎实度；解答第 (1) 问普拿，压轴 18/19 题（34 分）定 125+ 分水岭。</p>
+    </div>
+    <div class="eval-card hl">
+      <div class="eval-k">年级适配性（高二校正）</div>
+      <p class="eval-v">对高三属标准难度；对高二学员而言，导数综合、椭圆定值、新定义属超前接触，部分失分属于“未学”而非“未会”。</p>
+    </div>
+    <div class="eval-card hl">
+      <div class="eval-k">上下年级衔接</div>
+      <p class="eval-v">第 1、2、3、4、6、12、13 题高度衔接高二《数列》《空间向量》《计数原理》，适合做高二末向高三过渡的诊断卷。</p>
+    </div>
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- 模块 4：错题深度聚焦（结构化独立卡片） -->
+  <h2 class="mod-title">3. 错题深度聚焦（8 处失分点归因） <span class="mod-sub">只做考点归因 · 零错位排版</span></h2>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 8 题</span>
+            <span class="err-topic">双曲线几何性质与距离和最值</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">单选压轴</span>
+            <span class="badge b-red-outline">扣 5 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>两条过定点的垂直直线，其交点 B 的轨迹是圆（直径所对圆周角），需要“看到垂直就想到圆”；再由双曲线定义把 |AF<sub>2</sub>| 转化为 |AF<sub>1</sub>| ± 2a，才可能求最值；两步几何转化都不够直观，容易陷入代数硬算。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">圆的直径式方程轨迹观念</span><span class="pre-tag">双曲线定义“距离差 = 2a”变形</span><span class="pre-tag">两点之间线段最短最值模型</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 10 题</span>
+            <span class="err-topic">圆柱轴截面、四面体外接球与点面距</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">多选中难</span>
+            <span class="badge b-red-outline">扣 6 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>外接球半径需从“截面为正方形 + 底面圆周上的点”反推几何关系；点面距需用等体积法或建系计算。多选题错选 0 分，只要一步模型建立偏差就会整题失分。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">球内接多面体模型（补体/定外心）</span><span class="pre-tag">等体积法求点面距</span><span class="pre-tag">线面角与点面距坐标公式</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 11 题</span>
+            <span class="err-topic">抽象函数性质（赋值法）</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">多选压轴</span>
+            <span class="badge b-red-outline">扣 3 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>没有具体解析式，只能取特值 x = y = 1、x = y = −1、y = 1/x；对 f(xy) = y<sup>2</sup>f(x) + x<sup>2</sup>f(y) 这类非对称结构不习惯，容易直接代入 x = 1 漏判选项。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">函数方程常见赋值套路</span><span class="pre-tag">奇偶性与最值的定义式判定</span><span class="pre-tag">具体初等函数还原（如 f(x) = x<sup>2</sup>ln|x|）</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 14 题</span>
+            <span class="err-topic">新定义数列与组合计数、概率最小值</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">填空压轴</span>
+            <span class="badge b-red-outline">扣 3 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>“规范数列”本质是卡特兰型路径计数（前 i 项中 0 的个数不少于 1 的个数），需先从语言转为图示或递推；第二空还要对 m 求和取最小，思维跨度大且耗时高。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">排列组合“限定顺序”计数模型</span><span class="pre-tag">递推与归纳猜想</span><span class="pre-tag">古典概型样本空间计数与组合数化简</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 16(2) 题</span>
+            <span class="err-topic">线性回归的残差分析与分布列</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-amber">解答中档</span>
+            <span class="badge b-red-outline">扣 2 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>残差定义、|残差| > 5 的门槛判断标准、以及“从 5 个中任取 3 个”属不放回抽样（超几何模型），三处判定标准叠加，残差个数粗心算错会导致后续分布列连锁扣分。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">残差 = 观测值 − 预测值定义</span><span class="pre-tag">经验回归方程代入求预测值</span><span class="pre-tag">超几何分布识别与期望公式</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 17(3) 题</span>
+            <span class="err-topic">空间向量求直线与平面所成角</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-amber">解答中档</span>
+            <span class="badge b-red-outline">扣 4 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>建系前需由“平面 PAD ⊥ 平面 ABCD”确定 z 轴方向，二面角正切值用于反解底面边长；法向量方程组符号极易算错，且线面角公式取 sin 而非 cos。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">面面垂直性质定理定高</span><span class="pre-tag">二面角与法向量夹角关系</span><span class="pre-tag">线面角 sin θ = |cos⟨n, 方向向量⟩| 与方程组验算</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 18 题</span>
+            <span class="err-topic">导数分类讨论边界、恒成立求整数最值</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">解答压轴</span>
+            <span class="badge b-red-outline">扣 8 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>第 (1) 问 a ≤ 0 时的边界 a = 0 与单调性临界点容易遗漏；第 (3) 问需先分离参数或构造新函数，再取整数 k 的“最大值”，对分类与取整双重严谨度要求极高。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">导数与单调性/极值关系</span><span class="pre-tag">零点存在定理取点技巧</span><span class="pre-tag">分离参数、端点效应与整数约束处理</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="err-card">
+        <div class="err-head">
+          <div class="err-title-wrap">
+            <span class="q-badge">第 19 题</span>
+            <span class="err-topic">椭圆联立韦达定理化简、面积比定值</span>
+          </div>
+          <div class="err-badges">
+            <span class="badge b-red">解答压轴</span>
+            <span class="badge b-red-outline">扣 9 分</span>
+          </div>
+        </div>
+        <div class="err-body">
+          <div class="err-col">
+            <div class="err-label">为什么容易错（核心卡点）</div>
+            <p>直线过定点 (3, 0) 且与 x = 3 交于 E、F，坐标表达冗长，化简分母为“含 k 的对称式”，若没有先算特殊位置猜定值就极易卡壳；面积比需要统一落在 x = 3 上的底边。</p>
+          </div>
+          <div class="err-col">
+            <div class="err-label">可能缺失的前置知识</div>
+            <div class="pre-tags"><span class="pre-tag">直线设为 x = my + 3 避开斜率讨论</span><span class="pre-tag">韦达定理对称式化简技巧</span><span class="pre-tag">等底三角形面积比转化</span></div>
+          </div>
+        </div>
+      </div>
+
+
+  <hr class="mod-sep">
+
+  <!-- 模块 5：机构教学与提分落地建议 -->
+  <h2 class="mod-title">4. 教学建议与排课落地 <span class="mod-sub">机构教研执行方案</span></h2>
+
+  <h3 class="sec-title">4.1 必须补的考点 TOP 5（按重要度排序 · 每条 1 节课最小补完单位）</h3>
+  <div class="top5-list">
+    <div class="top5-item">
+      <div class="p-num">P1</div>
+      <div>
+        <div class="top5-title">圆锥曲线“设线—联立—韦达—化简”通法（椭圆 / 双曲线）</div>
+        <p class="top5-desc"><strong>1 节课补法：</strong>专练“设 x = my + t 避开斜率讨论”，配 2 道定值题，重点练“先取特殊位置猜定值 → 再一般证明”流程，保底拿稳第 (2) 问过程分。</p>
+      </div>
+    </div>
+    <div class="top5-item">
+      <div class="p-num">P2</div>
+      <div>
+        <div class="top5-title">空间向量解决立体几何（建系 + 法向量 + 线面角 / 点面距）</div>
+        <p class="top5-desc"><strong>1 节课补法：</strong>“1 道母题 + 3 道变式”，规范定原点与坐标轴、法向量方程组验算、套用 sin θ 与点面距公式三个动作，强制“算完回代检验”。</p>
+      </div>
+    </div>
+    <div class="top5-item">
+      <div class="p-num">P3</div>
+      <div>
+        <div class="top5-title">导数分类讨论与恒成立问题（含分离参数、端点效应）</div>
+        <p class="top5-desc"><strong>1 节课补法：</strong>建立“按参数大小排区间”的讨论模板与“恒成立三法”（分离参数、必要条件探路、构造求最值），配 1 道整数取值综合题。</p>
+      </div>
+    </div>
+    <div class="top5-item">
+      <div class="p-num">P4</div>
+      <div>
+        <div class="top5-title">抽象函数与新定义题的赋值与特值化</div>
+        <p class="top5-desc"><strong>1 节课补法：</strong>讲清函数方程三步法（令 x = y = 1、x = y = 0 或 −1、y = 1/x），训练“举初等函数反验证选项”，直接覆盖第 11 题与第 14 题第 1 空。</p>
+      </div>
+    </div>
+    <div class="top5-item">
+      <div class="p-num">P5</div>
+      <div>
+        <div class="top5-title">概率统计概念辨析与超几何模型识别</div>
+        <p class="top5-desc"><strong>1 节课补法：</strong>整理统计量判断清单（相关系数看绝对值、方差与标准差量纲、正态分布对称画图）+ 残差与超几何识别标准，配 1 道完整分布列书写。</p>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sec-title">4.2 下 3 次课排课路线图</h3>
+  <div class="plan-grid">
+    <div class="plan-card">
+      <span class="plan-step">第 1 次课</span>
+      <h4>圆锥曲线通法 + 立体几何建系</h4>
+      <p>两个“必得过程分板块”合并讲：前 60 分钟练椭圆联立与韦达化简，后 60 分钟练空间向量法向量与线面角验算。</p>
+    </div>
+    <div class="plan-card">
+      <span class="plan-step">第 2 次课</span>
+      <h4>导数分类讨论 + 抽象/新定义赋值</h4>
+      <p>专攻分类讨论边界与恒成立求参数最值，配套赋值反验证训练，核心目标：“拿不到整题也要拿满前两问”。</p>
+    </div>
+    <div class="plan-card">
+      <span class="plan-step">第 3 次课</span>
+      <h4>120 分钟整卷限时模考 + 讲评</h4>
+      <p>选用同等难度三模卷，训练做题顺序与时间分配：先稳拿第 14 题第 1 空，压轴第 (3) 问限时 15 分钟尝试，超时即止。</p>
+    </div>
+  </div>
+
+  <h3 class="sec-title">4.3 课后专项练习清单</h3>
+  <div class="info-box ib-green">
+    <ul class="practice-list">
+      <li><strong>限时套卷节奏：</strong>每周 2 套“限时 120 分钟内选填 + 解答前两题”，目标把得分稳在选填 55 分以上、解答前 3 题接近满分。</li>
+      <li><strong>四类错因归类本：</strong>按「概念不清 / 方法未想到 / 计算失误 / 时间不够」四类登记；本卷计算与时间类失分占比高，优先补强这两类。</li>
+      <li><strong>定量专项突破：</strong>圆锥曲线化简 10 题 + 空间向量建系 10 题 + 导数分类讨论 8 题 + 统计概念判断标准整理 1 份。</li>
+    </ul>
+  </div>
+
+  <div class="doc-footer">本报告由学情分析系统结构化渲染生成 · 归档数据已自动入库（不在展示页输出原始 JSON）</div>
+</div>
+
+</body>
+</html>

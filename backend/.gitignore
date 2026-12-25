@@ -1,0 +1,10 @@
+*.zip
+reference/
+*.sqlite3*
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+node_modules/
+dist/

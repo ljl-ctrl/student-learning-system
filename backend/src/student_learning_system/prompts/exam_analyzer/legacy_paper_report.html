@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }} · 试卷分析报告</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 24px 16px; background: #f5f3ef; color: #1b2a41; font: 16px/1.65 "Microsoft YaHei", system-ui, sans-serif; }
+    main { max-width: 960px; margin: auto; padding: clamp(16px, 4vw, 40px); background: white; border: 1px solid #e6e2da; border-radius: 12px; overflow-wrap: anywhere; }
+    h1, h2 { line-height: 1.35; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    h2 { font-size: 19px; margin: 20px 0 8px; }
+    .meta { color: #475569; }
+    .legacy-text { white-space: pre-wrap; }
+    section { border-top: 1px solid #e6e2da; margin-top: 20px; }
+    ul, ol { padding-inline-start: 1.5em; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>{{ title }}</h1>
+      <p class="meta">试卷分析报告 · {{ student }} · <time datetime="{{ created }}">{{ created }}</time></p>
+      {% if score is not none %}<p>得分 {{ score|num }}{% if total is not none %} / {{ total|num }}{% endif %}</p>{% endif %}
+    </header>
+    {% if analysis %}
+      {% set meta = analysis.paper_meta %}
+      <section>
+        <h2>试卷元信息与难度</h2>
+        <p>{{ meta.subject }} · {{ meta.grade }} · {{ meta.exam_type }}</p>
+        <p>满分 {{ meta.total_score if meta.total_score is not none else '待核验' }} · 时长 {{ meta.duration_minutes if meta.duration_minutes is not none else '待核验' }} 分钟 · 题数 {{ meta.question_count if meta.question_count is not none else '待核验' }} · 难度 {{ meta.difficulty if meta.difficulty is not none else '待核验' }} / 5</p>
+        <p>区分度 {{ meta.discrimination }} · {{ meta.discrimination_note|math }}</p>
+        {% if meta.question_types|default([]) %}<p>题型 · {{ meta.question_types|join('、') }}</p>{% endif %}
+      </section>
+      {% if analysis.knowledge_distribution %}<section>
+        <h2>知识点分值分布</h2>
+        <ul>{% for item in analysis.knowledge_distribution %}
+          <li>{{ item.module }} · {{ item.sub_topic }} · {{ item.kp_name|math }} · {{ item.score if item.score is not none else '待核验' }} 分{% if item.ratio_pct is not none %} / {{ item.ratio_pct|num }}%{% endif %}{% if item.estimated %}（估计）{% endif %}</li>
+        {% endfor %}</ul>
+      </section>{% endif %}
+      <section>
+        <h2>整体评价</h2>
+        <p>质量 · {{ analysis.overall_review.quality|math }}</p>
+        <p>均衡性 · {{ analysis.overall_review.balance|math }}</p>
+        <p>课程匹配 · {{ analysis.overall_review.curriculum_fit|math }}</p>
+        <p>年级匹配 · {{ analysis.overall_review.grade_fit|math }}</p>
+      </section>
+      {% if analysis.focus_items or archive.weak_points %}<section>
+        <h2>重点题目与易失分点</h2>
+        {% if archive.weak_points %}<p>{{ archive.weak_points|join('、') }}</p>{% endif %}
+        {% if analysis.focus_items %}<ul>{% for item in analysis.focus_items %}
+          <li>第 {{ item.q_no }} 题 · {{ item.kp_name|math }}{% if item.is_wrong_marked %}（已标错）{% endif %} · {{ item.loss_reason|math }} · 前置知识 {{ item.missing_prereq|math }}</li>
+        {% endfor %}</ul>{% endif %}
+      </section>{% endif %}
+      {% if analysis.improvement_priorities %}<section>
+        <h2>提分优先级</h2>
+        <ol>{% for item in analysis.improvement_priorities %}
+          <li value="{{ item.rank }}">{{ item.kp_name|math }} · {{ item.fix_method|math }} · {{ item.lesson_plan_slot }}</li>
+        {% endfor %}</ol>
+      </section>{% endif %}
+      {% if analysis.uncertainty_notes %}<section>
+        <h2>不确定项（请核验）</h2>
+        <ul>{% for note in analysis.uncertainty_notes %}<li>{{ note|math }}</li>{% endfor %}</ul>
+      </section>{% endif %}
+    {% elif text %}
+      <div class="legacy-text">{{ text }}</div>
+    {% else %}
+      <section>
+        <h2>试卷分析摘要</h2>
+        <p>{{ archive.summary|math }}</p>
+        <p>{{ archive.advice|math }}</p>
+      </section>
+    {% endif %}
+  </main>
+</body>
+</html>

@@ -1,0 +1,3 @@
+from student_learning_system.core.prompt_loader import load_prompt_text
+
+SYSTEM_PROMPT = load_prompt_text("class_summary/lesson_summary_system.txt")

@@ -1,0 +1,117 @@
+.follow-up { white-space: pre-line; overflow-wrap: anywhere; }
+.renewals-page {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.page-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.perm-card {
+  padding: var(--space-4);
+  background: var(--color-warning-soft);
+  border-color: var(--color-warning-border);
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+
+.perm-icon {
+  color: var(--color-warning);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.pill {
+  height: var(--control-height-sm);
+  padding: 0 var(--space-3);
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--color-border);
+  background: var(--color-surface);
+  font-size: var(--font-size-aux);
+  color: var(--color-text-secondary);
+}
+
+.pill.is-active {
+  background: var(--color-primary-soft);
+  border-color: var(--color-primary-border);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.panel-card {
+  overflow: hidden;
+}
+
+.student-link {
+  font-weight: var(--font-weight-semibold);
+}
+
+.stage-cell,
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+}
+
+.col-action {
+  text-align: right;
+}
+
+.materials-stack {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.mat-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.mat-card {
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.mat-card h3 {
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-semibold);
+}
+
+.bullet-list {
+  margin: 0;
+  padding-left: var(--space-5);
+  font-size: var(--font-size-aux);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mat-foot {
+  display: flex;
+  justify-content: flex-end;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

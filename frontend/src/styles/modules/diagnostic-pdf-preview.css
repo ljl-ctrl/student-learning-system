@@ -1,0 +1,170 @@
+.pdf-preview {
+  min-width: 0; max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  padding: var(--space-3);
+}
+
+.pdf-preview__head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px dashed var(--color-border);
+}
+
+.pdf-preview__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.pdf-preview__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.pdf-preview__hint {
+  margin: 0;
+}
+
+.pdf-stage {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.pdf-stage__toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.pager-btn--zoom {
+  margin-left: auto;
+}
+
+.pdf-stage__canvas {
+  display: flex;
+  justify-content: center;
+  padding: var(--space-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-muted);
+  align-items:flex-start;
+  cursor: zoom-in;
+  max-height: min(64vh, 780px);
+  overflow: auto;
+}
+
+.pdf-stage__canvas img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  display:block;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(27, 42, 65, 0.12);
+  border-radius: 4px;
+}
+
+.pdf-thumbs {
+  display: flex;
+  max-width:100%;
+  gap: var(--space-2);
+  overflow-x: auto;
+  padding: 4px 2px;
+}
+
+.pdf-thumb {
+  position: relative;
+  flex: 0 0 auto;
+  width: 72px;
+  padding: 3px;
+  border: 2px solid var(--color-border);
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+}
+
+.pdf-thumb.is-active {
+  border-color: var(--color-primary);
+}
+
+.pdf-thumb img {
+  width: 100%;
+  height: 92px;
+  object-fit: contain;
+  display: block;
+}
+
+.pdf-thumb span {
+  display: block;
+  text-align: center;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.pdf-empty {
+  padding: var(--space-3);
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+.pdf-empty p {
+  margin: 4px 0;
+}
+
+.pdf-zoom-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1200;
+  background: rgba(15, 23, 42, 0.82);
+  display: flex;
+  flex-direction: column;
+}
+
+.pdf-zoom-bar {
+  flex-wrap: wrap;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-3);
+  padding: 10px 16px;
+  background: #fff;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.zoom-close {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  padding: 4px;
+  color: var(--color-text-primary);
+}
+
+.pdf-zoom-body {
+  flex: 1;
+  overflow: auto;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.pdf-zoom-body img {
+  max-width: min(100%, 960px);
+  height: auto;
+  background: #fff;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}

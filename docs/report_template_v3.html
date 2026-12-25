@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>学情诊断报告 · 测试数据一 · 高中数学</title>
+<style>
+  :root {
+    --accent: #FF6600;
+    --accent-dark: #c2410c;
+    --accent-soft: #fff7ed;
+    --accent-border: #fed7aa;
+    --navy: #1B2A41;
+    --text-sub: #475569;
+    --text-muted: #64748b;
+    --border: #E6E2DA;
+    --border-light: #e2e8f0;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 24px 16px 64px;
+    background: #f5f3ef;
+    color: var(--navy);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+    font-size: 14px;
+    line-height: 1.78;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* 悬浮工具条（对齐原版 rp-tools） */
+  .rp-tools {
+    position: fixed;
+    right: 18px;
+    top: 16px;
+    display: flex;
+    gap: 8px;
+    z-index: 50;
+  }
+  .rp-tools button {
+    font-family: inherit;
+    font-size: 13px;
+    padding: 8px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid var(--accent-dark);
+    background: var(--accent-dark);
+    color: #fff;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(194, 65, 12, 0.22);
+  }
+  .rp-tools button:hover { background: #9a3412; }
+
+  /* 主文档画布 */
+  .doc {
+    max-width: 860px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 36px 42px 52px;
+    box-shadow: 0 4px 24px rgba(27, 42, 65, 0.07);
+  }
+
+  /* 文档顶栏（对齐 RP_CSS .rp-head） */
+  .rp-head {
+    text-align: center;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border);
+  }
+  .rp-head h1 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    color: var(--accent-dark);
+    font-weight: 700;
+  }
+  .rp-head .sub {
+    color: #7A8798;
+    font-size: 13px;
+  }
+
+  /* 模块 1：封面卡片 */
+  .cover-card {
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: 16px;
+    padding: 24px 26px;
+    margin-bottom: 16px;
+  }
+  .cover-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .persona-badge {
+    display: inline-block;
+    padding: 4px 14px;
+    border-radius: 999px;
+    background: #FF6600;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+  }
+  .cover-title {
+    margin: 0 0 4px;
+    font-size: 21px;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .cover-meta {
+    font-size: 13px;
+    color: var(--text-sub);
+  }
+  .meta-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 14px 0;
+  }
+  .meta-item {
+    background: #ffffff;
+    border: 1px solid #f1e6dc;
+    border-radius: 10px;
+    padding: 9px 12px;
+  }
+  .meta-item .k { font-size: 11.5px; color: var(--text-muted); }
+  .meta-item .v { font-size: 14px; font-weight: 700; color: var(--navy); margin-top: 2px; }
+  .cover-desc {
+    background: #ffffff;
+    border-radius: 10px;
+    padding: 12px 14px;
+    font-size: 13.5px;
+    color: var(--text-sub);
+    border: 1px solid #f1e6dc;
+  }
+
+  /* 语义 info-box（蓝 / 紫 / 琥珀 / 翠绿） */
+  .info-box {
+    border-radius: 10px;
+    padding: 12px 15px;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 12px 0;
+  }
+  .ib-amber { background: #fffbeb; border-left: 4px solid #f59e0b; color: #78350f; }
+  .ib-blue  { background: #eff6ff; border-left: 4px solid #2563eb; color: #1e3a8a; }
+  .ib-purple{ background: #f5f3ff; border-left: 4px solid #7c3aed; color: #4c1d95; }
+  .ib-green { background: #ecfdf5; border-left: 4px solid #10b981; color: #065f46; }
+  .ib-orange{ background: #fff7ed; border-left: 4px solid #FF6600; color: #7c2d12; }
+
+  /* 模块虚线分隔（严格对齐原版） */
+  hr.mod-sep {
+    border: none;
+    border-top: 1px dashed #cbd5e1;
+    margin: 26px 0;
+  }
+
+  /* 模块标题 */
+  h2.mod-title {
+    font-size: 17.5px;
+    font-weight: 700;
+    color: var(--accent-dark);
+    margin: 0 0 14px;
+    padding-left: 11px;
+    border-left: 5px solid var(--accent);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  h2.mod-title .mod-sub {
+    font-size: 12px;
+    font-weight: 600;
+    color: #9a3412;
+    background: #ffedd5;
+    padding: 2px 10px;
+    border-radius: 999px;
+  }
+  h3.sec-title {
+    font-size: 14.5px;
+    font-weight: 700;
+    color: var(--navy);
+    margin: 20px 0 10px;
+  }
+
+  /* 模块 2：两栏并列概览 */
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .ov-card {
+    border-radius: 12px;
+    padding: 16px 18px;
+    border: 1px solid var(--border);
+    background: #ffffff;
+  }
+  .ov-card.warm { background: #fffbf7; border-color: var(--accent-border); }
+  .ov-card h4 {
+    margin: 0 0 8px;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--accent-dark);
+  }
+  .ov-card.red-top h4 { color: #b91c1c; }
+  .ov-card p { margin: 0; font-size: 13.5px; color: var(--text-sub); }
+
+  /* 模块 3：试卷总评卡 */
+  .paper-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .paper-stat {
+    background: #fff7ed;
+    border: 1px solid #fed7aa;
+    border-radius: 10px;
+    padding: 11px 13px;
+  }
+  .paper-stat .k { font-size: 11.5px; color: #9a3412; }
+  .paper-stat .v { font-size: 18px; font-weight: 800; color: var(--navy); margin: 3px 0 2px; }
+  .paper-stat .s { font-size: 11.5px; color: var(--text-sub); }
+
+  /* 模块 4(1)：成绩数据卡片 */
+  .kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .kpi {
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .kpi.hl { background: #fff7ed; border-color: #fed7aa; }
+  .kpi .k { font-size: 11.5px; color: var(--text-muted); }
+  .kpi .v { font-size: 20px; font-weight: 800; color: var(--navy); margin: 3px 0 2px; }
+  .kpi.hl .v { color: var(--accent-dark); }
+  .kpi .s { font-size: 11.5px; color: var(--text-sub); }
+
+  /* 通用表格 */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    margin: 10px 0 14px;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    background: #F6F4EF;
+    font-weight: 700;
+    color: var(--navy);
+  }
+  .badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 5px;
+    font-size: 12px;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+  .b-red   { background: #fee2e2; color: #991b1b; }
+  .b-blue  { background: #dbeafe; color: #1e40af; }
+
+  /* 知识点纯文字圆角标签（严禁进度条） */
+  .kp-box {
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 14px 16px;
+    background: #ffffff;
+  }
+  .kp-group { margin-bottom: 12px; }
+  .kp-group:last-child { margin-bottom: 0; }
+  .kp-label { font-size: 13px; font-weight: 700; margin-bottom: 7px; }
+  .kp-tags { display: flex; flex-wrap: wrap; gap: 7px; }
+  .kp-tag {
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 500;
+  }
+  .kt-good { background: #ecfdf5; color: #065f46; border: 1px solid #a7f3d0; }
+  .kt-mid  { background: #fffbeb; color: #92400e; border: 1px solid #fde68a; }
+  .kt-bad  { background: #fef2f2; color: #991b1b; border: 1px solid #fecaca; font-weight: 600; }
+
+  /* 柱状图与雷达图容器 */
+  .chart-panel {
+    border: 1px solid var(--border-light);
+    border-radius: 12px;
+    padding: 16px 18px;
+    background: #ffffff;
+  }
+  .radar-section {
+    display: grid;
+    grid-template-columns: 360px 1fr;
+    gap: 18px;
+    align-items: center;
+  }
+  .dim-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .dim-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid var(--border-light);
+    border-radius: 8px;
+    padding: 8px 11px;
+    font-size: 12.5px;
+  }
+  .dim-name { color: var(--text-sub); font-weight: 500; }
+  .dim-val { color: var(--accent-dark); font-weight: 800; font-size: 14px; }
+
+  /* 模块 5：逐题/薄弱点深度卡片 */
+  .weak-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    background: #ffffff;
+  }
+  .weak-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-bottom: 8px;
+    margin-bottom: 8px;
+    border-bottom: 1px dashed var(--border-light);
+  }
+  .weak-title { font-size: 14.5px; font-weight: 700; color: var(--navy); }
+  .weak-row { font-size: 13px; margin: 5px 0; color: var(--text-sub); }
+  .weak-row strong { color: var(--navy); }
+
+  /* 模块 7：四象限课型 & 三方配合 */
+  .quad-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin: 10px 0 14px;
+  }
+  .quad {
+    border: 1px solid var(--border-light);
+    border-radius: 10px;
+    padding: 12px 14px;
+    background: #f8fafc;
+    font-size: 13px;
+  }
+  .quad.hit {
+    background: #fff7ed;
+    border: 1.5px solid #FF6600;
+  }
+  .quad h4 { margin: 0 0 4px; font-size: 13.5px; color: var(--navy); }
+  .quad.hit h4 { color: var(--accent-dark); }
+  .quad p { margin: 0; color: var(--text-sub); }
+
+  .tri-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 10px 0 14px;
+  }
+  .tri-card {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 14px;
+    background: #ffffff;
+    font-size: 12.8px;
+  }
+  .tri-card h4 {
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--accent-border);
+    font-size: 13.5px;
+    color: var(--accent-dark);
+  }
+  .tri-card ul { margin: 0; padding-left: 16px; color: var(--text-sub); }
+  .tri-card li { margin-bottom: 5px; }
+
+  .doc-footer {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 12px;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 760px) {
+    .doc { padding: 22px 16px; }
+    .meta-grid, .paper-grid, .kpi-grid, .two-col, .radar-section, .quad-grid, .tri-grid { grid-template-columns: 1fr; }
+    .rp-tools { position: static; justify-content: flex-end; margin-bottom: 12px; }
+  }
+  @media print {
+    body { background: #fff; padding: 0; font-size: 12.5px; }
+    .rp-tools { display: none !important; }
+    .doc { box-shadow: none; padding: 0; max-width: none; }
+    .cover-card, .ov-card, .weak-card, .quad, .tri-card, .chart-panel, tr { break-inside: avoid; }
+    @page { margin: 13mm; }
+  }
+</style>
+</head>
+<body>
+
+<div class="rp-tools">
+  <button onclick="window.print()">存为 PDF / 打印</button>
+</div>
+
+<div class="doc">
+  <!-- 顶部标题栏 -->
+  <div class="rp-head">
+    <h1>学情诊断报告 · 测试数据一 · 2026-12-22</h1>
+    <div class="sub">学情分析系统 · 完整 7 模块结构化诊断（无截断版）</div>
+  </div>
+
+  <!-- ==================== 模块 1：封面与画像 ==================== -->
+  <div class="cover-card">
+    <div class="cover-top">
+      <div>
+        <span class="persona-badge">潜力待发型</span>
+        <h2 class="cover-title">高中数学个性化学习诊断报告</h2>
+        <div class="cover-meta">测试数据一（S013） | 高三 | 市第一中学 | 诊断科目：高中数学 | 2026-12-22</div>
+      </div>
+    </div>
+    <div class="meta-grid">
+      <div class="meta-item"><div class="k">学生姓名 / 学号</div><div class="v">测试数据一 · S013</div></div>
+      <div class="meta-item"><div class="k">学校 / 年级</div><div class="v">市第一中学 · 高三</div></div>
+      <div class="meta-item"><div class="k">诊断科目</div><div class="v">高中数学（150分制）</div></div>
+      <div class="meta-item"><div class="k">目标冲刺分数</div><div class="v">128 / 150（85.3%）</div></div>
+      <div class="meta-item"><div class="k">长期基线 / 排名</div><div class="v">110~112分 · 班级18/48</div></div>
+      <div class="meta-item"><div class="k">数据口径</div><div class="v">三模原卷 + 自报基线</div></div>
+    </div>
+    <div class="cover-desc">
+      <strong>标签解读：</strong>该生具备扎实的高中数学基本盘（得分率 73.3%，自评 8 项常规模块“掌握较好”，作业与定期复习习惯稳定），但核心高权重专题（立体几何、圆锥曲线、导数应用）存在明显失分缺口，且错题整理频率低、考场限时取舍机制尚未建立——属于基础已在、上限被方法与习惯锁住的<strong>潜力待发型</strong>选手。
+    </div>
+  </div>
+
+  <div class="info-box ib-amber">
+    <strong>数据与试卷口径说明：</strong>本报告严格区分“长期基线（自报最近 110/150、平时 112/150、排名 18/48）”与“单次试卷样本（《三模考试数学试卷.pdf》，4 页 19 题新高考结构）”，不做混同替代，结合 6 项学习习惯、20 项知识点自评、9 项题型方法及 8 题四色性格作答进行全量交叉诊断。
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 2：整体概览 ==================== -->
+  <h2 class="mod-title">模块 2 ｜ 整体概览 <span class="mod-sub">核心判断</span></h2>
+  <div class="two-col">
+    <div class="ov-card warm">
+      <h4>学科一句话诊断</h4>
+      <p><strong>高中数学：</strong>得分率 <strong>73.3%（110/150）</strong>，平时基线 <strong>74.7%（112/150）</strong>，班级排名 <strong>18/48（前 37.5%）</strong>，近期趋势<strong>中位持平</strong>；距目标 128 分差 18 分。基础与中档常规题稳固，失分高度集中在立体几何、圆锥曲线、导数与创新压轴题。</p>
+    </div>
+    <div class="ov-card red-top">
+      <h4>核心问题总结</h4>
+      <p><strong>“基本盘拿得稳，高分段顶上去又漏下来”：</strong>输入端对压轴专题缺乏套路化拆解框架，输出端因<strong>错题仅偶尔整理 + 考场限时决断弱 + 偶发粗心</strong>，导致中档题偶发丢分（5–8 分）与压轴题后半问稳定失分（10–12 分）两条通道同时漏血。</p>
+    </div>
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 3：试卷总评 ==================== -->
+  <h2 class="mod-title">模块 3 ｜ 试卷总评（三模考试数学试卷） <span class="mod-sub">已解析 4 页原卷</span></h2>
+  <div class="paper-grid">
+    <div class="paper-stat">
+      <div class="k">总分值与考试时间</div>
+      <div class="v">150分 / 120分钟</div>
+      <div class="s">新高考 I 卷标准口径</div>
+    </div>
+    <div class="paper-stat">
+      <div class="k">题目数量（新结构）</div>
+      <div class="v">共 19 题</div>
+      <div class="s">单选8 · 多选3 · 填空3 · 解答5</div>
+    </div>
+    <div class="paper-stat">
+      <div class="k">难度系数（1.0–5.0）</div>
+      <div class="v" style="color:#ea580c;">3.8 中等偏难</div>
+      <div class="s">基础45% · 中档35% · 难题20%</div>
+    </div>
+    <div class="paper-stat">
+      <div class="k">区分度评价</div>
+      <div class="v">高区分度</div>
+      <div class="s">8/10/14/18/19题拉开110→135档</div>
+    </div>
+  </div>
+  <table>
+    <thead>
+      <tr><th style="width:16%;">题型</th><th style="width:15%;">题量与分值</th><th style="width:12%;">占比</th><th>覆盖核心模块与命题特点</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>单项选择题</strong></td><td>8 题 × 5 分 = 40 分</td><td>26.7%</td><td>集合、复数、平面向量数量积、线面位置关系、三角恒等变换、正四棱台体积、对指比大小、双曲线动点最值（第 8 题压轴）。</td></tr>
+      <tr><td><strong>多项选择题</strong></td><td>3 题 × 6 分 = 18 分</td><td>12.0%</td><td>统计与正态分布（第 9 题）、圆柱轴截面外接球与点面距（第 10 题）、抽象函数赋值与奇偶极值（第 11 题）；错选 0 分，容错率极低。</td></tr>
+      <tr><td><strong>填空题</strong></td><td>3 题 × 5 分 = 15 分</td><td>10.0%</td><td>二项式展开系数（第 12 题）、等差等比综合最值（第 13 题）、新定义“规范数列”卡特兰数概率（第 14 题双空压轴）。</td></tr>
+      <tr><td><strong>解答题</strong></td><td>5 题 = 77 分</td><td>51.3%</td><td>解三角形与中线（15 题）、宇树机器人背景线性回归与分布列（16 题）、四棱锥体积与线面角（17 题）、导数零点与恒成立（18 题）、椭圆斜率和定值与面积比（19 题）。</td></tr>
+    </tbody>
+  </table>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 4：学科深度诊断 ==================== -->
+  <h2 class="mod-title">模块 4 ｜ 学科深度诊断（高中数学） <span class="mod-sub">6 维全量拆解</span></h2>
+
+  <h3 class="sec-title">(1) 成绩数据卡片</h3>
+  <div class="kpi-grid">
+    <div class="kpi"><div class="k">当前分数（最近考试）</div><div class="v">110 / 150</div><div class="s">得分率 73.3%</div></div>
+    <div class="kpi"><div class="k">平时分数（长期基线）</div><div class="v">112 / 150</div><div class="s">得分率 74.7%（波动 ±2 分）</div></div>
+    <div class="kpi hl"><div class="k">目标分数</div><div class="v">128 / 150</div><div class="s">目标得分率 85.3%</div></div>
+    <div class="kpi"><div class="k">班级排名</div><div class="v">18 / 48</div><div class="s">中上游（约前 37.5%）</div></div>
+    <div class="kpi"><div class="k">近期趋势</div><div class="v" style="font-size:17px;padding-top:4px;">中位持平</div><div class="s">现有学法已顶到平台期</div></div>
+    <div class="kpi hl"><div class="k">目标差距</div><div class="v">18 分</div><div class="s">按平时基线口径差 16 分</div></div>
+  </div>
+
+  <h3 class="sec-title">(2) 学习习惯诊断</h3>
+  <table>
+    <thead>
+      <tr><th style="width:15%;">学习习惯</th><th style="width:14%;">当前状态</th><th>对高中数学成绩的具体影响</th></tr>
+    </thead>
+    <tbody>
+      <tr><td><strong>课前预习</strong></td><td><span class="badge b-amber">偶尔预习</span></td><td>进入新专题缺少“问题锚点”，在导数含参分类讨论、圆锥曲线联立代换这类铺垫长的课上偏被动接收。</td></tr>
+      <tr><td><strong>课后复习</strong></td><td><span class="badge b-green">定期复习</span></td><td><strong>正向支撑：</strong>基础概念与常规题型保持度高，直接支撑起集合、向量、复数、统计、直线与圆等 8 项稳定得分板块。</td></tr>
+      <tr><td><strong>作业完成</strong></td><td><span class="badge b-green">认真完成</span></td><td><strong>正向但有盲区：</strong>态度端正、保证训练量，但平时不卡表，导致“作业做得完、考场 120 分钟节奏偏紧”。</td></tr>
+      <tr><td><strong>课堂专注</strong></td><td><span class="badge b-green">比较专注</span></td><td>听课质量有保证；但结合性格第 7 题（选 C：详细记笔记、下课请教），课堂卡点往往滞后到课后消化，未即时澄清。</td></tr>
+      <tr><td><strong>错题整理</strong></td><td><span class="badge b-red">偶尔整理</span></td><td><strong>核心短板：</strong>导数、圆锥曲线、立体几何“常出错”却无系统错题闭环，计算易错点与辅助线/建系卡点必然反复出现。</td></tr>
+      <tr><td><strong>知识总结</strong></td><td><span class="badge b-amber">考前总结</span></td><td>总结节点过晚，缺少“每周专题小结”，薄弱模块拖到模考前才暴露，来不及做变式回练。</td></tr>
+    </tbody>
+  </table>
+
+  <h3 class="sec-title">(3) 知识点掌握情况（纯文字圆角标签）</h3>
+  <div class="kp-box">
+    <div class="kp-group">
+      <div class="kp-label" style="color:#065f46;">✅ 掌握较好（8 项 · 基本盘稳固）</div>
+      <div class="kp-tags">
+        <span class="kp-tag kt-good">集合与常用逻辑用语</span><span class="kp-tag kt-good">一元二次函数与不等式</span>
+        <span class="kp-tag kt-good">平面向量</span><span class="kp-tag kt-good">复数</span>
+        <span class="kp-tag kt-good">解三角形</span><span class="kp-tag kt-good">直线与圆的方程</span>
+        <span class="kp-tag kt-good">统计与成对数据回归</span><span class="kp-tag kt-good">计数原理</span>
+      </div>
+    </div>
+    <div class="kp-group">
+      <div class="kp-label" style="color:#92400e;">⚠️ 掌握一般（7 项 · 提分性价比最高）</div>
+      <div class="kp-tags">
+        <span class="kp-tag kt-mid">函数的概念与性质</span><span class="kp-tag kt-mid">指数与对数函数</span>
+        <span class="kp-tag kt-mid">三角函数图像与性质</span><span class="kp-tag kt-mid">三角恒等变换</span>
+        <span class="kp-tag kt-mid">数列</span><span class="kp-tag kt-mid">概率与随机变量分布</span>
+        <span class="kp-tag kt-mid">多项选择题策略</span>
+      </div>
+    </div>
+    <div class="kp-group">
+      <div class="kp-label" style="color:#991b1b;">❌ 掌握不理想（5 项 · 决定能否突破 125+）</div>
+      <div class="kp-tags">
+        <span class="kp-tag kt-bad">立体几何初步</span><span class="kp-tag kt-bad">空间向量与立体几何</span>
+        <span class="kp-tag kt-bad">圆锥曲线的方程</span><span class="kp-tag kt-bad">一元函数的导数及其应用</span>
+        <span class="kp-tag kt-bad">新定义与创新题</span>
+      </div>
+    </div>
+  </div>
+  <div class="info-box ib-purple">
+    <strong>💡 亮点发现：</strong>该生对「直线与圆的方程」「平面向量」「解三角形」自评掌握较好，说明具备较强的代数坐标运算与常规几何转化基础；但在「空间向量与立体几何」「圆锥曲线」却掉档，核心不是完全不会算，而是<strong>三维建系速度与联立“设而不求”的流程未固化</strong>，属于最容易通过专题框架拉升的提分区。
+  </div>
+
+  <h3 class="sec-title">(4) 成绩对比柱状图（手写内联 SVG）</h3>
+  <div class="chart-panel">
+    <svg viewBox="0 0 760 175" style="width:100%;max-width:760px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+      <!-- 参考网格线 -->
+      <g stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3,3">
+        <line x1="145" y1="20" x2="145" y2="142"/>
+        <line x1="365" y1="20" x2="365" y2="142"/>
+        <line x1="475" y1="20" x2="475" y2="142"/>
+        <line x1="585" y1="20" x2="585" y2="142"/>
+      </g>
+      <g font-size="11" fill="#64748b" text-anchor="middle">
+        <text x="145" y="160">0%</text>
+        <text x="365" y="160">50% (75分)</text>
+        <text x="475" y="160">75% (112.5分)</text>
+        <text x="585" y="160">100% (150分)</text>
+      </g>
+      <!-- 条 1：当前分数 73.3% -> 440 * 0.733 = 322.5 -->
+      <text x="132" y="47" text-anchor="end" font-size="13" font-weight="700" fill="#1B2A41">当前考试分数</text>
+      <rect x="145" y="30" width="440" height="24" rx="6" fill="#f1f5f9"/>
+      <rect x="145" y="30" width="322.5" height="24" rx="6" fill="#fb923c"/>
+      <text x="598" y="47" font-size="13" font-weight="700" fill="#c2410c">110 / 150（73.3%）</text>
+      <!-- 条 2：平时分数 74.7% -> 440 * 0.747 = 328.7 -->
+      <text x="132" y="87" text-anchor="end" font-size="13" font-weight="700" fill="#1B2A41">平时基线分数</text>
+      <rect x="145" y="70" width="440" height="24" rx="6" fill="#f1f5f9"/>
+      <rect x="145" y="70" width="328.7" height="24" rx="6" fill="#38bdf8"/>
+      <text x="598" y="87" font-size="13" font-weight="700" fill="#0369a1">112 / 150（74.7%）</text>
+      <!-- 条 3：目标分数 85.3% -> 440 * 0.853 = 375.3 -->
+      <text x="132" y="127" text-anchor="end" font-size="13" font-weight="700" fill="#1B2A41">目标冲刺分数</text>
+      <rect x="145" y="110" width="440" height="24" rx="6" fill="#f1f5f9"/>
+      <rect x="145" y="110" width="375.3" height="24" rx="6" fill="#FF6600"/>
+      <text x="598" y="127" font-size="13" font-weight="700" fill="#9a3412">128 / 150（85.3% · +18分）</text>
+    </svg>
+  </div>
+
+  <h3 class="sec-title">(5) 性格与学习力雷达图（满分 5.0 分 · 原版 8 维）</h3>
+  <div class="chart-panel">
+    <div class="radar-section">
+      <div>
+        <svg viewBox="-20 0 400 300" style="width:100%;max-width:360px;height:auto;display:block;margin:0 auto;" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="180.0,45.0 254.2,75.8 285.0,150.0 254.2,224.2 180.0,255.0 105.8,224.2 75.0,150.0 105.8,75.8" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+<polygon points="180.0,66.0 239.4,90.6 264.0,150.0 239.4,209.4 180.0,234.0 120.6,209.4 96.0,150.0 120.6,90.6" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<polygon points="180.0,87.0 224.5,105.5 243.0,150.0 224.5,194.5 180.0,213.0 135.5,194.5 117.0,150.0 135.5,105.5" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<polygon points="180.0,108.0 209.7,120.3 222.0,150.0 209.7,179.7 180.0,192.0 150.3,179.7 138.0,150.0 150.3,120.3" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+<polygon points="180.0,129.0 194.8,135.2 201.0,150.0 194.8,164.8 180.0,171.0 165.2,164.8 159.0,150.0 165.2,135.2" fill="none" stroke="#e2e8f0" stroke-width="1"/>
+
+          <line x1="180" y1="150" x2="180.0" y2="45.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="254.2" y2="75.8" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="285.0" y2="150.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="254.2" y2="224.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="180.0" y2="255.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="105.8" y2="224.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="75.0" y2="150.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="180" y1="150" x2="105.8" y2="75.8" stroke="#e2e8f0" stroke-width="1"/>
+
+          <polygon points="180.0,55.5 246.8,83.2 264.0,150.0 239.4,209.4 180.0,223.5 135.5,194.5 96.0,150.0 113.2,83.2" fill="rgba(255, 102, 0, 0.18)" stroke="#FF6600" stroke-width="2.4"/>
+          <circle cx="180.0" cy="55.5" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="246.8" cy="83.2" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="264.0" cy="150.0" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="239.4" cy="209.4" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="180.0" cy="223.5" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="135.5" cy="194.5" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="96.0" cy="150.0" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+<circle cx="113.2" cy="83.2" r="4" fill="#FF6600" stroke="#fff" stroke-width="1.5"/>
+
+          <text x="180" y="26" text-anchor="middle" font-size="11.5" fill="#334155" font-weight="600">学习态度与钻研 <tspan fill="#ea580c">4.5</tspan></text>
+<text x="266" y="66" text-anchor="start" font-size="11.5" fill="#334155" font-weight="600">计划性与执行力 <tspan fill="#ea580c">4.5</tspan></text>
+<text x="296" y="154" text-anchor="start" font-size="11.5" fill="#334155" font-weight="600">归因方式与抗挫折 <tspan fill="#ea580c">4.0</tspan></text>
+<text x="266" y="236" text-anchor="start" font-size="11.5" fill="#334155" font-weight="600">记忆策略与效率 <tspan fill="#ea580c">4.0</tspan></text>
+<text x="180" y="276" text-anchor="middle" font-size="11.5" fill="#334155" font-weight="600">创造力与任务执行 <tspan fill="#ea580c">3.5</tspan></text>
+<text x="94" y="236" text-anchor="end" font-size="11.5" fill="#334155" font-weight="600">课堂参与与求知 <tspan fill="#ea580c">3.0</tspan></text>
+<text x="64" y="154" text-anchor="end" font-size="11.5" fill="#334155" font-weight="600">团队协作与沟通 <tspan fill="#ea580c">4.0</tspan></text>
+<text x="94" y="66" text-anchor="end" font-size="11.5" fill="#334155" font-weight="600">学习环境偏好 <tspan fill="#ea580c">4.5</tspan></text>
+
+        </svg>
+      </div>
+      <div>
+        <div style="font-size:13px;font-weight:700;color:#1B2A41;margin-bottom:10px;">八维学习力评分明细（基于 8 题四色作答：7C 蓝 + 1D 绿）</div>
+        <div class="dim-grid">
+          <div class="dim-card"><span class="dim-name">学习态度与钻研</span><span class="dim-val">4.5</span></div><div class="dim-card"><span class="dim-name">计划性与执行力</span><span class="dim-val">4.5</span></div><div class="dim-card"><span class="dim-name">归因方式与抗挫折</span><span class="dim-val">4.0</span></div><div class="dim-card"><span class="dim-name">记忆策略与效率</span><span class="dim-val">4.0</span></div><div class="dim-card"><span class="dim-name">创造力与任务执行</span><span class="dim-val">3.5</span></div><div class="dim-card"><span class="dim-name">课堂参与与求知</span><span class="dim-val">3.0</span></div><div class="dim-card"><span class="dim-name">团队协作与沟通</span><span class="dim-val">4.0</span></div><div class="dim-card"><span class="dim-name">学习环境偏好</span><span class="dim-val">4.5</span></div>
+        </div>
+        <div style="font-size:12px;color:#64748b;margin-top:10px;">最高维：学习态度与钻研（4.5）、计划性与执行力（4.5）、学习环境偏好（4.5）；最低维：课堂参与与求知（3.0）、创造力与任务执行（3.5）。</div>
+      </div>
+    </div>
+  </div>
+
+  <h3 class="sec-title">(6) 性格 ⇄ 学习力交叉分析</h3>
+  <table>
+    <thead>
+      <tr><th style="width:22%;">性格特质</th><th style="width:30%;">对应的学习行为</th><th>数据印证（优势 / 矛盾点 / 短板）</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>反思分析型（blue 主导）</strong><br><span style="font-size:12px;color:#64748b;">第 1、3、4、5、6、7、8 题选 C</span></td>
+        <td>先分析考点与框架再动笔、偏好核对细节和逻辑漏洞、按结构梳理记忆、喜欢安静有序的学习环境。</td>
+        <td><strong>✅ 优势体现：</strong>与“认真完成作业”“定期复习”高度一致，支撑起 112 分稳定基本盘。<br><strong>⚠️ 矛盾点：</strong>第 4 题内心认同“错题分类整理”，但现实习惯却是“偶尔整理错题”——<strong>有反思认知，但缺乏落地的执行触发器</strong>。</td>
+      </tr>
+      <tr>
+        <td><strong>稳健协同型（green 辅助）</strong><br><span style="font-size:12px;color:#64748b;">第 2 题选 D；第 7 题偏课后消化</span></td>
+        <td>参考学霸计划框架按自己节奏微调；课堂没听懂时优先“详细记笔记、下课请教”，不轻易打断课堂。</td>
+        <td><strong>⚠️ 短板暴露：</strong>课堂参与与求知（3.0 分）为全维度最低；且蓝+绿组合在考场遇到新定义或难题时容易<strong>起手偏慢、追求一步不漏而死磕</strong>，直接挤压后面压轴大题的作答时间。</td>
+      </tr>
+      <tr>
+        <td><strong>综合关联</strong></td>
+        <td colspan="2">该生属于<strong>“态度稳、能接受框架、但缺限时决断与错题闭环”</strong>的典型蓝绿性格。成绩长期在 110–112 分“中位持平”，正是因为稳健性格保住了下限，而起手慢、不舍得跳过难题、错题未回刷锁死了上限。一旦植入“固定解题模板 + 卡表舍得规则”，提分斜率会非常陡峭。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 5：试卷深度分析 ==================== -->
+  <h2 class="mod-title">模块 5 ｜ 试卷深度分析（三模关键分水岭 6 题） <span class="mod-sub">逐题归因 + 自评核验</span></h2>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ① 第 8 题（单选压轴）· 双曲线定义与垂直直线交点轨迹</div>
+      <div><span class="badge b-red">常出错</span> <span class="badge b-amber">自评对比：✅ 一致</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>两垂直含参直线交点 B 的轨迹为定圆 + 双曲线第一定义转化 |AF<sub>2</sub>| = |AF<sub>1</sub>| + 2a 求最值。</div>
+    <div class="weak-row"><strong>学生问题：</strong>自评“圆锥曲线掌握不理想”且选填压轴易耗时过长；容易直接联立硬算交点坐标，陷入冗长代数运算。</div>
+    <div class="weak-row"><strong>核心归因：</strong>方法问题（几何直观转化意识弱）+ 策略问题（超 5 分钟未果断跳过）。</div>
+  </div>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ② 第 10 题（多选中难）· 圆柱轴截面外接球与点面距离</div>
+      <div><span class="badge b-amber">偶尔错</span> <span class="badge b-amber">自评对比：⚠️ 能力判断偏差</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>四面体 ABEF 外接球表面积反推半径、线面垂直判定、线面角与等体积法/向量法求点面距。</div>
+    <div class="weak-row"><strong>学生问题：</strong>多选题自评仅“偶尔错”，但立体几何自评“不理想”；在多选错选 0 分规则下，D 选项点面距易因计算偏慢或猜选丢掉整题 6 分。</div>
+    <div class="weak-row"><strong>核心归因：</strong>认知问题（低估多选题错选风险）+ 方法问题（球心定位与快速建系不熟练）。</div>
+  </div>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ③ 第 14 题（填空压轴）· 新定义“规范数列”计数与概率</div>
+      <div><span class="badge b-red">常出错</span> <span class="badge b-green">自评对比：✅ 一致</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>现场阅读理解新定义，本质为卡特兰数（m = 3, k = 3 共 5 个）及折线反射原理求概率。</div>
+    <div class="weak-row"><strong>学生问题：</strong>蓝色严谨性格在面对新定义时容易强求推出通项公式，第二空耗掉 8–10 分钟却依然拿不到分。</div>
+    <div class="weak-row"><strong>核心归因：</strong>性格与策略问题（创新迁移 3.5 分偏低，考场“保第一空、弃第二空”的取舍未建立）。</div>
+  </div>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ④ 第 17 题（解答中档 · 15 分）· 四棱锥体积与空间角计算</div>
+      <div><span class="badge b-red">必抢满分项</span> <span class="badge b-green">自评对比：✅ 一致</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>面面垂直性质证线面垂直、二面角正切反推底边长、建系证 DM ⊥ PC 及求线面角正弦值。</div>
+    <div class="weak-row"><strong>学生问题：</strong>“空间向量与立体几何”自评不理想，导致原本 110 分段最该拿满的 15 分解答题出现建系慢、法向量算错或步骤扣分。</div>
+    <div class="weak-row"><strong>核心归因：</strong>方法问题（建系模板与坐标检验习惯未固化，属于短期 2 周内最易立竿见影提分的板块）。</div>
+  </div>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ⑤ 第 18 题（解答压轴 · 17 分）· 导数零点讨论与恒成立求整数 k</div>
+      <div><span class="badge b-red">常出错</span> <span class="badge b-green">自评对比：✅ 一致</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>f(x) = ax − ln x − 2 零点个数分类讨论、(3,4) 区间唯一零点存在性证明、参变分离求整数 k 最大值。</div>
+    <div class="weak-row"><strong>学生问题：</strong>第 (1)(2) 问完全属于可拿满的常规套路，但因前面耗时过长或分类讨论边界漏写（如 a ≤ 0 单调性判定）丢分，第 (3) 问直接留白。</div>
+    <div class="weak-row"><strong>核心归因：</strong>方法问题（导数前两问得分模板未背熟）+ 习惯问题（未做同类压轴题归因复盘）。</div>
+  </div>
+
+  <div class="weak-card">
+    <div class="weak-head">
+      <div class="weak-title">薄弱点 ⑥ 第 19 题（解答压轴 · 17 分）· 椭圆斜率和定值与面积比</div>
+      <div><span class="badge b-red">常出错</span> <span class="badge b-green">自评对比：✅ 一致</span></div>
+    </div>
+    <div class="weak-row"><strong>考查内容：</strong>椭圆方程求解、过定点 B(3, 0) 直线联立证 k<sub>1</sub> + k<sub>2</sub> 为定值、面积比 λ 存在性探究。</div>
+    <div class="weak-row"><strong>学生问题：</strong>第 (1) 问稳拿，第 (2) 问知道要联立但展开化简中途卡壳或算错符号，导致 17 分题只拿到 4 分。</div>
+    <div class="weak-row"><strong>核心归因：</strong>方法问题（“设而不求”非对称韦达代换未专项过关）+ 粗心计算丢分。</div>
+  </div>
+
+  <div class="info-box ib-blue">
+    <strong>🔑 数学自评偏差分析：</strong>测试数据一自评准确指出了立体几何、圆锥曲线、导数与新定义四大核心短板，与题型方法反馈一致率超 80%，说明该生对自己有非常清醒的认知，这是极好的提分基础；唯一偏差在于对<strong>“多选题容错机制”与“考场时间成本”</strong>的感知偏弱，误把“平时能慢慢算出来”等同于“考场能稳定拿分”。
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 6：交叉验证与核心归因 ==================== -->
+  <h2 class="mod-title">模块 6 ｜ 交叉验证与核心归因 <span class="mod-sub">三维交叉</span></h2>
+  <h3 class="sec-title">三维两两交叉验证表</h3>
+  <table>
+    <thead>
+      <tr><th style="width:18%;">交叉维度</th><th>验证内容</th><th style="width:15%;">结论</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>习惯 ⇄ 知识点</strong></td>
+        <td>“定期复习 + 认真作业” vs 集合、向量、复数、统计、解三角形等 8 项基础板块掌握较好；“偶尔预习 + 考前总结” vs 导数/圆锥曲线等高综合度章节掌握不理想。</td>
+        <td><span class="badge b-green">✅ 高度一致</span></td>
+      </tr>
+      <tr>
+        <td><strong>知识点 ⇄ 错题</strong></td>
+        <td>自评立体几何/圆锥曲线/导数“不理想” + 题型方法“常出错” + 三模卷第 8、10、17、18、19 题高度重合。</td>
+        <td><span class="badge b-green">✅ 高度一致</span></td>
+      </tr>
+      <tr>
+        <td><strong>习惯 ⇄ 错题</strong></td>
+        <td>性格第 4 题认同“把错题分类整理”且明知压轴专题常出错，但实际习惯却是“偶尔整理错题”。</td>
+        <td><span class="badge b-amber">⚠️ 行为偏差</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="info-box ib-amber">
+    <strong>偏差说明：</strong>习惯与错题之间存在明显的“知行落差”——学生心里清楚压轴题和多选题在反复失分，也具备蓝色性格的反思意愿，但缺乏结构化的错题登记工具与外部周检机制，导致反思停留在想法层面，未能转化为周度闭环。
+  </div>
+
+  <div class="info-box ib-orange">
+    <strong>🔑 数学核心归因：方法问题 &gt; 习惯问题 &gt; 认知问题</strong><br>
+    <strong>具体分析：</strong>该生学习态度（4.5 分）与计划执行（4.5 分）均属优秀，110–112 分卡在平台期绝不是不努力或基础差，而是仍用“常规题一步步硬算”的旧方法去应付高三压轴专题，叠加错题复盘缺失与考场限时取舍意识薄弱，导致前 15 题偶发漏分、后 3 大题拿不满步步分。<br>
+    <strong>纠正路径：</strong>第一步先用 2–3 周固化「立体几何 12 分钟建系模板」与「选填 35 分钟限时铁律」快速止漏见效；第二步专项拆解圆锥曲线韦达代换与导数前两问得分套路，并配合周度错题重刷闭环。
+  </div>
+
+  <hr class="mod-sep">
+
+  <!-- ==================== 模块 7：个性化提升方案 ==================== -->
+  <h2 class="mod-title">模块 7 ｜ 个性化提升方案 <span class="mod-sub">110 → 128+ 落地路线</span></h2>
+
+  <h3 class="sec-title">7.1 水平判断与提分策略表</h3>
+  <table>
+    <thead>
+      <tr><th style="width:14%;">提分类型</th><th style="width:18%;">主攻板块</th><th style="width:13%;">当前得分率</th><th style="width:13%;">目标得分率</th><th style="width:11%;">差距/难度</th><th>核心提分策略</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><span class="badge b-green">短期突破型</span><br><span style="font-size:11.5px;color:#64748b;">1–3 周见效</span></td>
+        <td>立体几何（17 题）+ 中档选填止漏</td>
+        <td>~73%</td>
+        <td>92%+</td>
+        <td>+6~8 分<br>难度：低</td>
+        <td>固化空间向量建系 4 步模板与法向量验算；每日 15 分钟前 11 题限时练，堵死粗心与多选贪选漏分。</td>
+      </tr>
+      <tr>
+        <td><span class="badge b-amber">中期攻坚型</span><br><span style="font-size:11.5px;color:#64748b;">4–8 周突破</span></td>
+        <td>圆锥曲线（19 题）+ 导数前两问（18 题）</td>
+        <td>~40%</td>
+        <td>75%+</td>
+        <td>+10~12 分<br>难度：中高</td>
+        <td>按母题模型拆解“联立→韦达→定值代换”与“导数零点分类讨论”，主攻第 18、19 题前两问拿满 20–24 分。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="sec-title">7.2 课型推荐与组合逻辑（四象限匹配）</h3>
+  <div class="quad-grid">
+    <div class="quad hit">
+      <h4>📌 补短板（核心命中 · 一对一优先）</h4>
+      <p>立体几何、圆锥曲线、导数三大高权重板块存在明确短板，需一对一按其蓝色逻辑习惯逐模块拆解模板，精准补齐 18 分缺口。</p>
+    </div>
+    <div class="quad hit">
+      <h4>📌 做冲刺（高三命中 · 模考复盘）</h4>
+      <p>正处高三冲刺阶段，需搭配高频真题/模考限时演练与考后逐题复盘，建立“超 5 分钟即跳过”的考场节奏控制力。</p>
+    </div>
+    <div class="quad">
+      <h4>📌 提效率（辅助适配 · 专题串讲）</h4>
+      <p>基础盘扎实（112 分），可在中档题型（多选策略、数列/概率）穿插方法提速训练，压缩基础题耗时。</p>
+    </div>
+    <div class="quad">
+      <h4>📌 抓管理（轻量配合 · 周错题验收）</h4>
+      <p>自律性本身较好（4.5 分），无需强压盯管，仅需机构每周固定抽查一次错题重做闭环即可固化习惯。</p>
+    </div>
+  </div>
+
+  <h3 class="sec-title">7.3 基于 18 分差距与高三毕业班的课程推荐</h3>
+  <div class="info-box ib-green">
+    <strong>推荐组合（差距 15–25 分档 · 高三毕业班口径）：「补短板 + 专题强化」一对一为主，每周 2 节（每次 2 小时）+ 每周 1 次 120 分钟限时模考复盘。</strong><br>
+    前 3 周集中打穿立体几何与选填提速（快速建立涨分正反馈）；第 4–8 周专攻圆锥曲线“设而不求”计算关与导数零点/恒成立前两问；考前 1 个月切入全真套卷节奏与舍得策略冲刺。
+  </div>
+
+  <h3 class="sec-title">7.4 行为修正方案</h3>
+  <table>
+    <thead>
+      <tr><th style="width:15%;">待修正项</th><th style="width:28%;">具体动作</th><th style="width:12%;">频率</th><th style="width:20%;">预期效果</th><th>三方分工</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><strong>错题整理闭环</strong></td>
+        <td>只收中档失分题与压轴前两问，记录“卡壳第一步 + 正确切入点”，不抄题干，周末遮住答案重算。</td>
+        <td>每周 1 次<br>（周日 40 分钟）</td>
+        <td>同类计算与思路错误率下降 70%。</td>
+        <td>学生重做；家长提醒时间；机构老师抽查变式复测。</td>
+      </tr>
+      <tr>
+        <td><strong>选填限时提速</strong></td>
+        <td>前 11 道选填（单选 1–7 + 多选 9–10 + 填空 12–13）卡表 35 分钟完成，多选题不确定绝不蒙第 3 项。</td>
+        <td>每周 4 次<br>（每次 15–35 分）</td>
+        <td>为后面 5 道大题多留出 15 分钟黄金时间。</td>
+        <td>学生卡表自测；家长协助计时；机构提供梯度题包。</td>
+      </tr>
+      <tr>
+        <td><strong>课堂即时清疑</strong></td>
+        <td>把“课后请教”提前，每讲完一道压轴例题后 30 秒内必须开口复述关键第一步，有卡点当场叫停。</td>
+        <td>每节课</td>
+        <td>消除知识理解滞后，提升单节课吸收率。</td>
+        <td>学生主动停顿发问；机构老师课中设固定检查点。</td>
+      </tr>
+      <tr>
+        <td><strong>考场舍得策略</strong></td>
+        <td>执行“单选第 8 题 / 填空第 14 题超 5 分钟即标记跳过”铁律，考末留 10 分钟复查前 15 题符号与计算。</td>
+        <td>每周 1–2 套模考</td>
+        <td>稳定止漏 5–8 分，避免因死磕丢掉大题基础问。</td>
+        <td>学生严格执行；机构批改卷面时间分配曲线。</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h3 class="sec-title">7.5 家长 · 学生 · 机构三方配合方案</h3>
+  <div class="tri-grid">
+    <div class="tri-card">
+      <h4>👨‍👩‍👧 家长配合（环境与节奏）</h4>
+      <ul>
+        <li>保障高三晚间与周末安静有序的学习环境（契合其 4.5 分环境偏好）。</li>
+        <li>不催促熬夜刷偏题怪题，协助监督每周日 40 分钟错题重刷落地。</li>
+        <li>模考后多肯定“耗时缩短、立体几何拿满”等过程进步，不施压单次波动。</li>
+      </ul>
+    </div>
+    <div class="tri-card">
+      <h4>🧑‍🎓 学生执行（动作与习惯）</h4>
+      <ul>
+        <li>严格执行每日 15 分钟选填限时练与周日错题遮答案重做。</li>
+        <li>课中遇到导数/椭圆转化卡点当场提问，不把疑问攒到课后。</li>
+        <li>建立个人“压轴题第一、二问得分清单”，考场严格执行 5 分钟跳过线。</li>
+      </ul>
+    </div>
+    <div class="tri-card">
+      <h4>🏫 机构输出（方法与验收）</h4>
+      <ul>
+        <li>提供框架化专题讲义（立体几何建系、椭圆联立 5 步法、导数零点模板）。</li>
+        <li>每周对上周错题出 2–3 道同源变式题做限时复测，验证真掌握。</li>
+        <li>每 2 周输出一次模考时间分配与分项得分率追踪表，动态微调冲刺重点。</li>
+      </ul>
+    </div>
+  </div>
+
+  <h3 class="sec-title">7.6 预期效果（按方案执行 3 个月）</h3>
+  <div class="info-box ib-purple">
+    <div style="margin-bottom:6px;"><strong>🔵 高中数学：110 → 128+</strong>（第 1 个月立体几何满分 + 选填止漏冲上 118–120；第 2 个月突破圆锥曲线与导数前两问站稳 124–126；第 3 个月套卷节奏成型，稳定冲击 128–132 分区间）。</div>
+    <div><strong>🏆 信心建立：</strong>成绩突破平台期 → 解题确定感与考场掌控感增强 → 形成“方法提效 → 分数上涨 → 主动复盘”的良性循环。</div>
+  </div>
+
+  <div class="doc-footer">本报告严格依据原版 7 模块诊断体系生成 · 仅供教学诊断与个性化提分规划使用</div>
+</div>
+
+</body>
+</html>

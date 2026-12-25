@@ -1,0 +1,185 @@
+.student-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-top: 1px solid var(--color-border-subtle);
+}
+
+.directory-card {
+  container-type: inline-size;
+}
+
+.directory-toolbar {
+  display: grid;
+  grid-template-columns: minmax(230px, 2.5fr) 1.35fr 0.9fr 0.9fr 1.2fr 1.65fr auto;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-3) var(--space-4);
+  border-bottom: 1px solid var(--color-border-subtle);
+  font-size: var(--font-size-aux);
+}
+
+.directory-toolbar .form-select {
+  min-width: 0;
+  padding-inline: var(--space-2);
+  border-color: var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text-secondary);
+  cursor: pointer;
+}
+
+.directory-toolbar .form-select:has(option:checked:not([value=""])) {
+  color: var(--color-primary);
+  border-color: var(--color-primary-border);
+  background-color: var(--color-primary-soft);
+}
+
+.reset-filters {
+  justify-self: end;
+}
+
+.search-field {
+  position: relative;
+  min-width: 0;
+}
+
+.search-field__icon {
+  position: absolute;
+  left: var(--space-3);
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-text-subtle);
+  pointer-events: none;
+}
+
+.search-field__input {
+  padding-left: calc(var(--space-3) + 22px);
+  padding-right: var(--space-8);
+}
+
+.search-field__clear {
+  position: absolute;
+  right: var(--space-2);
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  border: none;
+  border-radius: var(--radius-xs);
+  background: transparent;
+  color: var(--color-text-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.search-field__clear:hover {
+  background-color: var(--color-surface-muted);
+  color: var(--color-text-primary);
+}
+
+.data-table {
+  table-layout: fixed;
+}
+
+.data-table .grade { width: 9%; }
+.data-table .school { width: 22%; }
+.data-table .col-action {
+  width: 120px;
+  text-align: right;
+}
+
+.data-table tbody tr { cursor: pointer; }
+
+.data-table td,
+.link-btn,
+.mobile-student-card > :is(span, strong) {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.link-btn,
+.view-profile {
+  border: none;
+  padding: 0;
+  background: transparent;
+  color: var(--color-primary);
+}
+
+.link-btn {
+  max-width: 100%;
+  vertical-align: middle;
+  font-weight: var(--font-weight-semibold);
+}
+
+.view-profile {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  font-size: var(--font-size-aux);
+}
+
+.link-btn:hover,
+.view-profile:hover {
+  text-decoration: underline;
+}
+
+.mobile-student-list {
+  display: none;
+}
+
+@container (max-width: 900px) {
+  .directory-toolbar {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .search-field { grid-column: span 2; }
+}
+
+@container (max-width: 720px) {
+  .directory-toolbar {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: var(--space-3);
+  }
+  .search-field {
+    grid-column: 1 / -1;
+  }
+}
+
+@container (max-width: 480px) {
+  .directory-toolbar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 1080px) {
+  .data-table :is(th, td) { padding-inline: var(--space-2); }
+  .data-table .col-action { width: 96px; }
+}
+
+@container (max-width: 840px) {
+  .desktop-table { display: none; }
+  .mobile-student-list {
+    display: flex;
+    flex-direction: column;
+  }
+  .mobile-student-card {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    justify-items: start;
+    gap: var(--space-1) var(--space-2);
+    padding: var(--space-3) var(--space-4);
+    border: none;
+    border-bottom: 1px solid var(--color-border-subtle);
+    background: transparent;
+    text-align: left;
+  }
+  .mobile-student-card > :is(span, strong) { max-width: 100%; }
+  .mobile-student-card > :nth-child(even) { justify-self: end; }
+  .mobile-student-card strong { color: var(--color-primary); }
+  .mobile-student-card:last-child { border-bottom: none; }
+  .mobile-student-card:hover { background: var(--color-surface-hover); }
+}

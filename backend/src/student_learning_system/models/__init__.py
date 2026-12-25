@@ -1,0 +1,110 @@
+"""Domain-separated ORM models."""
+
+from student_learning_system.models.assessment import (
+    Assessment,
+    BaselineSnapshot,
+    Consultation,
+    DiagnosticReport,
+    EnrollmentReport,
+)
+from student_learning_system.models.base import LONG_TEXT, Base, normalized_phone
+from student_learning_system.models.coach import AICoachCase, AICoachSession
+from student_learning_system.models.exam import (
+    Exam,
+    ExamAlignmentReport,
+    ExamAlignmentUpload,
+    ExamPaper,
+    ExamSubmission,
+    KnowledgeHistory,
+    KnowledgePoint,
+    PaperAnalysisReport,
+    PaperComparison,
+    Remediation,
+    ReminderRule,
+    ReviewEvidence,
+)
+from student_learning_system.models.feedback import Feedback
+from student_learning_system.models.llm_log import LLMCallLog, SchemaRevision, SeedState
+from student_learning_system.models.meeting import (
+    Meeting,
+    MonthlyReport,
+    ParentMeetingReport,
+    Promise,
+)
+from student_learning_system.models.renewal import (
+    LessonAttendance,
+    RenewalRecord,
+    RenewalReport,
+    StudentPackage,
+)
+from student_learning_system.models.student import (
+    ClosureHistory,
+    EnrollmentPhone,
+    IdempotencyKey,
+    Student,
+    StudentAISummary,
+    StudentClosure,
+    StudentEvent,
+    TeacherHandover,
+)
+from student_learning_system.models.study_plan import (
+    LearningPlan,
+    TeachingPlan,
+    TeachingPlanAdjustment,
+    TeachingPlanGroup,
+    TeachingPlanItem,
+    TeachingPlanSource,
+    TeachingPlanSummaryLink,
+)
+
+__all__ = [
+    "Base",
+    "LONG_TEXT",
+    "normalized_phone",
+    "Feedback",
+    "Student",
+    "StudentEvent",
+    "StudentAISummary",
+    "EnrollmentPhone",
+    "TeacherHandover",
+    "StudentClosure",
+    "ClosureHistory",
+    "IdempotencyKey",
+    "Assessment",
+    "BaselineSnapshot",
+    "DiagnosticReport",
+    "EnrollmentReport",
+    "Consultation",
+    "LearningPlan",
+    "TeachingPlanSource",
+    "TeachingPlanGroup",
+    "TeachingPlan",
+    "TeachingPlanItem",
+    "TeachingPlanAdjustment",
+    "TeachingPlanSummaryLink",
+    "KnowledgePoint",
+    "KnowledgeHistory",
+    "Exam",
+    "ExamPaper",
+    "Remediation",
+    "ReviewEvidence",
+    "ReminderRule",
+    "ExamSubmission",
+    "PaperAnalysisReport",
+    "PaperComparison",
+    "ExamAlignmentReport",
+    "ExamAlignmentUpload",
+    "Meeting",
+    "ParentMeetingReport",
+    "Promise",
+    "MonthlyReport",
+    "StudentPackage",
+    "LessonAttendance",
+    "RenewalReport",
+    "RenewalRecord",
+    "AICoachSession",
+    "AICoachCase",
+    "LLMCallLog",
+    "SchemaRevision",
+    "SeedState",
+]

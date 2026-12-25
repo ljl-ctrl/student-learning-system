@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{{ r.report_title }}</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --orange-dark: #c2410c; --orange-main: #ea580c; --orange-bright: #f97316;
+    --orange-soft: #fff7ed; --orange-border: #fed7aa;
+    --ink: #0f172a; --ink-2: #334155; --muted: #64748b; --line: #e2e8f0;
+    --ok: #059669; --ok-soft: #ecfdf5; --ok-dark: #065f46;
+    --jt: #4f46e5; --jt-soft: #eef2ff; --jt-dark: #3730a3;
+    --nt: #0284c7; --nt-soft: #f0f9ff; --nt-dark: #075985;
+    --warn: #d97706; --warn-soft: #fffbeb; --warn-dark: #92400e;
+  }
+  html, body { margin: 0; padding: 0; background: #efeae2; color: var(--ink);
+    font: 13px/1.6 "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Segoe UI", sans-serif;
+    -webkit-font-smoothing: antialiased; overflow-wrap: anywhere; }
+  .sheet { max-width: 860px; margin: 20px auto 40px; background: white; padding: 30px 32px 26px;
+    border: 1px solid #e6dfd5; border-radius: 14px; box-shadow: 0 10px 34px rgba(15,23,42,.08); }
+  .doc-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px;
+    padding-bottom: 13px; border-bottom: 3px solid var(--orange-dark); }
+  .eyebrow { margin-bottom: 4px; color: var(--orange-dark); font-size: 11px; font-weight: 700; letter-spacing: .06em; }
+  h1 { font-size: 24px; line-height: 1.28; margin: 0 0 6px; font-weight: 800; }
+  .doc-sub { color: var(--muted); font-size: 11.5px; }
+  .doc-badges { max-width: 35%; display: grid; gap: 5px; text-align: right; }
+  .student-pill, .meta-pill { border: 1px solid var(--line); background: #f8fafc; color: var(--ink-2);
+    border-radius: 7px; padding: 4px 9px; font-size: 11px; }
+  .student-pill { background: var(--orange-soft); color: var(--orange-dark); border-color: var(--orange-border); font-weight: 700; }
+  .parent-lead, .closing-box { margin-top: 14px; padding: 11px 14px; border: 1px solid var(--orange-border);
+    border-left: 4px solid var(--orange-bright); border-radius: 10px; background: var(--orange-soft); color: #431407; white-space: pre-wrap; }
+  .kpi-grid, .three-col, .two-col { display: grid; gap: 10px; align-items: start; }
+  .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: 14px; align-items: stretch; }
+  .three-col { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .two-col { grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); }
+  .kpi { border: 1px solid var(--line); border-radius: 11px; padding: 11px 12px; background: var(--orange-soft); }
+  .kpi-score { color: var(--orange-dark); border-color: var(--orange-border); }
+  .reviewed { --accent: var(--ok); --tint: var(--ok-soft); --dark: var(--ok-dark); --edge: #a7f3d0; }
+  .just_taught { --accent: var(--jt); --tint: var(--jt-soft); --dark: var(--jt-dark); --edge: #c7d2fe; }
+  .not_taught { --accent: var(--nt); --tint: var(--nt-soft); --dark: var(--nt-dark); --edge: #bae6fd; }
+  .reviewed_lost { --accent: var(--warn); --tint: var(--warn-soft); --dark: var(--warn-dark); --edge: #fde68a; }
+  .kpi:not(.kpi-score) { background: var(--tint, #f8fafc); color: var(--dark, var(--ink)); border-color: var(--edge, var(--line)); }
+  .kpi-lbl, .small-label { color: var(--muted); font-size: 11px; font-weight: 700; }
+  .kpi-num { font-size: 23px; line-height: 1.35; font-weight: 800; letter-spacing: -.025em; }
+  .kpi-sub { color: var(--ink-2); font-size: 10.8px; line-height: 1.5; }
+  .meta-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  .sec-head { margin: 22px 0 10px; padding-bottom: 6px; border-bottom: 1px dashed var(--line); }
+  h2 { margin: 0; padding-left: 9px; border-left: 4px solid var(--orange-bright); color: var(--orange-dark); font-size: 16px; line-height: 1.35; }
+  h3, h4 { margin: 0 0 6px; font-size: 13px; line-height: 1.45; }
+  .panel, .reason-card, .align-card, .factor-card, .roadmap-card, .raw-summary-box { min-width: 0;
+    border: 1px solid var(--line); border-radius: 11px; padding: 12px 13px; background: #fdfcfb; }
+  .panel h3 { color: var(--ink); font-size: 12.8px; }
+  .svg-full { width: 100%; height: auto; display: block; overflow: visible; }
+  .track-legend { display: grid; gap: 3px; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 7px; }
+  .legend-entry { display: flex; align-items: baseline; gap: 4px; font-size: 10px; color: var(--ink-2); }
+  .legend-dot { display: inline-block; width: 8px; height: 8px; flex: 0 0 8px; border-radius: 2px; border: 1px solid rgba(15,23,42,.12); }
+  .legend-value { color: var(--ink); font-weight: 700; }
+  .donut-wrap { display: grid; grid-template-columns: minmax(70px, 32%) 1fr; align-items: center; gap: 10px;
+    margin-top: 12px; padding-top: 10px; border-top: 1px dashed var(--line); }
+  .donut-wrap h3 { grid-column: 1 / -1; margin: 0; }
+  .donut-svg { display: block; width: 100%; height: auto; }
+  .legend-list { display: grid; gap: 5px; }
+  .legend-item { padding: 5px 7px; border-radius: 6px; border: 1px solid var(--line); background: white; font-size: 10.5px; }
+  .legend-item .legend-value { display: block; margin-left: 12px; }
+  .diff-box { margin-top: 9px; padding-top: 9px; border-top: 1px dashed var(--line); }
+  .difficulty-legend { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px; }
+  .difficulty-legend .legend-value { display: block; }
+  .footnote { font-size: 10.5px; color: var(--muted); margin: 7px 0 0; }
+  .reason-card { border-top: 3px solid var(--accent, var(--orange-main)); background: var(--tint, #fdfcfb); }
+  .reason-card .stat { color: var(--dark, var(--orange-dark)); font-size: 12px; font-weight: 700; margin-bottom: 5px; }
+  p { margin: 0; white-space: pre-wrap; }
+  .reason-card p, .align-card p, .factor-card p, .roadmap-card p { color: var(--ink-2); font-size: 11.8px; }
+  blockquote { margin: 7px 0 0; padding: 6px 8px; background: #fff; border-left: 3px solid var(--accent, var(--orange-main));
+    border-radius: 5px; color: var(--dark, var(--ink-2)); font-size: 11px; white-space: pre-wrap; }
+  .align-card { border-left: 4px solid var(--accent, var(--orange-main)); margin-bottom: 10px; }
+  .align-top { display: flex; justify-content: space-between; flex-wrap: wrap; align-items: baseline; gap: 6px;
+    border-bottom: 1px dashed var(--line); padding-bottom: 7px; margin-bottom: 8px; }
+  .align-top h3 { margin: 0; }
+  .date-pill, .badge, .qchip { display: inline-block; border: 1px solid var(--edge, var(--line)); background: var(--tint, #f8fafc);
+    color: var(--dark, var(--ink-2)); font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 5px; }
+  .align-score { font-weight: 700; color: var(--dark, var(--ink-2)); font-size: 11.5px; }
+  .homework { margin-top: 7px; background: #f8fafc; padding: 5px 8px; border-radius: 6px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 7px; }
+  .raw-summary-box { background: #faf9f6; margin-top: 12px; }
+  .raw-head { border-bottom: 1px dashed #cbd5e1; padding-bottom: 7px; margin-bottom: 8px; }
+  .raw-text { white-space: pre-wrap; color: var(--ink-2); font-size: 11.8px; line-height: 1.75; }
+  .hl-ok, .hl-jt, .hl-nt, .hl-hw { border-radius: 2px; padding: 1px 0; }
+  .hl-ok { background: #d1fae5; color: var(--ok-dark); }
+  .hl-jt { background: #e0e7ff; color: var(--jt-dark); }
+  .hl-nt { background: #e0f2fe; color: var(--nt-dark); }
+  .hl-hw { background: #fef3c7; color: var(--warn-dark); }
+  .hl-legend { display: flex; flex-wrap: wrap; gap: 6px 12px; font-size: 10.5px; color: var(--muted);
+    margin-top: 8px; padding-top: 7px; border-top: 1px dashed #cbd5e1; }
+  .factor-card { margin-top: 10px; }
+  .factor-card h3 { color: var(--orange-dark); }
+  table { border-collapse: collapse; width: 100%; table-layout: fixed; font-size: 11px; color: var(--ink-2); }
+  th, td { border: 1px solid var(--line); text-align: left; padding: 6px 5px; vertical-align: top; overflow-wrap: anywhere; }
+  th { background: var(--orange-soft); color: var(--orange-dark); font-weight: 700; }
+  td { background: #fff; }
+  tr:nth-child(even) td { background: #fdfcfb; }
+  tr.reviewed_lost td, tr.not_taught td, tr.just_taught td { background: var(--tint); }
+  .c-no, .c-score { text-align: center; font-weight: 700; }
+  .sub { font-size: 10px; color: var(--muted); }
+  .chapter-tag { font-weight: 700; color: var(--ink); display: block; }
+  .roadmap-card { border-top: 3px solid var(--orange-main); }
+  .step-label { font-size: 10.8px; font-weight: 700; color: var(--orange-dark); margin-bottom: 4px; }
+  .gain { color: var(--orange-dark); background: var(--orange-soft); padding: 5px 7px; border-radius: 5px; margin: 7px 0; font-weight: 700; font-size: 11px; }
+  {% if staff %}
+  .staff-box { margin-top: 14px; border: 2px dashed #f59e0b; background: var(--warn-soft); color: var(--warn-dark); border-radius: 10px; padding: 11px 14px; break-inside: avoid; page-break-inside: avoid; }
+  .staff-box ul { margin: 5px 0 8px; padding-left: 20px; }
+  {% endif %}
+  .doc-footer { margin-top: 16px; padding-top: 8px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap;
+    gap: 4px 12px; justify-content: space-between; color: var(--muted); font-size: 10px; }
+  .doc-header, .kpi, .reason-card, .align-card, .raw-summary-box, .factor-card,
+  .roadmap-card, .doc-footer, tr { break-inside: avoid; page-break-inside: avoid; }
+  .sec-head, h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+  @page { size: A4; margin: 11mm 10mm; }
+  @media print {
+    *, *::before, *::after { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    html, body { background: white; font-size: 10.5px; line-height: 1.48; }
+    .sheet { max-width: none; margin: 0; padding: 0; border: 0; border-radius: 0; box-shadow: none; }
+    .doc-header { padding-bottom: 9px; border-bottom-width: 2px; }
+    .parent-lead, .closing-box { margin-top: 9px; padding: 8px 11px; font-size: 10.5px; line-height: 1.5; }
+    .kpi-grid { margin-top: 9px; gap: 7px; }
+    .kpi { padding: 8px 9px; }
+    .two-col { display: grid; grid-template-columns: minmax(0, 1.08fr) minmax(0, 1fr); gap: 8px; align-items: stretch; }
+    .two-col > .panel { break-inside: avoid; page-break-inside: avoid; margin-bottom: 0; }
+    .three-col { align-items: stretch; gap: 7px; }
+    .panel { break-inside: avoid; page-break-inside: avoid; }
+    .track-legend { gap: 2px 6px; margin-top: 5px; }
+    .legend-entry { font-size: 8.8px; }
+    .donut-wrap { margin-top: 8px; padding-top: 7px; grid-template-columns: 78px 1fr; gap: 8px; }
+    .legend-item { padding: 3.5px 6px; font-size: 9px; }
+    .diff-box { margin-top: 6px; padding-top: 6px; }
+    h1 { font-size: 19px; }
+    .kpi-num { font-size: 18px; }
+    .sec-head { margin: 12px 0 7px; padding-bottom: 4px; }
+    h2 { font-size: 13.5px; }
+    .panel, .reason-card, .align-card, .raw-summary-box, .factor-card, .roadmap-card { padding: 8px 9px; }
+    .align-card { margin-bottom: 6px; }
+    .align-top { padding-bottom: 4px; margin-bottom: 5px; }
+    .raw-summary-box { margin-top: 6px; padding: 7px 9px; }
+    .raw-head { padding-bottom: 4px; margin-bottom: 5px; }
+    .raw-text { font-size: 8.9px; line-height: 1.42; }
+    .hl-legend { margin-top: 5px; padding-top: 4px; font-size: 8.5px; }
+    .reason-card p, .align-card p, .factor-card p, .roadmap-card p { font-size: 9.5px; line-height: 1.38; }
+    blockquote { margin: 4px 0 0; padding: 4px 7px; font-size: 9.1px; }
+    table { font-size: 8.7px; }
+    th, td { padding: 2.6px 4px; line-height: 1.32; }
+    .c-les { white-space: nowrap; }
+    .roadmap-card { padding: 7px 8px; }
+    .gain { padding: 3px 6px; margin: 4px 0; font-size: 9.5px; }
+    .closing-box { margin-top: 7px; padding: 6px 10px; font-size: 9.6px; line-height: 1.42; }
+    .doc-footer { margin-top: 7px; padding-top: 5px; font-size: 8.5px; }
+    thead { display: table-header-group; }
+    tbody { display: table-row-group; }
+  }
+  @media screen and (max-width: 600px) {
+    .sheet { margin: 0; border-radius: 0; padding: 16px 12px; }
+    h1 { font-size: 20px; }
+    .doc-header { flex-direction: column; }
+    .doc-badges { max-width: none; text-align: left; }
+    .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .two-col, .three-col { grid-template-columns: minmax(0, 1fr); }
+    table { font-size: 10px; }
+    th, td { padding: 3px; }
+  }
+math { font-family: "Cambria Math", "STIX Two Math", math; font-size: 1em; }
+</style>
+</head>
+<body>
+<main class="sheet">
+  <header class="doc-header">
+    <div>
+      <div class="eyebrow">学情分析系统 · 考情解读报告</div>
+      <h1>{{ r.report_title }}</h1>
+      <div class="doc-sub">{{ r.exam_title }}{% if r.exam_date %} · 考试日期 {{ r.exam_date }}{% endif %}</div>
+      {% if r.lesson_date_range %}<div class="doc-sub">对照课堂小结记录 {{ r.lesson_date_range }}</div>{% endif %}
+    </div>
+    <div class="doc-badges">
+      <div class="student-pill">学员 {{ r.student_name }}（{{ r.grade }}{{ r.subject }}）</div>
+      <div class="meta-pill">{{ r.teacher_name }} · 已对接 {{ r.lesson_count }} 次课堂小结</div>
+    </div>
+  </header>
+  {% if r.parent_lead %}
+  <div class="parent-lead"><strong>给家长的一句先看结论：</strong>{{ r.parent_lead|math }}</div>
+  {% endif %}
+  <section class="kpi-grid" aria-label="考试概览">
+    <div class="kpi kpi-score">
+      <div class="kpi-lbl">{% if s.got_score is not none and s.got_score is defined %}本次卷面总分{% else %}本次试卷满分{% endif %}</div>
+      <div class="kpi-num">{% if s.got_score is not none and s.got_score is defined %}{{ s.got_score | num }}/ {% endif %}{{ s.total_score | num }} 分</div>
+      <div class="kpi-sub">全卷 {{ r.questions | length }} 题{% if not scored %} · 错题记录模式{% endif %}</div>
+    </div>
+    {% for stage in stages %}
+    <div class="kpi {{ stage.key }}">
+      <div class="kpi-lbl">{{ stage.card_label }}</div>
+      <div class="kpi-num">{{ stage.metric }}</div>
+      <div class="kpi-sub">{{ stage.detail }}</div>
+    </div>
+    {% endfor %}
+  </section>
+  {% if not scored %}
+  <p class="footnote">以已记录的错题题量与各题卷面分值核对课程进度，逐题实得分尚未录入。</p>
+  {% endif %}
+
+  <div class="sec-head"><h2>1. 全卷进度与考试表现</h2></div>
+  <div class="two-col">
+    <section class="panel">
+      <h3>进度覆盖与{{ '实考表现' if scored else '错题分布' }}双轨全景</h3>
+      <svg class="svg-full" viewBox="0 0 440 112" role="img" aria-label="进度覆盖与{{ performance_title }}">
+        <text x="0" y="12" font-size="12" font-weight="700" fill="#334155">试卷分值按授课进度划分</text>
+        <rect x="0" y="20" width="440" height="24" fill="#f1f5f9" rx="4"/>
+        {% for seg in coverage if seg.width > 0 %}
+        <rect x="{{ seg.x }}" y="20" width="{{ seg.width }}" height="24" fill="{{ seg.color }}"/>
+        {% if seg.width >= 55 %}<text x="{{ seg.x + seg.width / 2 }}" y="36" text-anchor="middle" fill="white" font-size="12" font-weight="700">{{ seg.value | num }} 分</text>{% endif %}
+        {% endfor %}
+        {% if scored %}
+        {% for seg in coverage[1:] %}<line x1="{{ seg.x }}" x2="{{ seg.x }}" y1="44" y2="51" stroke="#94a3b8" stroke-dasharray="2 2"/>{% endfor %}
+        {% endif %}
+        <text x="0" y="68" font-size="12" font-weight="700" fill="#334155">{{ performance_title }}</text>
+        <rect x="0" y="76" width="440" height="25" fill="#f1f5f9" rx="4"/>
+        {% for seg in performance if seg.width > 0 %}
+        <rect x="{{ seg.x }}" y="76" width="{{ seg.width }}" height="25" fill="{{ seg.color }}"/>
+        {% if scored and seg.width >= 48 %}<text x="{{ seg.x + seg.width / 2 }}" y="92" text-anchor="middle" fill="white" font-size="10.5" font-weight="700">{{ seg.value | num }} 分</text>{% endif %}
+        {% endfor %}
+      </svg>
+      <div class="track-legend">
+        {% for seg in coverage + performance %}
+        <div class="legend-entry"><span class="legend-dot" style="background:{{ seg.color }}"></span><span>{{ seg.label }}<br><span class="legend-value">{{ seg.value | num }} {{ seg.unit }}{% if not scored %} · {{ seg.rate | pct }}{% endif %}</span></span></div>
+        {% endfor %}
+      </div>
+      <div class="donut-wrap">
+        <h3>{{ donut_title }}</h3>
+        <svg class="donut-svg" viewBox="0 0 152 152" role="img" aria-label="{{ donut_title }}">
+          <circle cx="76" cy="76" r="54" fill="none" stroke="#f1f5f9" stroke-width="20"/>
+          {% for arc in donut if arc.width > 0 %}
+          <circle cx="76" cy="76" r="54" fill="none" stroke="{{ arc.color }}" stroke-width="20" stroke-dasharray="{{ arc.dasharray }}" stroke-dashoffset="{{ arc.dashoffset }}" transform="rotate(-90 76 76)"/>
+          {% endfor %}
+          <text x="76" y="72" text-anchor="middle" font-size="24" font-weight="800" fill="#0f172a">{{ donut_total | num }}<tspan font-size="12"> {{ unit }}</tspan></text>
+          <text x="76" y="92" text-anchor="middle" font-size="12" fill="#64748b">{{ '失分合计' if scored else '错题合计' }}</text>
+        </svg>
+        <div class="legend-list">
+          {% for seg in donut %}
+          <div class="legend-item"><span class="legend-dot" style="background:{{ seg.color }}"></span> {{ seg.label }}<span class="legend-value">{{ seg.value | num }} {{ unit }} · {{ seg.rate | pct }}</span></div>
+          {% endfor %}
+        </div>
+      </div>
+    </section>
+    <section class="panel">
+      <h3>各章节{{ '得分率' if scored else '错题题量占比' }}与授课阶段</h3>
+      <svg class="svg-full" viewBox="0 0 360 {{ chapter_chart.height }}" role="img" aria-label="各章节与授课阶段对照">
+        {% for row in chapter_chart.rows %}
+        {% for name in row.names %}<text x="{{ name.x }}" y="{{ name.y }}" font-size="10" font-weight="700" fill="#0f172a">{{ name.text }}</text>{% endfor %}
+        <text x="{{ row.x }}" y="{{ row.stage_y }}" font-size="9" fill="{{ row.color }}" font-weight="700">{{ row.stage_label }}</text>
+        <text x="{{ row.x + row.column_width }}" y="{{ row.stage_y }}" text-anchor="end" font-size="9" font-weight="700" fill="#334155">{{ row.metric }}</text>
+        <rect x="{{ row.x }}" y="{{ row.bar_y }}" width="{{ row.column_width }}" height="9" rx="3" fill="#f1f5f9"/>
+        <rect x="{{ row.x }}" y="{{ row.bar_y }}" width="{{ row.width }}" height="9" rx="3" fill="{{ row.color }}"/>
+        {% for hint in row.hints %}<text x="{{ hint.x }}" y="{{ hint.y }}" font-size="8" fill="#64748b">{{ hint.text }}</text>{% endfor %}
+        {% else %}<text x="0" y="20" font-size="12" fill="#64748b">暂无章节对照记录</text>{% endfor %}
+      </svg>
+      <div class="diff-box">
+        <h3>全卷难度梯度分布</h3>
+        <svg class="svg-full" viewBox="0 0 360 20" role="img" aria-label="全卷难度比例">
+          <rect x="0" y="1" width="360" height="18" rx="3" fill="#f1f5f9"/>
+          {% for seg in difficulty if seg.width > 0 %}
+          <rect x="{{ seg.x }}" y="1" width="{{ seg.width }}" height="18" fill="{{ seg.color }}"/>
+          {% endfor %}
+        </svg>
+        <div class="difficulty-legend">
+          {% for seg in difficulty %}<div class="legend-entry"><span class="legend-dot" style="background:{{ seg.color }}"></span><span>{{ seg.label }}<span class="legend-value">{{ seg.value | num }} 分 · {{ seg.rate | pct }}</span></span></div>{% endfor %}
+        </div>
+      </div>
+    </section>
+  </div>
+
+  {% if r.takeaways %}
+  <div class="three-col" style="margin-top:10px">
+    {% for card in r.takeaways %}
+    <article class="reason-card {{ card.stage_group }}">
+      <h3>{{ card.title|math }}</h3>
+      <div class="stat">{{ card.stat_label }}</div>
+      <p>{{ card.body|math }}</p>
+      {% if card.quote_text %}<blockquote>{{ card.quote_label }}{% if card.quote_label %} · {% endif %}{{ card.quote_text|math }}</blockquote>{% endif %}
+    </article>
+    {% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="sec-head"><h2>2. 逐阶段对应课堂小结</h2></div>
+  {% for card in r.alignment_cards %}
+  <article class="align-card {{ card.stage_group }}">
+    <div class="align-top"><h3><span class="date-pill">{{ card.date_label }}</span> {{ card.title|math }}</h3><span class="align-score">{{ card.score_label }}</span></div>
+    <p>{{ card.summary|math }}</p>
+    {% if card.homework_note %}<p class="homework"><strong>课后练习</strong> · {{ card.homework_note|math }}</p>{% endif %}
+    {% if card.evidence_quote %}<blockquote>{{ card.evidence_quote|math }}</blockquote>{% endif %}
+    {% if card.question_chips %}<div class="chips">{% for chip in card.question_chips %}<span class="qchip {{ stage_map.get(chip.stage, (card.stage_group, ''))[0] }}">{% if chip.label or chip.text %}{{ chip.label or chip.text }}{% else %}Q{{ chip.q_no }}{% endif %}{% if chip.note %} · {{ chip.note|math }}{% endif %}</span>{% endfor %}</div>{% endif %}
+    {% if card.footnote %}<p class="footnote">{{ card.footnote|math }}</p>{% endif %}
+  </article>
+  {% else %}<p class="footnote">暂无课堂阶段对照卡片。</p>{% endfor %}
+
+  {% if r.highlighted_lesson %}
+  <article class="raw-summary-box">
+    <div class="raw-head"><h3>📎 课堂小结原文留痕</h3><div class="doc-sub">{{ r.highlighted_lesson.lesson_date }} · {{ r.highlighted_lesson.subject }}{% if r.highlighted_lesson.topic %} · {{ r.highlighted_lesson.topic }}{% endif %}</div></div>
+    <div class="raw-text">{{ highlighted_text }}</div>
+    <div class="hl-legend"><span class="hl-ok">已讲评巩固</span><span class="hl-jt">刚开新课</span><span class="hl-nt">后续模块</span><span class="hl-hw">课后练习</span></div>
+  </article>
+  {% endif %}
+  {% if r.other_factors %}
+  <div class="three-col">
+    {% for factor in r.other_factors %}<article class="factor-card"><h3>{{ factor.title|math }}</h3><p>{{ factor.description|math }}</p></article>{% endfor %}
+  </div>
+  {% endif %}
+
+  <div class="sec-head"><h2>3. 全卷 {{ r.questions | length }} 题逐题核验明细</h2></div>
+  <table class="audit-table">
+    <colgroup><col style="width:5.5%"><col style="width:11.5%"><col style="width:24.5%"><col style="width:11.5%"><col style="width:17.5%"><col style="width:13.5%"><col style="width:16%"></colgroup>
+    <thead><tr><th>题号</th><th>题型/分值</th><th>章节与知识点</th><th>{{ '实得/满分' if scored else '错题记录' }}</th><th>进度对接状态</th><th>对应课次</th><th>简要说明</th></tr></thead>
+    <tbody>
+      {% for q in r.questions %}
+      {% set stage_key, stage_label = stage_map.get(q.stage, ('', '待核对')) %}
+      {% if not scored and stage_key == 'reviewed_lost' %}{% set stage_label = '已讲评 · 错题待复核' %}{% endif %}
+      <tr class="{{ stage_key }}">
+        <td class="c-no">{{ q.q_no }}</td><td>{{ q.question_type }}<div class="sub">{{ q.max_score | num }} 分 · {{ q.difficulty }}</div></td>
+        <td><span class="chapter-tag">{{ q.chapter }}</span>{{ q.kp_name|math }}</td>
+        <td class="c-score">{% if scored %}{{ q.got_score | num }}/{{ q.max_score | num }}{% if q.lost_score is defined and q.lost_score is not none %}<div class="sub">{{ ('失 ' ~ (q.lost_score | num) ~ ' 分') if q.lost_score > 0 else '满分' }}</div>{% endif %}{% else %}{{ '错题' if q.is_wrong else '未标错' }}{% endif %}</td>
+        <td><span class="badge">{{ stage_label }}</span></td><td class="c-les">{{ '暂无记录' if q.lesson_date_label == '暂无考前课堂记录' else q.lesson_date_label }}</td><td>{{ q.note|math }}</td>
+      </tr>
+      {% else %}<tr><td colspan="7">暂无逐题记录。</td></tr>{% endfor %}
+    </tbody>
+  </table>
+
+  <div class="sec-head"><h2>4. 教学建议与训练安排</h2></div>
+  {% if r.roadmap %}
+  <div class="three-col">
+    {% for step in r.roadmap %}<article class="roadmap-card"><div class="step-label">{{ step.step_label }}</div><h3>{{ step.title|math }}</h3>{% if step.gain_label %}<div class="gain">{{ step.gain_label }}</div>{% endif %}<p>{{ step.description|math }}</p></article>{% endfor %}
+  </div>
+  {% endif %}
+  {% if r.parent_closing %}
+  <div class="closing-box"><strong>老师想对家长说：</strong>{{ r.parent_closing|math }}</div>
+  {% endif %}
+  {% if staff %}
+  <aside class="staff-box">
+    <h3>教务 / 班主任发图前内部核对</h3>
+    {% if staff.checklist %}<ul>{% for item in staff.checklist %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+    {% if staff['copy'] %}<h4>微信发送配套话术</h4><p>{{ staff['copy'] }}</p>{% endif %}
+  </aside>
+  {% endif %}
+
+  <footer class="doc-footer"><span>学情分析系统 · 考情解读报告</span><span>{{ r.exam_date }} · {{ r.subject }} · {{ '逐题得分模式' if scored else '错题记录模式' }}</span></footer>
+</main>
+</body>
+</html>

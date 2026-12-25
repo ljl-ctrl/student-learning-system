@@ -1,0 +1,122 @@
+[
+ {
+  "no": 1,
+  "batch": 1,
+  "title": "顾问不是卖课的，是诊断问题的",
+  "summary": "为什么家长说“孩子数学不好”时，直接推荐课程是错的",
+  "chars": 3029,
+  "minutes": 9,
+  "price": 200,
+  "file": "lesson_1.json"
+ },
+ {
+  "no": 2,
+  "batch": 1,
+  "title": "客户为什么买：四种确定感",
+  "summary": "客户不是因为喜欢而购买，是因为相信",
+  "chars": 2188,
+  "minutes": 6,
+  "price": 200,
+  "file": "lesson_2.json"
+ },
+ {
+  "no": 3,
+  "batch": 1,
+  "title": "六层共识总览：成交不是最后一步",
+  "summary": "成交是客户心里走完的一段路，不是你说服出来的",
+  "chars": 782,
+  "minutes": 4,
+  "price": 200,
+  "file": "lesson_3.json"
+ },
+ {
+  "no": 4,
+  "batch": 1,
+  "title": "第一层·现状共识",
+  "summary": "让他自己看见问题，而不是你告诉他",
+  "chars": 906,
+  "minutes": 4,
+  "price": 200,
+  "file": "lesson_4.json"
+ },
+ {
+  "no": 5,
+  "batch": 1,
+  "title": "第二层·目标共识",
+  "summary": "没有目标，就没有需求，也就没有行动",
+  "chars": 823,
+  "minutes": 4,
+  "price": 200,
+  "file": "lesson_5.json"
+ },
+ {
+  "no": 6,
+  "batch": 2,
+  "title": "第三层·需求共识",
+  "summary": "让他看见目标和现状之间的差距",
+  "chars": 2270,
+  "minutes": 6,
+  "price": 200,
+  "file": "lesson_6.json"
+ },
+ {
+  "no": 7,
+  "batch": 2,
+  "title": "第四层·必要共识",
+  "summary": "让他自己说出「那确实不能拖」",
+  "chars": 1610,
+  "minutes": 5,
+  "price": 200,
+  "file": "lesson_7.json"
+ },
+ {
+  "no": 8,
+  "batch": 2,
+  "title": "第五层·价值共识",
+  "summary": "先讲清怎么解决，再谈钱",
+  "chars": 3471,
+  "minutes": 10,
+  "price": 200,
+  "file": "lesson_8.json"
+ },
+ {
+  "no": 9,
+  "batch": 3,
+  "title": "第六层·成交共识",
+  "summary": "到了成交阶段，客户不是不了解，而是有最后的障碍",
+  "chars": 1819,
+  "minutes": 5,
+  "price": 200,
+  "file": "lesson_9.json"
+ },
+ {
+  "no": 10,
+  "batch": 3,
+  "title": "关单逼单实战",
+  "summary": "最重要的是这一步 —— 前面所有的铺垫，都在这里收钱",
+  "chars": 2648,
+  "minutes": 8,
+  "price": 200,
+  "file": "lesson_10.json"
+ },
+ {
+  "no": 11,
+  "batch": 3,
+  "title": "异议处理体系",
+  "summary": "客户提出异议，不代表拒绝，是「我还缺少一个购买理由」",
+  "chars": 3095,
+  "minutes": 9,
+  "price": 200,
+  "file": "lesson_11.json"
+ },
+ {
+  "no": 12,
+  "batch": 3,
+  "title": "六层共识 · 总复盘",
+  "summary": "客户心理走完全程，成交是自然结果",
+  "chars": 1851,
+  "minutes": 5,
+  "price": 200,
+  "file": "lesson_12.json"
+ }
+]

@@ -1,0 +1,61 @@
+# Local data, credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.local
+*.pem
+*.key
+*.pfx
+*.p12
+*.sqlite*
+*.db
+*.bak
+*.dump
+*.sql
+!/backend/src/student_learning_system/resources/mysql_triggers.sql
+!/backend/tests/fixtures/legacy_schema.sql
+*.sql.gz
+*.log
+*.zip
+*.rar
+*.7z
+/backups/
+/data/
+uploads/
+/exports/
+reference/
+/学员运营工作台-源码包*
+/output/
+/tmp_*/
+/tmp_runtime_logs/
+
+# Python and frontend build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+node_modules/
+dist/
+dist-ssr/
+coverage/
+*.tsbuildinfo
+
+# Legacy workspace-only duplicates. Canonical documents live under docs/design.
+/学情系统_后端开发方案_GPT.md
+/学情系统_前端开发交接_Antigravity.md
+/package-lock.json
+
+# Editors and OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Python packaging and tooling
+*.egg-info/
+build/
+.ruff_cache/

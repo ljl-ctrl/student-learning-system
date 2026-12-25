@@ -1,0 +1,64 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "student-learning-system"
+version = "0.8.0"
+description = "Student learning management API and local integration demo"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "pydantic>=2.10,<3",
+    "uvicorn>=0.32,<1",
+    "httpx>=0.27,<0.29",
+    "PyMySQL[rsa]>=1.1,<2",
+    "SQLAlchemy==2.1.10",
+    "python-dotenv>=1,<2",
+    "Jinja2>=3.1.6,<4",
+    "pylatexenc>=2.10,<3",
+    "latex2mathml>=3.77,<4",
+    "pymupdf>=1.24,<3",
+    "python-docx>=1.2,<2",
+    "openpyxl>=3.1,<4",
+    "python-multipart>=0.0.20,<1",
+    "pillow>=11,<14",
+]
+
+[project.optional-dependencies]
+dev = ["ruff>=0.9,<1", "build>=1,<2"]
+
+[project.scripts]
+initialize-learning-database = "student_learning_system.scripts.initialize_database:main"
+seed-learning-examples = "student_learning_system.scripts.seed_examples:main"
+migrate-learning-database = "student_learning_system.scripts.migrate_database:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"student_learning_system.resources" = ["mysql_triggers.sql"]
+"student_learning_system.prompts" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.coach" = ["*.txt", "*.json"]
+"student_learning_system.prompts.diagnosis" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.exam_analyzer" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.class_summary" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.study_plan" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.meeting_report" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.student_summary" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.shared_kb" = ["*.txt", "*.json", "*.html", "*.css"]
+"student_learning_system.prompts.shared_kb.coach_kb" = ["*.json"]
+"student_learning_system.prompts.shared_kb.coach_learn" = ["*.json"]
+"student_learning_system.prompts.shared_kb.reference_banks" = ["*.json"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+src = ["src", "."]
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "I", "N"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["student_learning_system", "tests"]

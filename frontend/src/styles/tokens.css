@@ -1,0 +1,160 @@
+/**
+ * 学情系统 · 集中视觉变量（Single Source of Truth）
+ * 后续视觉微调只需修改此文件，业务组件禁止硬编码色值与尺寸。
+ */
+
+:root {
+  /* === 色板：中性与表面 === */
+  --color-bg-page: #F5F7FA;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8FAFC;
+  --color-surface-muted: #EEF2F6;
+  --color-surface-hover: #F0F4F8;
+  --color-surface-selected: #EBF2FC;
+  --color-surface-overlay: rgba(24, 40, 60, 0.42);
+  --color-surface-internal: #F6F8FB;
+  --color-surface-parent: #FFFFFF;
+  --color-surface-glass: rgba(255, 255, 255, 0.94);
+
+  /* === 色板：文字 === */
+  --color-text-primary: #18283C;
+  --color-text-secondary: #334155;
+  --upload-bg: #eff6ff;
+  --upload-border: #93c5fd;
+  --upload-text: #1d4ed8;
+  --color-text-muted: #64748B;
+  --color-text-subtle: #8896A8;
+  --color-text-inverse: #FFFFFF;
+
+  /* === 色板：边框 === */
+  --color-border: #e2e8f0;
+  --color-border-strong: #cbd5e1;
+  --color-border-subtle: #E8EDF3;
+  --color-border-internal: #94A8C4;
+  --color-border-parent: #B8D4BE;
+
+  /* === 色板：主色（克制单主色） === */
+  --color-primary: #2258B5;
+  --color-primary-hover: #1B4896;
+  --color-primary-active: #163B7B;
+  --color-primary-gradient: linear-gradient(135deg, #2B66CC 0%, #1D4EA3 100%);
+  --color-primary-gradient-hover: linear-gradient(135deg, #3270DC 0%, #2258B5 100%);
+  --color-primary-soft: #EBF2FC;
+  --color-primary-soft-hover: #DCE8FA;
+  --color-primary-soft-border: #C9DCF8;
+  --color-primary-soft-text: #1D4EA3;
+  --color-primary-border: #B7CDF0;
+
+  /* === 色板：语义状态 === */
+  --color-success: #1D7A4C;
+  --color-success-soft: #EAF6EF;
+  --color-success-border: #B5DFC7;
+
+  --color-warning: #A85B08;
+  --color-warning-soft: #FDF3E7;
+  --color-warning-border: #F2CFA1;
+
+  --color-danger: #B42318;
+  --color-danger-soft: #FEF1F0;
+  --color-danger-border: #F5C2BE;
+
+  --color-info: #2258B5;
+  --color-info-soft: #EBF2FC;
+  --color-info-border: #B7CDF0;
+
+  --color-absent: #5B6B7F;
+  --color-absent-soft: #EEF2F6;
+  --color-absent-border: #CFD8E3;
+
+  --color-internal-badge-bg: #E8EEF7;
+  --color-internal-badge-text: #27446D;
+  --color-parent-badge-bg: #E7F5EC;
+  --color-parent-badge-text: #16653E;
+
+  --color-focus-ring: rgba(34, 88, 181, 0.28);
+
+  /* === 字体 === */
+  --font-family-sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-family-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --font-size-title: 20px;       /* 20px 页面标题 */
+  --font-size-section: 16px;     /* 分区标题 */
+  --font-size-body: 14px;        /* 正文 */
+  --font-size-aux: 13px;         /* 辅助文字 */
+  --font-size-caption: 12px;     /* 标签 / 角标 / 元信息 */
+  --font-size-kpi: 24px;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.3;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.68;
+
+  /* === 圆角 === */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --radius-xl: 14px;
+  --radius-pill: 9999px;
+
+  /* === 阴影（极克制） === */
+  --shadow-none: none;
+  --shadow-sm: 0 1px 3px rgba(24, 40, 60, 0.06), 0 1px 2px rgba(24, 40, 60, 0.04);
+  --shadow-md: 0 4px 12px rgba(24, 40, 60, 0.08);
+  --shadow-lg: 0 12px 32px rgba(24, 40, 60, 0.14);
+  --shadow-sticky: 0 -4px 16px rgba(24, 40, 60, 0.08);
+  --shadow-btn-primary: 0 1px 2px rgba(29, 78, 163, 0.24), 0 2px 6px rgba(29, 78, 163, 0.14);
+  --shadow-btn-primary-hover: 0 4px 10px rgba(29, 78, 163, 0.28);
+
+  /* === 间距 === */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* === 布局尺寸 === */
+  --topbar-height: 56px;
+  --sidebar-width-wide: 208px;     /* ≥1600px */
+  --sidebar-width-desktop: 184px;  /* 1280~1599px */
+  --sidebar-width-compact: 64px;   /* 1024~1279px */
+  --sidebar-width-drawer: 240px;   /* <1024px */
+  --detail-rail-width: 360px;      /* ≥1600px 右栏 */
+  --page-max-width: 1480px;
+  --page-gutter-wide: 24px;
+  --page-gutter-desktop: 24px;
+  --page-gutter-compact: 20px;
+  --page-gutter-mobile: 12px;
+
+  /* === 表格与控件 === */
+  --table-row-height: 52px;        /* 48~56px */
+  --table-header-height: 44px;
+  --touch-target-min: 44px;        /* 分段按钮/手机热区 ≥44px */
+  --control-height-sm: 32px;
+  --control-height-md: 36px;
+  --control-height-lg: 40px;
+  --control-min-width-sm: 72px;
+  --control-min-width-md: 88px;
+  --control-min-width-lg: 104px;
+
+  /* === 正文阅读宽度（38~46 汉字） === */
+  --prose-max-width: 66ch;
+
+  /* === 过渡与层级 === */
+  --transition-fast: 140ms ease;
+  --transition-base: 200ms ease;
+
+  --z-sticky: 20;
+  --z-topbar: 40;
+  --z-sidebar: 50;
+  --z-dropdown: 60;
+  --z-drawer: 80;
+  --z-modal: 90;
+  --z-toast: 100;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${title}</title>
+<style>${base_css}</style>
+</head>
+<body>
+<div class="poster-wrap">
+  <article class="poster">
+    <header class="masthead">
+      <div class="masthead-topline">
+        <span class="brand-pill"><span>◆</span>阶段学情诊断与提分规划书</span>
+        <span class="period-label">复盘周期 · ${period}</span>
+      </div>
+      <div class="masthead-main">
+        <div class="masthead-copy">
+          <div class="masthead-eyebrow">${subject} · 学习过程阶段复盘</div>
+          <h1>${render_title}</h1>
+          <div class="masthead-tags">
+            <span>${grade_label}</span>
+            <span>${subject}</span>
+            <span>纳入 ${material_count} 项素材</span>
+          </div>
+        </div>
+        ${score_badge}
+      </div>
+      <div class="masthead-glow" aria-hidden="true"></div>
+    </header>
+    ${sections}
+    ${footer}
+  </article>
+</div>
+</body>
+</html>
